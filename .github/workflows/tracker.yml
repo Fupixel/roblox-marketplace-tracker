@@ -8,6 +8,10 @@ on:
         description: 'Enviar solo mensaje de prueba'
         type: boolean
         default: false
+      test_article:
+        description: 'Enviar un artículo real de prueba a Discord'
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -27,14 +31,17 @@ jobs:
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           TEST_ONLY: ${{ inputs.test_only }}
+          TEST_ARTICLE: ${{ inputs.test_article }}
         run: python3 tracker.py
       - name: Guardar estado
         if: always()
         run: |
-          if test -f state.json; then
+          if test -f state.json || test -f tracker_control.json; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add state.json
+            for f in state.json tracker_control.json; do
+              if test -f "$f"; then git add "$f"; fi
+            done
             if ! git diff --cached --quiet; then
               git commit -m "Update marketplace state"
               git push
