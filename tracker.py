@@ -1,7 +1,7 @@
 import json, os, time, urllib.request, urllib.parse, urllib.error
 from pathlib import Path
 STATE=Path('state.json')
-API='https://catalog.roblox.com/v1/search/items/details'
+API='https://catalog.roblox.com/v2/search/items/details'
 
 def request(url, payload=None):
     data=None if payload is None else json.dumps(payload).encode()
@@ -26,8 +26,8 @@ def request(url, payload=None):
 
 def scan():
     found={}; cursor=None; seen=set()
-    for _ in range(int(os.getenv('MAX_PAGES','5'))):
-        params={'Category':1,'CreatorTargetId':1,'CreatorType':'User','SortType':3,'IncludeNotForSale':'true','Limit':30}
+    for _ in range(int(os.getenv('MAX_PAGES','1'))):
+        params={'Taxonomy':'tZsUsd2BqGViQrJ9Vs3Wah','CreatorTargetId':1,'CreatorType':'User','SalesTypeFilter':1,'SortType':3,'Limit':30}
         if cursor: params['Cursor']=cursor
         result=request(API+'?'+urllib.parse.urlencode(params))
         for x in result['data']:
@@ -43,10 +43,13 @@ def scan():
 
 def normalize(x):
     status=str(x.get('priceStatus') or '').lower()
-    p=x.get('price'); resale=x.get('lowestResalePrice',x.get('lowestPrice'))
+    p=(x.get('discountInformation') or {}).get('originalPrice',x.get('price'))
+    resale=x.get('lowestResalePrice')
+    if not isinstance(resale,int) or resale<=0 or x.get('hasResellers') is False: resale=None
     limited=sorted(set(x.get('itemRestrictions') or []) & {'Limited','LimitedUnique'})
-    if status=='free': p=0
-    available=False if status in ('offsale','noresellers') else True if status=='free' or isinstance(p,int) or isinstance(resale,int) else None
+    if status in ('free','gratis'): p=0
+    available=False if status in ('offsale','noresellers') else True if status in ('free','gratis') or isinstance(p,int) or isinstance(resale,int) else None
+    if limited and x.get('unitsAvailableForConsumption')==0 and x.get('hasResellers') is False: available=False
     return {'name':x.get('name','Artículo'),'description':x.get('description') or '', 'price':p,'resale':resale,'available':available,'limited':limited}
 
 def events(old,new):
