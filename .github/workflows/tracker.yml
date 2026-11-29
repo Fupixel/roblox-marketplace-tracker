@@ -1,0 +1,42 @@
+name: Roblox Marketplace Tracker
+on:
+  schedule:
+    - cron: '2-59/5 * * * *'
+  workflow_dispatch:
+    inputs:
+      test_only:
+        description: 'Enviar solo mensaje de prueba'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: marketplace-tracker
+  cancel-in-progress: false
+jobs:
+  tracker:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Pruebas
+        run: python3 -m unittest -v
+      - name: Consultar Roblox y avisar
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          TEST_ONLY: ${{ inputs.test_only }}
+        run: python3 tracker.py
+      - name: Guardar estado
+        if: always()
+        run: |
+          if test -f state.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add state.json
+            if ! git diff --cached --quiet; then
+              git commit -m "Update marketplace state"
+              git push
+            fi
+          fi
