@@ -1,7 +1,5 @@
 name: Roblox Marketplace Tracker
 on:
-  schedule:
-    - cron: '2-59/5 * * * *'
   workflow_dispatch:
     inputs:
       test_only:
@@ -16,7 +14,7 @@ concurrency:
 jobs:
   tracker:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
         with:
