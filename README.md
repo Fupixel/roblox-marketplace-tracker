@@ -1,3 +1,14 @@
-# Fupixel Roblox Marketplace Tracker 1.0
+# Fupixel Marketplace Tracker 1.1.0
 
-Configura un webhook nuevo en Discord y guárdalo como secreto `DISCORD_WEBHOOK_URL` en Settings > Secrets and variables > Actions. En Actions ejecuta el workflow primero con `test_only` y luego sin marcarlo para inicializar el catálogo sin avisos antiguos. El cron comprueba cada cinco minutos, sujeto a retrasos de GitHub. El estado se guarda en Git; si falla el push después de enviar avisos, pueden repetirse. Consulta todos los artículos del creador oficial Roblox, incluyendo fuera de venta, sin replicar exactamente la taxonomía del enlace original. Cobertura limitada por la API y 250 páginas. No requiere cookies ni compra automáticamente.
+GitHub Actions consulta el catálogo V2 oficial con la taxonomía original, cada cinco minutos (sujeto a retrasos). El secreto existente DISCORD_WEBHOOK_URL se conserva; nunca se añade al código.
+
+## Uso
+En Actions > Roblox Marketplace Tracker > Run workflow:
+- test_only: prueba de conexión.
+- test_article: envía un artículo real de state.json, claramente marcado como prueba. No modifica el estado. No marques ambos.
+- Ambos desmarcados: consulta normal.
+
+## Cobertura
+Empieza con una página (30 resultados), aumenta una página por 12 consultas exitosas hasta cinco (150), con 5 segundos entre páginas. Cada sexta consulta intenta incluir fuera de venta; su cobertura y filtros dependen de Roblox. HTTP 429 detiene el escaneo, reduce cobertura y guarda una pausa de al menos 30 minutos. Los artículos ausentes no se consideran agotados. Los artículos históricos encontrados durante la ampliación se incorporan sin avisos; los nuevos con fecha de creación desde el 29 de noviembre de 2026 generan avisos. Esto no garantiza detectar artículos antiguos recién puestos a la venta si nunca fueron registrados.
+
+state.json conserva los artículos ya conocidos; tracker_control.json conserva el ritmo y la pausa. No se necesita PC encendido. Nombres y descripciones dependen de la localización que devuelva Roblox. Los descuentos Plus se separan del precio base cuando la API los informa. Imágenes sujetas a disponibilidad del servicio de miniaturas. Si Discord recibe un mensaje pero falla el guardado en Git, puede repetirse. No se realizan compras.
