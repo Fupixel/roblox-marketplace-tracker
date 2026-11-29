@@ -1,0 +1,244 @@
+{
+ "Asset:100086926160704": {
+  "available": true,
+  "description": "The plans get made here.",
+  "limited": [],
+  "name": "Home Base",
+  "price": 200,
+  "resale": null
+ },
+ "Asset:100685597163519": {
+  "available": true,
+  "description": "A long way from home…",
+  "limited": [],
+  "name": "Red Planet",
+  "price": 200,
+  "resale": null
+ },
+ "Asset:103126651884029": {
+  "available": true,
+  "description": "Red and pink sparkle that hits like a star at full brightness. Turn it down? Nah.",
+  "limited": [],
+  "name": "Supernova Face",
+  "price": 30,
+  "resale": null
+ },
+ "Asset:107520667004358": {
+  "available": true,
+  "description": "Rainy night, one shop still open.",
+  "limited": [],
+  "name": "Noodle Shop",
+  "price": 200,
+  "resale": null
+ },
+ "Asset:110186870615643": {
+  "available": true,
+  "description": "Head-to-toe gold with detail that says you didn't come to blend in. Sweet on the outside, bold underneath.",
+  "limited": [],
+  "name": "Honeycomb Face",
+  "price": 30,
+  "resale": null
+ },
+ "Asset:111062821995186": {
+  "available": true,
+  "description": "Black on the outside, deep crimson bleeding through the center.",
+  "limited": [],
+  "name": "Dark Ombré Lip",
+  "price": 30,
+  "resale": null
+ },
+ "Asset:112857099110745": {
+  "available": true,
+  "description": "Head-to-toe gold with detail that says you didn't come to blend in. Sweet on the outside, bold underneath.",
+  "limited": [],
+  "name": "Honeycomb Lips",
+  "price": 30,
+  "resale": null
+ },
+ "Asset:112872125488872": {
+  "available": true,
+  "description": "Celebrate Children's Day with this soaring, fun-filled backpack.",
+  "limited": [],
+  "name": "Activity Bag",
+  "price": 140,
+  "resale": null
+ },
+ "Asset:116154465905462": {
+  "available": true,
+  "description": "Sharp tips and thick lines that don't believe in subtlety.",
+  "limited": [],
+  "name": "Spiked Lashes",
+  "price": 30,
+  "resale": null
+ },
+ "Asset:116956243809295": {
+  "available": true,
+  "description": "Fresh paint, loud colors!",
+  "limited": [],
+  "name": "Graffiti Wall",
+  "price": 200,
+  "resale": null
+ },
+ "Asset:119934643965525": {
+  "available": true,
+  "description": "Thanks for helping keep Roblox safe! Your action drew Starwisp's attention; he seeks out the light of Robloxia's heroes.",
+  "limited": [],
+  "name": "Starwisp",
+  "price": 0,
+  "resale": null
+ },
+ "Asset:121199209890990": {
+  "available": true,
+  "description": "Soft light in every color.",
+  "limited": [],
+  "name": "Prism Skies",
+  "price": 0,
+  "resale": null
+ },
+ "Asset:122021150352896": {
+  "available": true,
+  "description": "Head-to-toe gold with detail that says you didn't come to blend in. Sweet on the outside, bold underneath.",
+  "limited": [],
+  "name": "Honeycomb Sparkles",
+  "price": 30,
+  "resale": null
+ },
+ "Asset:122679841619004": {
+  "available": true,
+  "description": "A treasure hunter’s best friend.",
+  "limited": [],
+  "name": "Key of Infinite Wonders",
+  "price": 140,
+  "resale": null
+ },
+ "Asset:123081451937252": {
+  "available": true,
+  "description": "The future is bright, loud, and up all night.",
+  "limited": [],
+  "name": "2099",
+  "price": 200,
+  "resale": null
+ },
+ "Asset:123317074418230": {
+  "available": true,
+  "description": "Golden hour at the local spot.",
+  "limited": [],
+  "name": "Concrete Playground",
+  "price": 200,
+  "resale": null
+ },
+ "Asset:123722585142559": {
+  "available": true,
+  "description": "Red and pink sparkle that hits like a star at full brightness. Turn it down? Nah.",
+  "limited": [],
+  "name": "Supernova Sparkles",
+  "price": 30,
+  "resale": null
+ },
+ "Asset:124727635686515": {
+  "available": true,
+  "description": "A splendid sand stupa, lovingly decorated to celebrate Songkran.",
+  "limited": [],
+  "name": "Sand Stupa Cap",
+  "price": 95,
+  "resale": null
+ },
+ "Asset:132272208178794": {
+  "available": true,
+  "description": "No map, no schedule, no problem!",
+  "limited": [],
+  "name": "Magic Music Bus",
+  "price": 200,
+  "resale": null
+ },
+ "Asset:132378309498462": {
+  "available": true,
+  "description": "Warm copper fading into deep black like the last light of a sunset you almost missed.",
+  "limited": [],
+  "name": "Burnt Bronze Smokey Eyes",
+  "price": 30,
+  "resale": null
+ },
+ "Asset:139249110472535": {
+  "available": true,
+  "description": "Old stone, golden light, and no one around for miles.",
+  "limited": [],
+  "name": "Ancient Valley",
+  "price": 200,
+  "resale": null
+ },
+ "Asset:139579276427743": {
+  "available": true,
+  "description": "High above the weather, where the clouds turn pink.",
+  "limited": [],
+  "name": "Cloud Nine",
+  "price": 200,
+  "resale": null
+ },
+ "Asset:76475054135932": {
+  "available": true,
+  "description": "Red and pink sparkle that hits like a star at full brightness. Turn it down? Nah.",
+  "limited": [],
+  "name": "Supernova Lips",
+  "price": 30,
+  "resale": null
+ },
+ "Asset:79754923827217": {
+  "available": true,
+  "description": "Thick, dark, and shaped with intention.",
+  "limited": [],
+  "name": "Bold Arch Brows",
+  "price": 30,
+  "resale": null
+ },
+ "Asset:81421947324360": {
+  "available": true,
+  "description": "One more game before the sun goes down!",
+  "limited": [],
+  "name": "Courtside Golden Hour",
+  "price": 200,
+  "resale": null
+ },
+ "Asset:81461799066557": {
+  "available": true,
+  "description": "Head-to-toe gold with detail that says you didn't come to blend in. Sweet on the outside, bold underneath.",
+  "limited": [],
+  "name": "Honeycomb Eyes",
+  "price": 30,
+  "resale": null
+ },
+ "Asset:83371670374297": {
+  "available": true,
+  "description": "Caught in the web and not even trying to escape. Dark, dramatic, and a little bit haunted.",
+  "limited": [],
+  "name": "Spiderweb Smokey Eyes",
+  "price": 30,
+  "resale": null
+ },
+ "Asset:87019331085561": {
+  "available": true,
+  "description": "The park closed years ago. Nobody told the rides!",
+  "limited": [],
+  "name": "Midnight Carnival",
+  "price": 200,
+  "resale": null
+ },
+ "Asset:93762663362787": {
+  "available": true,
+  "description": "Made indelible by time and fate.",
+  "limited": [
+   "LimitedUnique"
+  ],
+  "name": "Shedletsekkar",
+  "price": 2000000,
+  "resale": 100000000
+ },
+ "Asset:95681420685521": {
+  "available": true,
+  "description": "A quiet meadow under a full moon.",
+  "limited": [],
+  "name": "Moonlight Meadow",
+  "price": 200,
+  "resale": null
+ }
+}
