@@ -1,0 +1,3 @@
+# Fupixel Roblox Marketplace Tracker 1.0
+
+Configura un webhook nuevo en Discord y guárdalo como secreto `DISCORD_WEBHOOK_URL` en Settings > Secrets and variables > Actions. En Actions ejecuta el workflow primero con `test_only` y luego sin marcarlo para inicializar el catálogo sin avisos antiguos. El cron comprueba cada cinco minutos, sujeto a retrasos de GitHub. El estado se guarda en Git; si falla el push después de enviar avisos, pueden repetirse. Consulta todos los artículos del creador oficial Roblox, incluyendo fuera de venta, sin replicar exactamente la taxonomía del enlace original. Cobertura limitada por la API y 250 páginas. No requiere cookies ni compra automáticamente.
