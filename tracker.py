@@ -11,6 +11,8 @@ def request(url, payload=None):
             with urllib.request.urlopen(req,timeout=25) as r:
                 body=r.read(); return json.loads(body) if body else None
         except urllib.error.HTTPError as e:
+            if e.code == 429 and urllib.parse.urlsplit(url).hostname == 'catalog.roblox.com':
+                raise RuntimeError('Roblox HTTP 429: consulta detenida para respetar el límite; estado intacto.') from None
             if e.code not in (429,500,502,503,504) or attempt==4: raise RuntimeError(f'HTTP {e.code}') from None
             try: delay=float(e.headers.get('Retry-After',15 * 2**attempt if e.code == 429 else 2**attempt))
             except ValueError: delay=15 * 2**attempt if e.code == 429 else 2**attempt
@@ -24,7 +26,7 @@ def request(url, payload=None):
 
 def scan():
     found={}; cursor=None; seen=set()
-    for _ in range(int(os.getenv('MAX_PAGES','250'))):
+    for _ in range(int(os.getenv('MAX_PAGES','5'))):
         params={'Category':1,'CreatorTargetId':1,'CreatorType':'User','SortType':3,'IncludeNotForSale':'true','Limit':30}
         if cursor: params['Cursor']=cursor
         result=request(API+'?'+urllib.parse.urlencode(params))
@@ -35,8 +37,8 @@ def scan():
         cursor=result.get('nextPageCursor')
         if not cursor: return found
         if cursor in seen: raise RuntimeError('Cursor repetido')
-        seen.add(cursor); time.sleep(2)
-    print('Límite de páginas alcanzado; cobertura parcial.')
+        seen.add(cursor); time.sleep(5)
+    print(f'Límite de páginas alcanzado; cobertura parcial: {len(found)} artículos.', flush=True)
     return found
 
 def normalize(x):
