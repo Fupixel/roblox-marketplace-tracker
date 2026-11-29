@@ -5,18 +5,21 @@ API='https://catalog.roblox.com/v1/search/items/details'
 
 def request(url, payload=None):
     data=None if payload is None else json.dumps(payload).encode()
-    for attempt in range(4):
+    for attempt in range(5):
         try:
             req=urllib.request.Request(url,data=data,headers={'User-Agent':'Fupixel-Marketplace-Tracker/1.0','Content-Type':'application/json'})
             with urllib.request.urlopen(req,timeout=25) as r:
                 body=r.read(); return json.loads(body) if body else None
         except urllib.error.HTTPError as e:
-            if e.code not in (429,500,502,503,504) or attempt==3: raise RuntimeError(f'HTTP {e.code}') from None
-            try: delay=float(e.headers.get('Retry-After',2**attempt))
-            except ValueError: delay=2**attempt
-            time.sleep(min(60,delay))
+            if e.code not in (429,500,502,503,504) or attempt==4: raise RuntimeError(f'HTTP {e.code}') from None
+            try: delay=float(e.headers.get('Retry-After',15 * 2**attempt if e.code == 429 else 2**attempt))
+            except ValueError: delay=15 * 2**attempt if e.code == 429 else 2**attempt
+            delay=max(15,delay) if e.code==429 else delay
+            if delay>240: raise RuntimeError('Servidor solicita una espera prolongada; se reintentará en otra ejecución') from None
+            print(f'HTTP {e.code}: reintento en {delay:.0f}s',flush=True)
+            time.sleep(delay)
         except (OSError,ValueError):
-            if attempt==3: raise RuntimeError('Error de conexión o respuesta JSON') from None
+            if attempt==4: raise RuntimeError('Error de conexión o respuesta JSON') from None
             time.sleep(2**attempt)
 
 def scan():
@@ -32,7 +35,7 @@ def scan():
         cursor=result.get('nextPageCursor')
         if not cursor: return found
         if cursor in seen: raise RuntimeError('Cursor repetido')
-        seen.add(cursor); time.sleep(.25)
+        seen.add(cursor); time.sleep(2)
     print('Límite de páginas alcanzado; cobertura parcial.')
     return found
 
