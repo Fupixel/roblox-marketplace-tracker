@@ -1,244 +1,394 @@
 {
  "Asset:100086926160704": {
   "available": true,
-  "description": "The plans get made here.",
+  "category": "Background",
+  "created": "2026-07-22T15:38:56.493Z",
+  "description": "Los planes se hacen aquí.",
   "limited": [],
-  "name": "Home Base",
+  "name": "Base de inicio",
+  "plus_price": null,
   "price": 200,
-  "resale": null
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
  },
  "Asset:100685597163519": {
   "available": true,
-  "description": "A long way from home…",
+  "category": "Background",
+  "created": "2026-07-22T15:39:45.05Z",
+  "description": "Lejos de casa...",
   "limited": [],
-  "name": "Red Planet",
+  "name": "Planeta Rojo",
+  "plus_price": null,
   "price": 200,
-  "resale": null
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
  },
  "Asset:103126651884029": {
   "available": true,
-  "description": "Red and pink sparkle that hits like a star at full brightness. Turn it down? Nah.",
+  "category": "Face Makeup",
+  "created": "2026-03-27T19:55:13.906Z",
+  "description": "Un brillo rojo y rosa que destella como una estrella a su máximo esplendor. ¿Reducirlo? Ni de coña.",
   "limited": [],
-  "name": "Supernova Face",
+  "name": "Cara de supernova",
+  "plus_price": null,
   "price": 30,
-  "resale": null
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
  },
  "Asset:107520667004358": {
   "available": true,
-  "description": "Rainy night, one shop still open.",
+  "category": "Background",
+  "created": "2026-07-22T15:36:43.283Z",
+  "description": "Noche lluviosa, una tienda sigue abierta.",
   "limited": [],
-  "name": "Noodle Shop",
+  "name": "Tienda de fideos",
+  "plus_price": null,
   "price": 200,
-  "resale": null
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
  },
  "Asset:110186870615643": {
   "available": true,
-  "description": "Head-to-toe gold with detail that says you didn't come to blend in. Sweet on the outside, bold underneath.",
+  "category": "Face Makeup",
+  "created": "2026-03-27T19:56:38.85Z",
+  "description": "Oro cabeza a cabeza con un detalle que dice que no viniste a mezclarte. Dulce por fuera, en negrita por debajo.",
   "limited": [],
-  "name": "Honeycomb Face",
+  "name": "Cara de nido de abeja",
+  "plus_price": null,
   "price": 30,
-  "resale": null
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
  },
  "Asset:111062821995186": {
   "available": true,
-  "description": "Black on the outside, deep crimson bleeding through the center.",
+  "category": "Lip Makeup",
+  "created": "2026-03-27T19:52:46.594Z",
+  "description": "Negro en el exterior, escarlata profunda sangrando a través del centro.",
   "limited": [],
-  "name": "Dark Ombré Lip",
+  "name": "Labio Ombré Oscuro",
+  "plus_price": null,
   "price": 30,
-  "resale": null
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
  },
  "Asset:112857099110745": {
   "available": true,
-  "description": "Head-to-toe gold with detail that says you didn't come to blend in. Sweet on the outside, bold underneath.",
+  "category": "Lip Makeup",
+  "created": "2026-03-27T19:56:59.462Z",
+  "description": "Oro cabeza a cabeza con un detalle que dice que no viniste a mezclarte. Dulce por fuera, en negrita por debajo.",
   "limited": [],
-  "name": "Honeycomb Lips",
+  "name": "Labios de nido de abeja",
+  "plus_price": null,
   "price": 30,
-  "resale": null
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
  },
  "Asset:112872125488872": {
   "available": true,
-  "description": "Celebrate Children's Day with this soaring, fun-filled backpack.",
+  "category": "Back Accessories",
+  "created": "2026-03-06T17:06:39.517Z",
+  "description": "Celebra el Día de los Niños con esta mochila voladora y llena de diversión.",
   "limited": [],
-  "name": "Activity Bag",
+  "name": "Bolsa de actividades",
+  "plus_price": null,
   "price": 140,
-  "resale": null
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
  },
  "Asset:116154465905462": {
   "available": true,
-  "description": "Sharp tips and thick lines that don't believe in subtlety.",
+  "category": "Eyelashes",
+  "created": "2025-12-03T21:38:34.333Z",
+  "description": "Puntas afiladas y líneas gruesas que no creen en la sutileza.",
   "limited": [],
-  "name": "Spiked Lashes",
+  "name": "Pestañas puntiagudas",
+  "plus_price": null,
   "price": 30,
-  "resale": null
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
  },
  "Asset:116956243809295": {
   "available": true,
-  "description": "Fresh paint, loud colors!",
+  "category": "Background",
+  "created": "2026-07-22T15:37:09.331Z",
+  "description": "Pintura fresca, colores fuertes!",
   "limited": [],
-  "name": "Graffiti Wall",
+  "name": "Pared de graffiti",
+  "plus_price": null,
   "price": 200,
-  "resale": null
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
  },
  "Asset:119934643965525": {
   "available": true,
-  "description": "Thanks for helping keep Roblox safe! Your action drew Starwisp's attention; he seeks out the light of Robloxia's heroes.",
+  "category": "Shoulder Accessories",
+  "created": "2026-06-03T20:09:34.008Z",
+  "description": "Gracias por ayudar a mantener Roblox seguro. Tu acción llamó la atención de Starwisp; él busca la luz de los héroes de Robloxia.",
   "limited": [],
-  "name": "Starwisp",
+  "name": "Aliento de estrellas",
+  "plus_price": null,
   "price": 0,
-  "resale": null
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
  },
  "Asset:121199209890990": {
   "available": true,
-  "description": "Soft light in every color.",
+  "category": "Background",
+  "created": "2026-07-20T16:58:25.192Z",
+  "description": "Luz suave en todos los colores.",
   "limited": [],
-  "name": "Prism Skies",
+  "name": "Cielos de prismas ",
+  "plus_price": null,
   "price": 0,
-  "resale": null
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
  },
  "Asset:122021150352896": {
   "available": true,
-  "description": "Head-to-toe gold with detail that says you didn't come to blend in. Sweet on the outside, bold underneath.",
+  "category": "Face Makeup",
+  "created": "2026-03-27T19:56:16.93Z",
+  "description": "Oro cabeza a cabeza con un detalle que dice que no viniste a mezclarte. Dulce por fuera, en negrita por debajo.",
   "limited": [],
-  "name": "Honeycomb Sparkles",
+  "name": "Destellos de panal",
+  "plus_price": null,
   "price": 30,
-  "resale": null
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
  },
  "Asset:122679841619004": {
   "available": true,
-  "description": "A treasure hunter’s best friend.",
+  "category": "Back Accessories",
+  "created": "2026-11-11T18:10:17.536Z",
+  "description": "El mejor amigo de un cazador de tesoros.",
   "limited": [],
-  "name": "Key of Infinite Wonders",
+  "name": "Llave de las maravillas infinitas",
+  "plus_price": null,
   "price": 140,
-  "resale": null
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
  },
  "Asset:123081451937252": {
   "available": true,
-  "description": "The future is bright, loud, and up all night.",
+  "category": "Background",
+  "created": "2026-07-22T15:39:21.71Z",
+  "description": "El futuro es brillante, ruidoso y se mantiene despierto toda la noche.",
   "limited": [],
   "name": "2099",
+  "plus_price": null,
   "price": 200,
-  "resale": null
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
  },
  "Asset:123317074418230": {
   "available": true,
-  "description": "Golden hour at the local spot.",
+  "category": "Background",
+  "created": "2026-07-22T15:40:02.237Z",
+  "description": "Hora dorada en el lugar local.",
   "limited": [],
-  "name": "Concrete Playground",
+  "name": "Patio de recreo de hormigón",
+  "plus_price": null,
   "price": 200,
-  "resale": null
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
  },
  "Asset:123722585142559": {
   "available": true,
-  "description": "Red and pink sparkle that hits like a star at full brightness. Turn it down? Nah.",
+  "category": "Face Makeup",
+  "created": "2026-03-27T19:55:00.329Z",
+  "description": "Brillo rojo y rosa que golpea como una estrella a todo brillo. ¿Destruirlo? No.",
   "limited": [],
-  "name": "Supernova Sparkles",
+  "name": "Destellos de Supernova",
+  "plus_price": null,
   "price": 30,
-  "resale": null
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
  },
  "Asset:124727635686515": {
   "available": true,
-  "description": "A splendid sand stupa, lovingly decorated to celebrate Songkran.",
+  "category": "Head Accessories",
+  "created": "2026-03-20T16:35:22.285Z",
+  "description": "Una espléndida estupa de arena, decorada con cariño para celebrar Songkran.",
   "limited": [],
-  "name": "Sand Stupa Cap",
+  "name": "Gorra de Stupa de Arena",
+  "plus_price": null,
   "price": 95,
-  "resale": null
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
  },
  "Asset:132272208178794": {
   "available": true,
-  "description": "No map, no schedule, no problem!",
+  "category": "Background",
+  "created": "2026-07-22T15:38:33.267Z",
+  "description": "Sin mapa, sin horario, ¡sin problema!",
   "limited": [],
-  "name": "Magic Music Bus",
+  "name": "Autobús de música mágica",
+  "plus_price": null,
   "price": 200,
-  "resale": null
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
  },
  "Asset:132378309498462": {
   "available": true,
-  "description": "Warm copper fading into deep black like the last light of a sunset you almost missed.",
+  "category": "Eye Makeup",
+  "created": "2026-03-05T19:11:13.33Z",
+  "description": "Cobre cálido que se desvanece en un negro profundo como la última luz de una puesta de sol que casi perdiste.",
   "limited": [],
-  "name": "Burnt Bronze Smokey Eyes",
+  "name": "Ojos ahumados de bronce quemado",
+  "plus_price": null,
   "price": 30,
-  "resale": null
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
  },
  "Asset:139249110472535": {
   "available": true,
-  "description": "Old stone, golden light, and no one around for miles.",
+  "category": "Background",
+  "created": "2026-07-22T15:38:09.582Z",
+  "description": "Piedra vieja, luz dorada y nadie a la vista por kilómetros.",
   "limited": [],
-  "name": "Ancient Valley",
+  "name": "Valle Antiguo",
+  "plus_price": null,
   "price": 200,
-  "resale": null
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
  },
  "Asset:139579276427743": {
   "available": true,
-  "description": "High above the weather, where the clouds turn pink.",
+  "category": "Background",
+  "created": "2026-07-22T15:36:10.911Z",
+  "description": "Muy por encima del clima, donde las nubes se vuelven rosas.",
   "limited": [],
-  "name": "Cloud Nine",
+  "name": "Nube Nueve",
+  "plus_price": null,
   "price": 200,
-  "resale": null
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
  },
  "Asset:76475054135932": {
   "available": true,
-  "description": "Red and pink sparkle that hits like a star at full brightness. Turn it down? Nah.",
+  "category": "Lip Makeup",
+  "created": "2026-03-27T19:54:28.599Z",
+  "description": "Un brillo rojo y rosa que destella como una estrella a su máximo esplendor. ¿Reducirlo? Ni de coña.",
   "limited": [],
-  "name": "Supernova Lips",
+  "name": "Labios de Supernova",
+  "plus_price": null,
   "price": 30,
-  "resale": null
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
  },
  "Asset:79754923827217": {
   "available": true,
-  "description": "Thick, dark, and shaped with intention.",
+  "category": "Eyebrows",
+  "created": "2025-12-03T21:33:27.293Z",
+  "description": "Grueso, oscuro y con forma intencional.",
   "limited": [],
-  "name": "Bold Arch Brows",
+  "name": "Nave de arco en negrita",
+  "plus_price": null,
   "price": 30,
-  "resale": null
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
  },
  "Asset:81421947324360": {
   "available": true,
-  "description": "One more game before the sun goes down!",
+  "category": "Background",
+  "created": "2026-07-22T15:42:19.489Z",
+  "description": "¡Un juego más antes de que se ponga el sol!",
   "limited": [],
-  "name": "Courtside Golden Hour",
+  "name": "Hora Dorada de la Cancha ",
+  "plus_price": null,
   "price": 200,
-  "resale": null
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
  },
  "Asset:81461799066557": {
   "available": true,
-  "description": "Head-to-toe gold with detail that says you didn't come to blend in. Sweet on the outside, bold underneath.",
+  "category": "Eye Makeup",
+  "created": "2026-03-27T19:55:59.373Z",
+  "description": "Oro cabeza a cabeza con un detalle que dice que no viniste a mezclarte. Dulce por fuera, en negrita por debajo.",
   "limited": [],
-  "name": "Honeycomb Eyes",
+  "name": "Ojos de nido de abeja",
+  "plus_price": null,
   "price": 30,
-  "resale": null
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
  },
  "Asset:83371670374297": {
   "available": true,
-  "description": "Caught in the web and not even trying to escape. Dark, dramatic, and a little bit haunted.",
+  "category": "Eye Makeup",
+  "created": "2026-03-27T19:53:56.752Z",
+  "description": "Atrapado en la telaraña y ni siquiera tratando de escapar. Oscuro, dramático y un poco embrujado.",
   "limited": [],
-  "name": "Spiderweb Smokey Eyes",
+  "name": "Ojos de humo de telaraña ",
+  "plus_price": null,
   "price": 30,
-  "resale": null
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
  },
  "Asset:87019331085561": {
   "available": true,
-  "description": "The park closed years ago. Nobody told the rides!",
+  "category": "Background",
+  "created": "2026-07-22T15:40:23.978Z",
+  "description": "El parque cerró hace años. ¡Nadie se lo dijo a las atracciones!",
   "limited": [],
-  "name": "Midnight Carnival",
+  "name": "Carnaval de medianoche",
+  "plus_price": null,
   "price": 200,
-  "resale": null
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
  },
  "Asset:93762663362787": {
   "available": true,
-  "description": "Made indelible by time and fate.",
+  "category": "Full Masks",
+  "created": "2026-09-24T19:51:04.042Z",
+  "description": "Hecho indeleble por el tiempo y el destino.",
   "limited": [
    "LimitedUnique"
   ],
   "name": "Shedletsekkar",
+  "plus_price": null,
   "price": 2000000,
-  "resale": 100000000
+  "quantity": 20,
+  "resale": 100000000,
+  "stock": 0
  },
  "Asset:95681420685521": {
   "available": true,
-  "description": "A quiet meadow under a full moon.",
+  "category": "Background",
+  "created": "2026-07-22T15:41:19.789Z",
+  "description": "Un prado tranquilo bajo la luna llena.",
   "limited": [],
-  "name": "Moonlight Meadow",
+  "name": "Prado de luz de luna ",
+  "plus_price": null,
   "price": 200,
-  "resale": null
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
  }
 }
