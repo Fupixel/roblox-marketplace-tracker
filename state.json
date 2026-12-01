@@ -285,6 +285,21 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:74457178768653": {
+  "available": true,
+  "category": "Head Accessories",
+  "created": "2026-10-21T21:47:43.92Z",
+  "description": "Puntos nulos a nada.\nAlgo se agita en la pila de llamadas.\nNo debería haber nada ahí",
+  "limited": [
+   "LimitedUnique"
+  ],
+  "name": "La Estrella Nula",
+  "plus_price": null,
+  "price": 1010101,
+  "quantity": 101,
+  "resale": 3445000,
+  "stock": 0
+ },
  "Asset:76475054135932": {
   "available": true,
   "category": "Lip Makeup",
@@ -348,6 +363,21 @@
   "price": 30,
   "quantity": 0,
   "resale": null,
+  "stock": 0
+ },
+ "Asset:84271337813105": {
+  "available": true,
+  "category": "Full Masks",
+  "created": "2026-10-21T21:47:22.478Z",
+  "description": "Una semilla oscura del otro lado florece en una piedra de tumba.",
+  "limited": [
+   "LimitedUnique"
+  ],
+  "name": "Cabeza de calabaza fantasmal",
+  "plus_price": null,
+  "price": 310000,
+  "quantity": 310,
+  "resale": 1269420,
   "stock": 0
  },
  "Asset:87019331085561": {
