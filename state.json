@@ -169,14 +169,14 @@
   "stock": 0
  },
  "Asset:122679841619004": {
-  "available": true,
+  "available": false,
   "category": "Back Accessories",
   "created": "2026-11-11T18:10:17.536Z",
   "description": "El mejor amigo de un cazador de tesoros.",
   "limited": [],
   "name": "Llave de las maravillas infinitas",
   "plus_price": null,
-  "price": 140,
+  "price": 1,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -192,6 +192,21 @@
   "price": 200,
   "quantity": 0,
   "resale": null,
+  "stock": 0
+ },
+ "Asset:123100016173083": {
+  "available": true,
+  "category": "Head Accessories",
+  "created": "2026-10-30T02:52:29.066Z",
+  "description": "Las guerras de reunificación han terminado. La Federación está completa una vez más. Ella ha usado negro desde entonces.",
+  "limited": [
+   "LimitedUnique"
+  ],
+  "name": "Viuda de la Federación",
+  "plus_price": null,
+  "price": 2000000,
+  "quantity": 13,
+  "resale": 100000000,
   "stock": 0
  },
  "Asset:123317074418230": {
@@ -297,7 +312,7 @@
   "plus_price": null,
   "price": 1010101,
   "quantity": 101,
-  "resale": 3445000,
+  "resale": 3899999,
   "stock": 0
  },
  "Asset:76475054135932": {
@@ -377,7 +392,7 @@
   "plus_price": null,
   "price": 310000,
   "quantity": 310,
-  "resale": 1269420,
+  "resale": 1490000,
   "stock": 0
  },
  "Asset:87019331085561": {
