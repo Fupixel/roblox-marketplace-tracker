@@ -25,6 +25,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:102791988633538": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-10-16T23:44:24.151Z",
+  "description": "El regalo que nunca pasa de moda. Obtén este artículo cuando canjees una tarjeta de regalo de Roblox en minoristas seleccionados en diciembre de 2026.",
+  "limited": [],
+  "name": "Sombrero de copa de tarjetas de regalo pasadas",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:103126651884029": {
   "available": true,
   "category": "Face Makeup",
@@ -38,6 +51,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:106825313795697": {
+  "available": false,
+  "category": "Face Accessories",
+  "created": "2026-11-16T16:19:36.199Z",
+  "description": "Completa el capítulo de notoriedad de The Takeback",
+  "limited": [],
+  "name": "Máscara de comedia metálica dorada",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:107520667004358": {
   "available": true,
   "category": "Background",
@@ -47,6 +73,32 @@
   "name": "Tienda de fideos",
   "plus_price": null,
   "price": 200,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:108094818754289": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-12-02T22:50:53.586Z",
+  "description": "Porque algunas personas son incluso más tranquilas que relajadas.",
+  "limited": [],
+  "name": "Enfriador moderno",
+  "plus_price": null,
+  "price": 100,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:108758317984059": {
+  "available": false,
+  "category": "Back Accessories",
+  "created": "2026-11-16T16:20:07.461Z",
+  "description": "Completa el capítulo de escape de prisión de The Takeback",
+  "limited": [],
+  "name": "Bolsa de viaje de diamante",
+  "plus_price": null,
+  "price": 1,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -77,6 +129,32 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:111989013363143": {
+  "available": false,
+  "category": "Back Accessories",
+  "created": "2026-11-25T16:15:28.385Z",
+  "description": "Un ladrillo, un deseo, una voz a la vez. Juntos, le dimos a los cielos algo para celebrar.",
+  "limited": [],
+  "name": "Serpiente del cielo de terracota",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:112123491456726": {
+  "available": false,
+  "category": "Back Accessories",
+  "created": "2026-11-27T16:56:14.871Z",
+  "description": "¡Sube a la cima de la Montaña de la Perdición en el evento de Batallas RB para ganar estas alas legendarias!",
+  "limited": [],
+  "name": "Alas de Ascensión",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:112857099110745": {
   "available": true,
   "category": "Lip Makeup",
@@ -99,6 +177,19 @@
   "name": "Bolsa de actividades",
   "plus_price": null,
   "price": 140,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:113106574457169": {
+  "available": false,
+  "category": "Back Accessories",
+  "created": "2026-11-25T16:17:15.16Z",
+  "description": "Un intrincado mosaico de ladrillos, lo suficientemente ligero como para volar.",
+  "limited": [],
+  "name": "Monarca del cielo",
+  "plus_price": null,
+  "price": 1,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -164,6 +255,32 @@
   "name": "Destellos de panal",
   "plus_price": null,
   "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:122311174027286": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-11-12T20:34:20.938Z",
+  "description": "Todos los ojos están puestos en ti. Incluso los que no deberían estar observando.",
+  "limited": [],
+  "name": "Calabaza resplandeciente de poder",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:122611186952701": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-11-25T16:19:02.977Z",
+  "description": "Un logro impresionante en sombreros.",
+  "limited": [],
+  "name": "Torre de la cima de las nubes",
+  "plus_price": null,
+  "price": 1,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -235,6 +352,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:124295307948260": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-11-12T20:35:24.863Z",
+  "description": "Ellos construyeron las paredes. Ellos dibujaron las puertas. Nadie les dijo qué estaba esperando al otro lado.",
+  "limited": [],
+  "name": "Calabaza de obsidiana de la perdición",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:124727635686515": {
   "available": true,
   "category": "Head Accessories",
@@ -244,6 +374,45 @@
   "name": "Gorra de Stupa de Arena",
   "plus_price": null,
   "price": 95,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:125858056594681": {
+  "available": false,
+  "category": "Face Accessories",
+  "created": "2026-10-02T22:11:40.93Z",
+  "description": "Directo desde la pista del Polo Norte. Obtén este artículo exclusivo por tiempo limitado cuando canjees códigos de tarjetas de regalo digitales de Robux de Amazon.",
+  "limited": [],
+  "name": "Gafas de estrella del pop de menta",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:128028524100629": {
+  "available": false,
+  "category": "Background",
+  "created": "2026-09-21T21:38:28.818Z",
+  "description": "Un fondo gris pizarra.",
+  "limited": [],
+  "name": "Gris pizarra",
+  "plus_price": null,
+  "price": 100,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:128360847309942": {
+  "available": false,
+  "category": "Back Accessories",
+  "created": "2026-11-25T16:14:21.172Z",
+  "description": "Con cada otoño, otra cola toma forma, ladrillo por ladrillo.",
+  "limited": [],
+  "name": "Colas de ladrillo cubiertas de nieve",
+  "plus_price": null,
+  "price": 1,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -274,6 +443,32 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:135168169950820": {
+  "available": false,
+  "category": "Back Accessories",
+  "created": "2026-10-02T22:07:07.913Z",
+  "description": "Ninguno escapará de tu furia helada y mentolada. Obtén este artículo exclusivo por tiempo limitado cuando canjees códigos de tarjetas de regalo digitales de Robux en Amazon.",
+  "limited": [],
+  "name": "Bazooka de nieve 3000",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:139087671487612": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-11-19T17:18:06.482Z",
+  "description": "¿Cuántos de ustedes asistieron a la fiesta posterior de The Takeback en The Block?",
+  "limited": [],
+  "name": "Auriculares de LUX",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:139249110472535": {
   "available": true,
   "category": "Background",
@@ -300,6 +495,71 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:140114344482247": {
+  "available": false,
+  "category": "Back Accessories",
+  "created": "2026-12-01T01:28:22.8Z",
+  "description": "Las luces parpadean. El teléfono suena. Sientes un pequeño utensilio de cocina tocarte el hombro. Él está aquí.",
+  "limited": [],
+  "name": "Asesino lanzador de hashes",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:70778543512143": {
+  "available": false,
+  "category": "Background",
+  "created": "2026-09-21T21:38:45.553Z",
+  "description": "Un fondo de carbón.",
+  "limited": [],
+  "name": "Carbón",
+  "plus_price": null,
+  "price": 100,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:71234189482046": {
+  "available": false,
+  "category": "Neck Accessories",
+  "created": "2026-11-16T16:18:59.226Z",
+  "description": "Completa el capítulo de emergencia de The Takeback",
+  "limited": [],
+  "name": "Cadena de diamantes de Elbe Jewels",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:71331145485377": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-11-25T16:13:33.425Z",
+  "description": "Un pequeño recordatorio para perseguir aventuras, abrazar la curiosidad y vivir la vida al máximo, como si tuvieras nueve años más.",
+  "limited": [],
+  "name": "Gorra de ladrillo parcheado",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:72066495117016": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-11-25T16:18:10.032Z",
+  "description": "Un recuerdo de un momento fugaz sobre las nubes.",
+  "limited": [],
+  "name": "Cuernos rompedores de nubes",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:74457178768653": {
   "available": true,
   "category": "Head Accessories",
@@ -315,6 +575,19 @@
   "resale": 4994999,
   "stock": 0
  },
+ "Asset:75628874435456": {
+  "available": false,
+  "category": "Neck Accessories",
+  "created": "2026-08-21T19:38:01.428Z",
+  "description": "Consigue el resplandor navideño más alegre. Obtén este artículo exclusivo por tiempo limitado al canjear códigos de tarjetas de regalo digitales de Robux en Amazon.",
+  "limited": [],
+  "name": "Reno LED saltarín",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:76475054135932": {
   "available": true,
   "category": "Lip Makeup",
@@ -324,6 +597,19 @@
   "name": "Labios de Supernova",
   "plus_price": null,
   "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:79286156054996": {
+  "available": false,
+  "category": "Background",
+  "created": "2026-09-21T21:38:12.609Z",
+  "description": "Un fondo rosa rosa.",
+  "limited": [],
+  "name": "Rosa rosa",
+  "plus_price": null,
+  "price": 100,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -380,6 +666,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:84231240736608": {
+  "available": false,
+  "category": "Shoulder Accessories",
+  "created": "2026-11-25T16:12:45.018Z",
+  "description": "Tómate un momento para apreciar las pequeñas cosas. A veces, son las cosas más importantes.",
+  "limited": [],
+  "name": "Brickle y Pebble",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:84271337813105": {
   "available": true,
   "category": "Full Masks",
@@ -395,6 +694,32 @@
   "resale": 1848847,
   "stock": 0
  },
+ "Asset:84933653753631": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-11-17T18:11:03.772Z",
+  "description": "Completa todos los capítulos de The Takeback",
+  "limited": [],
+  "name": "Balaclava adornada con brillos",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:85215003263337": {
+  "available": false,
+  "category": "Neck Accessories",
+  "created": "2026-08-21T16:28:45.414Z",
+  "description": "Un percance navideño se convirtió en una declaración de moda. Se canjea mediante un código de bonificación incluido con las tarjetas de regalo adquiridas directamente desde www.roblox.com/giftcards.",
+  "limited": [],
+  "name": "Nudo de mil luces navideñas",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:87019331085561": {
   "available": true,
   "category": "Background",
@@ -404,6 +729,32 @@
   "name": "Carnaval de medianoche",
   "plus_price": null,
   "price": 200,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:87755540055336": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-11-25T16:11:27.47Z",
+  "description": "Una disposición de ladrillos de zafiro y plumas, suspendida en el aire de la noche.\n\r\nAtrapado por el lanzador de arcos de un administrador durante la Gran Construcción.",
+  "limited": [],
+  "name": "Diadema de ladrillos de zafiro",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:92362988495368": {
+  "available": true,
+  "category": "Face Accessories",
+  "created": "2026-12-02T20:52:41.049Z",
+  "description": "Gafas mecánicas clásicas, finalmente en estilo viridiano.",
+  "limited": [],
+  "name": "Gafas de relojería viridiana",
+  "plus_price": null,
+  "price": 30000,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -432,6 +783,32 @@
   "name": "Prado de luz de luna ",
   "plus_price": null,
   "price": 200,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:96799211528079": {
+  "available": false,
+  "category": "Back Accessories",
+  "created": "2026-11-25T16:16:46.691Z",
+  "description": "Se dice que florece solo en alturas donde las nubes se encuentran con las estrellas.",
+  "limited": [],
+  "name": "La flor ascendente",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:98071526898526": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-11-25T16:10:23.61Z",
+  "description": "Una disposición dorada de ladrillos y plumas, aparentemente inafectada por la gravedad.\n\r\nAtrapado por el lanzador de arcos de un creador de estrellas durante la Gran Construcción.",
+  "limited": [],
+  "name": "Círculo de ladrillos dorados",
+  "plus_price": null,
+  "price": 1,
   "quantity": 0,
   "resale": null,
   "stock": 0
