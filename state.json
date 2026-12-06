@@ -25,6 +25,32 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:102522092102710": {
+  "available": true,
+  "category": "Face Makeup",
+  "created": "2025-12-13T00:12:29.357Z",
+  "description": "Fuiste a buscar un tesoro y regresaste con él. Ojos incrustados de joyas y un labio azul hielo para cuando lo sutil no esté en el mapa.",
+  "limited": [],
+  "name": "Blush de misión de cristal",
+  "plus_price": null,
+  "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:102586991723042": {
+  "available": true,
+  "category": "Face Makeup",
+  "created": "2025-12-13T00:14:29.237Z",
+  "description": "Labios rosados calientes, ojos azules-violetas, y una mariposa que aterrizó y decidió quedarse. Energía de principios de la década de 2000, completamente recargada.",
+  "limited": [],
+  "name": "Y2K Mariposa de Sueño",
+  "plus_price": null,
+  "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:102791988633538": {
   "available": false,
   "category": "Head Accessories",
@@ -45,6 +71,19 @@
   "description": "Un brillo rojo y rosa que destella como una estrella a su máximo esplendor. ¿Reducirlo? Ni de coña.",
   "limited": [],
   "name": "Cara de supernova",
+  "plus_price": null,
+  "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:104414537631915": {
+  "available": true,
+  "category": "Lip Makeup",
+  "created": "2026-03-05T19:06:12.264Z",
+  "description": "Rayas de lavanda suaves y labios púrpuras: el aspecto que obtienes cuando tu cabeza flota más allá de las nubes y continúa yendo. ¿Por qué volver?",
+  "limited": [],
+  "name": "Nueve Labios de Nube",
   "plus_price": null,
   "price": 30,
   "quantity": 0,
@@ -103,6 +142,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:108920301601866": {
+  "available": true,
+  "category": "Eye Makeup",
+  "created": "2026-03-27T19:55:28.471Z",
+  "description": "Brillo rojo y rosa que golpea como una estrella a todo brillo. ¿Destruirlo? No.",
+  "limited": [],
+  "name": "Ojos de supernova",
+  "plus_price": null,
+  "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:109199573202904": {
   "available": false,
   "category": "Neck Accessories",
@@ -136,6 +188,19 @@
   "description": "Negro en el exterior, escarlata profunda sangrando a través del centro.",
   "limited": [],
   "name": "Labio Ombré Oscuro",
+  "plus_price": null,
+  "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:111175479479447": {
+  "available": true,
+  "category": "Eyelashes",
+  "created": "2025-12-03T21:39:18.117Z",
+  "description": "Labios rosados calientes, ojos azules-violetas, y una mariposa que aterrizó y decidió quedarse. Energía de principios de la década de 2000, completamente recargada.",
+  "limited": [],
+  "name": "Pestañas de Sueño Y2K",
   "plus_price": null,
   "price": 30,
   "quantity": 0,
@@ -207,6 +272,32 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:113182821313646": {
+  "available": true,
+  "category": "Eyelashes",
+  "created": "2025-12-03T21:37:23.18Z",
+  "description": "Fuiste a buscar un tesoro y regresaste con él. Ojos incrustados de joyas y un labio azul hielo para cuando lo sutil no esté en el mapa.",
+  "limited": [],
+  "name": "Pestañas de Crystal Quest",
+  "plus_price": null,
+  "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:115181363529368": {
+  "available": true,
+  "category": "Eye Makeup",
+  "created": "2025-12-13T00:07:57.08Z",
+  "description": "Fuiste a buscar un tesoro y regresaste con él. Ojos incrustados de joyas y un labio azul hielo para cuando lo sutil no esté en el mapa.",
+  "limited": [],
+  "name": "Ojos de misión de cristal",
+  "plus_price": null,
+  "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:116154465905462": {
   "available": true,
   "category": "Eyelashes",
@@ -214,6 +305,19 @@
   "description": "Puntas afiladas y líneas gruesas que no creen en la sutileza.",
   "limited": [],
   "name": "Pestañas puntiagudas",
+  "plus_price": null,
+  "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:116602463707612": {
+  "available": true,
+  "category": "Lip Makeup",
+  "created": "2025-12-13T00:16:56.78Z",
+  "description": "Fuiste a buscar un tesoro y regresaste con él. Ojos incrustados de joyas y un labio azul hielo para cuando lo sutil no esté en el mapa.",
+  "limited": [],
+  "name": "Labios de Crystal Quest",
   "plus_price": null,
   "price": 30,
   "quantity": 0,
@@ -229,6 +333,19 @@
   "name": "Pared de graffiti",
   "plus_price": null,
   "price": 200,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:117962217954484": {
+  "available": true,
+  "category": "Face Makeup",
+  "created": "2026-03-05T19:09:19.748Z",
+  "description": "Rayas de lavanda suaves y labios púrpuras: el aspecto que obtienes cuando tu cabeza flota más allá de las nubes y continúa yendo. ¿Por qué volver?",
+  "limited": [],
+  "name": "Destellos de Nueve Nubes",
+  "plus_price": null,
+  "price": 30,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -259,6 +376,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:121987723312005": {
+  "available": true,
+  "category": "Lip Makeup",
+  "created": "2026-03-05T19:20:44.548Z",
+  "description": "Escamas iridiscentes, un suave labio rosa y un brillo que parece que acabas de salir de algún lugar mágico. Los habitantes de la tierra nunca podrían.",
+  "limited": [],
+  "name": "Labios de Sirena",
+  "plus_price": null,
+  "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:122021150352896": {
   "available": true,
   "category": "Face Makeup",
@@ -266,6 +396,19 @@
   "description": "Oro cabeza a cabeza con un detalle que dice que no viniste a mezclarte. Dulce por fuera, en negrita por debajo.",
   "limited": [],
   "name": "Destellos de panal",
+  "plus_price": null,
+  "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:122168239216290": {
+  "available": true,
+  "category": "Face Makeup",
+  "created": "2026-03-05T19:10:14.402Z",
+  "description": "Rayas de lavanda suaves y labios púrpuras: el aspecto que obtienes cuando tu cabeza flota más allá de las nubes y continúa yendo. ¿Por qué volver?",
+  "limited": [],
+  "name": "Nubes de Nueve Nubes",
   "plus_price": null,
   "price": 30,
   "quantity": 0,
@@ -281,6 +424,19 @@
   "name": "Calabaza resplandeciente de poder",
   "plus_price": null,
   "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:122560696705970": {
+  "available": true,
+  "category": "Eye Makeup",
+  "created": "2026-03-05T19:25:08.771Z",
+  "description": "Escamas iridiscentes, un labio rosa suave y un brillo que parece que acabas de emerger de algún lugar mágico. Los habitantes de la tierra nunca podrían.",
+  "limited": [],
+  "name": "Ojos de Sirena",
+  "plus_price": null,
+  "price": 30,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -404,6 +560,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:125810748592920": {
+  "available": true,
+  "category": "Face Makeup",
+  "created": "2025-12-13T00:12:56.54Z",
+  "description": "Fuiste a buscar un tesoro y regresaste con él. Ojos incrustados de joyas y un labio azul hielo para cuando lo sutil no esté en el mapa.",
+  "limited": [],
+  "name": "Cara de misión de cristal",
+  "plus_price": null,
+  "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:125858056594681": {
   "available": false,
   "category": "Face Accessories",
@@ -443,6 +612,58 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:130003039476849": {
+  "available": true,
+  "category": "Eyebrows",
+  "created": "2025-12-03T21:35:26.407Z",
+  "description": "Labios rosados calientes, ojos azules-violetas, y una mariposa que aterrizó y decidió quedarse. Energía de principios de la década de 2000, completamente recargada.",
+  "limited": [],
+  "name": "Cejas de Sueño Y2K",
+  "plus_price": null,
+  "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:130365390192045": {
+  "available": true,
+  "category": "Eye Makeup",
+  "created": "2025-12-13T00:08:50.18Z",
+  "description": "Labios rosados brillantes, ojos azul-violeta y una mariposa que aterrizó y decidió quedarse. Energía de principios de los 2000, totalmente recargada.",
+  "limited": [],
+  "name": "Y2K Ojos de Sueño",
+  "plus_price": null,
+  "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:130700043557379": {
+  "available": true,
+  "category": "Lip Makeup",
+  "created": "2025-12-13T00:17:48.083Z",
+  "description": "Labios rosados calientes, ojos azules-violetas, y una mariposa que aterrizó y decidió quedarse. Energía de principios de la década de 2000, completamente recargada.",
+  "limited": [],
+  "name": "Labios de Sueño Y2K",
+  "plus_price": null,
+  "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:131554744089786": {
+  "available": true,
+  "category": "Face Makeup",
+  "created": "2025-12-13T00:11:25.263Z",
+  "description": "Ojos ahumados oscuros, un labio rojo audaz y un brillo suficiente para atrapar la luz. Para noches que comienzan tarde y nunca terminan.",
+  "limited": [],
+  "name": "Cara de humo y terciopelo",
+  "plus_price": null,
+  "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:132272208178794": {
   "available": true,
   "category": "Background",
@@ -463,6 +684,19 @@
   "description": "Cobre cálido que se desvanece en un negro profundo como la última luz de una puesta de sol que casi perdiste.",
   "limited": [],
   "name": "Ojos ahumados de bronce quemado",
+  "plus_price": null,
+  "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:133324450574810": {
+  "available": true,
+  "category": "Face Makeup",
+  "created": "2026-03-05T19:24:45.096Z",
+  "description": "Escamas iridiscentes, un suave labio rosa y un brillo que parece que acabas de salir de algún lugar mágico. Los habitantes de la tierra nunca podrían.",
+  "limited": [],
+  "name": "Escamas de Sirena",
   "plus_price": null,
   "price": 30,
   "quantity": 0,
@@ -504,6 +738,19 @@
   "name": "Valle Antiguo",
   "plus_price": null,
   "price": 200,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:139316261425013": {
+  "available": true,
+  "category": "Face Makeup",
+  "created": "2026-03-05T19:24:14.507Z",
+  "description": "Escamas iridiscentes, un suave labio rosa y un brillo que parece que acabas de salir de algún lugar mágico. Los habitantes de la tierra nunca podrían.",
+  "limited": [],
+  "name": "Cara de Sirena",
+  "plus_price": null,
+  "price": 30,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -627,6 +874,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:77679141505947": {
+  "available": true,
+  "category": "Face Makeup",
+  "created": "2025-12-13T00:14:52.903Z",
+  "description": "Labios rosados calientes, ojos azules-violetas, y una mariposa que aterrizó y decidió quedarse. Energía de principios de la década de 2000, completamente recargada.",
+  "limited": [],
+  "name": "Blush de Sueño Y2K",
+  "plus_price": null,
+  "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:79286156054996": {
   "available": false,
   "category": "Background",
@@ -679,6 +939,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:82477874967872": {
+  "available": true,
+  "category": "Eyebrows",
+  "created": "2025-12-03T21:31:31.917Z",
+  "description": "Ojos dorados, labio rojo, cejas limpias. No se necesitan extras, ya tienes la parte.",
+  "limited": [],
+  "name": "Cejas del personaje principal",
+  "plus_price": null,
+  "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:83371670374297": {
   "available": true,
   "category": "Eye Makeup",
@@ -717,7 +990,7 @@
   "plus_price": null,
   "price": 310000,
   "quantity": 310,
-  "resale": 1599990,
+  "resale": 1745000,
   "stock": 0
  },
  "Asset:84933653753631": {
@@ -759,6 +1032,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:87427894313112": {
+  "available": true,
+  "category": "Lip Makeup",
+  "created": "2025-12-13T00:17:25.323Z",
+  "description": "Ojos dorados, labio rojo, cejas limpias. No se necesitan extras, ya tienes la parte.",
+  "limited": [],
+  "name": "Labios del personaje principal",
+  "plus_price": null,
+  "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:87755540055336": {
   "available": false,
   "category": "Head Accessories",
@@ -768,6 +1054,32 @@
   "name": "Diadema de ladrillos de zafiro",
   "plus_price": null,
   "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:89610303708933": {
+  "available": true,
+  "category": "Eyelashes",
+  "created": "2025-12-03T21:36:45.697Z",
+  "description": "Ojos dorados, labio rojo, cejas limpias. No se necesitan extras, ya tienes la parte.",
+  "limited": [],
+  "name": "Pestañas del personaje principal",
+  "plus_price": null,
+  "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:90010535482282": {
+  "available": true,
+  "category": "Eye Makeup",
+  "created": "2025-12-13T00:08:22.63Z",
+  "description": "Ojos dorados, labio rojo, cejas limpias. No se necesitan extras, ya tienes la parte.",
+  "limited": [],
+  "name": "Ojos del personaje principal",
+  "plus_price": null,
+  "price": 30,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -811,6 +1123,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:93336361109642": {
+  "available": true,
+  "category": "Eyebrows",
+  "created": "2025-12-03T21:32:27.483Z",
+  "description": "Fuiste a buscar un tesoro y regresaste con él. Ojos incrustados de joyas y un labio azul hielo para cuando lo sutil no esté en el mapa.",
+  "limited": [],
+  "name": "Cejas de misión de cristal",
+  "plus_price": null,
+  "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:93762663362787": {
   "available": true,
   "category": "Full Masks",
@@ -835,6 +1160,32 @@
   "name": "Prado de luz de luna ",
   "plus_price": null,
   "price": 200,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:96683125823227": {
+  "available": true,
+  "category": "Eye Makeup",
+  "created": "2026-03-05T19:10:36.75Z",
+  "description": "Rayas de lavanda suaves y labios púrpuras: el aspecto que obtienes cuando tu cabeza flota más allá de las nubes y continúa yendo. ¿Por qué volver?",
+  "limited": [],
+  "name": "Nueve Ojos de Nube",
+  "plus_price": null,
+  "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:96752799518977": {
+  "available": true,
+  "category": "Face Makeup",
+  "created": "2025-12-13T00:13:22.14Z",
+  "description": "Ojos dorados, labio rojo, cejas limpias. No se necesitan extras, ya tienes la parte.",
+  "limited": [],
+  "name": "Cara del personaje principal",
+  "plus_price": null,
+  "price": 30,
   "quantity": 0,
   "resale": null,
   "stock": 0
