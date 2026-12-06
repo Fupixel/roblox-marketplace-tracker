@@ -103,6 +103,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:109199573202904": {
+  "available": false,
+  "category": "Neck Accessories",
+  "created": "2026-12-03T19:44:14.39Z",
+  "description": "¡Vota por tus nominados favoritos en los Premios del Juego en The Block!",
+  "limited": [],
+  "name": "Collar WASD",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:110186870615643": {
   "available": true,
   "category": "Face Makeup",
@@ -359,6 +372,19 @@
   "description": "Ellos construyeron las paredes. Ellos dibujaron las puertas. Nadie les dijo qué estaba esperando al otro lado.",
   "limited": [],
   "name": "Calabaza de obsidiana de la perdición",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:124568398692793": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-12-03T19:00:00.087Z",
+  "description": "El visor ha regresado, en su forma más resistente hasta la fecha. Exclusivo para suscriptores Plus.",
+  "limited": [],
+  "name": "Visor Korbonix Plus",
   "plus_price": null,
   "price": 1,
   "quantity": 0,
@@ -746,8 +772,21 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:91015468522311": {
+  "available": false,
+  "category": "Back Accessories",
+  "created": "2026-12-03T19:45:25.178Z",
+  "description": "¡Únete a The Block durante la transmisión en vivo de los Premios del Juego 2026!",
+  "limited": [],
+  "name": "Alas de los Premios del Juego",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:92362988495368": {
-  "available": true,
+  "available": false,
   "category": "Face Accessories",
   "created": "2026-12-02T20:52:41.049Z",
   "description": "Gafas mecánicas clásicas, finalmente en estilo viridiano.",
@@ -755,6 +794,19 @@
   "name": "Gafas de relojería viridiana",
   "plus_price": null,
   "price": 30000,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:93251876472765": {
+  "available": false,
+  "category": "Face Accessories",
+  "created": "2026-12-02T22:48:02.567Z",
+  "description": "Ser cuadrado ha sido de moda desde 2010. Las lentes ahora llevan el logo de Plus unas docenas de veces, en caso de que alguien no lo note.",
+  "limited": [],
+  "name": "Gafas de sol de Days-igner Plus",
+  "plus_price": null,
+  "price": 1000,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -794,6 +846,19 @@
   "description": "Se dice que florece solo en alturas donde las nubes se encuentran con las estrellas.",
   "limited": [],
   "name": "La flor ascendente",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:97288328721681": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-12-03T19:44:47.613Z",
+  "description": "¡Felicidades a TTK Testing por ser nominados a los Premios de los Juegos 2026!",
+  "limited": [],
+  "name": "Casco TTK",
   "plus_price": null,
   "price": 1,
   "quantity": 0,
