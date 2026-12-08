@@ -25,6 +25,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:100941878599067": {
+  "available": false,
+  "category": "Full Masks",
+  "created": "2026-09-14T22:48:04.843Z",
+  "description": "Tallado una vez, iluminado para siempre.",
+  "limited": [],
+  "name": "Calabaza eterna",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:102522092102710": {
   "available": true,
   "category": "Face Makeup",
@@ -51,6 +64,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:102766001889877": {
+  "available": false,
+  "category": "Background",
+  "created": "2026-09-21T21:36:33.273Z",
+  "description": "Un fondo azul verdoso.",
+  "limited": [],
+  "name": "Azul Verde",
+  "plus_price": null,
+  "price": 100,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:102791988633538": {
   "available": false,
   "category": "Head Accessories",
@@ -63,6 +89,19 @@
   "quantity": 0,
   "resale": null,
   "stock": 0
+ },
+ "Asset:103086793856703": {
+  "available": null,
+  "category": "Lip Makeup",
+  "created": "2026-11-11T00:47:05.16Z",
+  "description": "",
+  "limited": [],
+  "name": "Labios_01",
+  "plus_price": null,
+  "price": null,
+  "quantity": null,
+  "resale": null,
+  "stock": null
  },
  "Asset:103126651884029": {
   "available": true,
@@ -168,6 +207,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:110155886484686": {
+  "available": null,
+  "category": "Face Makeup",
+  "created": "2026-11-11T00:46:09.94Z",
+  "description": "",
+  "limited": [],
+  "name": "Cara_01",
+  "plus_price": null,
+  "price": null,
+  "quantity": null,
+  "resale": null,
+  "stock": null
+ },
  "Asset:110186870615643": {
   "available": true,
   "category": "Face Makeup",
@@ -209,7 +261,7 @@
  },
  "Asset:111989013363143": {
   "available": false,
-  "category": "Back Accessories",
+  "category": "Front Accessories",
   "created": "2026-11-25T16:15:28.385Z",
   "description": "Un ladrillo, un deseo, una voz a la vez. Juntos, le dimos a los cielos algo para celebrar.",
   "limited": [],
@@ -227,6 +279,19 @@
   "description": "¡Sube a la cima de la Montaña de la Perdición en el evento de Batallas RB para ganar estas alas legendarias!",
   "limited": [],
   "name": "Alas de Ascensión",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:112356793831288": {
+  "available": false,
+  "category": "Back Accessories",
+  "created": "2026-12-01T17:53:40.481Z",
+  "description": "La mochila oficial de la competencia de creadores.",
+  "limited": [],
+  "name": "Equipo de enfrentamiento de creadores naranja - Mochila",
   "plus_price": null,
   "price": 1,
   "quantity": 0,
@@ -324,6 +389,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:116647855714263": {
+  "available": false,
+  "category": "Background",
+  "created": "2026-09-21T21:35:38.226Z",
+  "description": "Un fondo ámbar.",
+  "limited": [],
+  "name": "Ámbar",
+  "plus_price": null,
+  "price": 10,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:116956243809295": {
   "available": true,
   "category": "Background",
@@ -375,6 +453,19 @@
   "quantity": 0,
   "resale": null,
   "stock": 0
+ },
+ "Asset:121600197695540": {
+  "available": null,
+  "category": "Eye Makeup",
+  "created": "2026-11-11T00:46:52.886Z",
+  "description": "",
+  "limited": [],
+  "name": "Ojos_01",
+  "plus_price": null,
+  "price": null,
+  "quantity": null,
+  "resale": null,
+  "stock": null
  },
  "Asset:121987723312005": {
   "available": true,
@@ -467,6 +558,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:122989298776415": {
+  "available": false,
+  "category": "Background",
+  "created": "2026-09-21T21:35:55.981Z",
+  "description": "Un fondo verde oliva.",
+  "limited": [],
+  "name": "Verde oliva",
+  "plus_price": null,
+  "price": 100,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:123081451937252": {
   "available": true,
   "category": "Background",
@@ -504,6 +608,19 @@
   "name": "Patio de recreo de hormigón",
   "plus_price": null,
   "price": 200,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:123695361944268": {
+  "available": false,
+  "category": "Background",
+  "created": "2026-09-21T21:35:19.441Z",
+  "description": "Un fondo naranja de calabaza.",
+  "limited": [],
+  "name": "Calabaza naranja",
+  "plus_price": null,
+  "price": 10,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -664,6 +781,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:131991301074561": {
+  "available": null,
+  "category": "Face Makeup",
+  "created": "2026-11-11T00:46:29.667Z",
+  "description": "",
+  "limited": [],
+  "name": "Cara_02",
+  "plus_price": null,
+  "price": null,
+  "quantity": null,
+  "resale": null,
+  "stock": null
+ },
  "Asset:132272208178794": {
   "available": true,
   "category": "Background",
@@ -690,6 +820,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:133224540588474": {
+  "available": false,
+  "category": "Face Accessories",
+  "created": "2026-09-14T22:44:38.882Z",
+  "description": "Mantente más caliente que el horno del que salieron.",
+  "limited": [],
+  "name": "Bastones de tambor de oreja",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:133324450574810": {
   "available": true,
   "category": "Face Makeup",
@@ -703,6 +846,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:133696669937680": {
+  "available": false,
+  "category": "Back Accessories",
+  "created": "2026-12-02T22:50:00.32Z",
+  "description": "Oh, dime, ¿has reclamado / el quinto día de los días Plus / estas alas negras y azules / antes de que se fueran volando?",
+  "limited": [],
+  "name": "Alas de gloria adicional",
+  "plus_price": null,
+  "price": 1000,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:135168169950820": {
   "available": false,
   "category": "Back Accessories",
@@ -710,6 +866,19 @@
   "description": "Ninguno escapará de tu furia helada y mentolada. Obtén este artículo exclusivo por tiempo limitado cuando canjees códigos de tarjetas de regalo digitales de Robux en Amazon.",
   "limited": [],
   "name": "Bazooka de nieve 3000",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:136277532933131": {
+  "available": false,
+  "category": "Back Accessories",
+  "created": "2026-12-01T17:54:01.493Z",
+  "description": "La mochila oficial de la competencia de creadores.",
+  "limited": [],
+  "name": "Equipo de enfrentamiento de creadores amarillo - Mochila",
   "plus_price": null,
   "price": 1,
   "quantity": 0,
@@ -794,6 +963,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:70975654675005": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-12-03T19:37:27.415Z",
+  "description": "¿De dónde proviene Korbonix? ¿Cómo se fabrica? Aún no lo sabemos, pero sí sabemos que es muy bueno para hacer conos de tráfico. Quizás un poco demasiado bueno...",
+  "limited": [],
+  "name": "Cono de tráfico de Korbonix",
+  "plus_price": null,
+  "price": 100,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:71234189482046": {
   "available": false,
   "category": "Neck Accessories",
@@ -845,7 +1027,7 @@
   "plus_price": null,
   "price": 1010101,
   "quantity": 101,
-  "resale": 5000000,
+  "resale": 4999999,
   "stock": 0
  },
  "Asset:75628874435456": {
@@ -855,6 +1037,32 @@
   "description": "Consigue el resplandor navideño más alegre. Obtén este artículo exclusivo por tiempo limitado al canjear códigos de tarjetas de regalo digitales de Robux en Amazon.",
   "limited": [],
   "name": "Reno LED saltarín",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:75797463275757": {
+  "available": false,
+  "category": "Background",
+  "created": "2026-09-21T21:37:52.251Z",
+  "description": "Un fondo de orquídea.",
+  "limited": [],
+  "name": "Orquídea",
+  "plus_price": null,
+  "price": 100,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:76150480757874": {
+  "available": false,
+  "category": "Back Accessories",
+  "created": "2026-12-01T18:16:19.485Z",
+  "description": "La mochila oficial de la competencia de creadores.",
+  "limited": [],
+  "name": "Enfrentamiento de creadores Equipo Verde - Mochila",
   "plus_price": null,
   "price": 1,
   "quantity": 0,
@@ -913,6 +1121,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:80522783665504": {
+  "available": false,
+  "category": "Background",
+  "created": "2026-09-21T21:37:12.983Z",
+  "description": "Un fondo azul brillante.",
+  "limited": [],
+  "name": "Azul brillante",
+  "plus_price": null,
+  "price": 100,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:81421947324360": {
   "available": true,
   "category": "Background",
@@ -935,6 +1156,19 @@
   "name": "Ojos de nido de abeja",
   "plus_price": null,
   "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:81659315341055": {
+  "available": false,
+  "category": "Back Accessories",
+  "created": "2026-12-01T17:53:02.841Z",
+  "description": "La mochila oficial de la competencia de creadores.",
+  "limited": [],
+  "name": "Equipo Rojo de Enfrentamiento de Creadores - Mochila",
+  "plus_price": null,
+  "price": 1,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -990,7 +1224,7 @@
   "plus_price": null,
   "price": 310000,
   "quantity": 310,
-  "resale": 1676767,
+  "resale": 1599000,
   "stock": 0
  },
  "Asset:84933653753631": {
@@ -1015,6 +1249,19 @@
   "name": "Nudo de mil luces navideñas",
   "plus_price": null,
   "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:86732360563445": {
+  "available": false,
+  "category": "Background",
+  "created": "2026-09-21T21:37:32.181Z",
+  "description": "Un fondo de lavanda.",
+  "limited": [],
+  "name": "Lavanda",
+  "plus_price": null,
+  "price": 100,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -1058,6 +1305,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:87947078063795": {
+  "available": false,
+  "category": "Background",
+  "created": "2026-09-21T21:36:15.461Z",
+  "description": "Un fondo verde hoja.",
+  "limited": [],
+  "name": "Verde hoja",
+  "plus_price": null,
+  "price": 100,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:89610303708933": {
   "available": true,
   "category": "Eyelashes",
@@ -1084,6 +1344,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:90388630337487": {
+  "available": false,
+  "category": "Background",
+  "created": "2026-09-21T21:36:52.357Z",
+  "description": "Un fondo azul océano.",
+  "limited": [],
+  "name": "Azul océano",
+  "plus_price": null,
+  "price": 100,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:91015468522311": {
   "available": false,
   "category": "Back Accessories",
@@ -1106,6 +1379,19 @@
   "name": "Gafas de relojería viridiana",
   "plus_price": null,
   "price": 30000,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:92849137408622": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-09-14T22:41:01.075Z",
+  "description": "Calienta la cabeza y el corazón.",
+  "limited": [],
+  "name": "Taza acogedora",
+  "plus_price": null,
+  "price": 1,
   "quantity": 0,
   "resale": null,
   "stock": 0
