@@ -872,6 +872,21 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:135609592452959": {
+  "available": true,
+  "category": "Head Accessories",
+  "created": "2026-09-15T20:47:14.06Z",
+  "description": "¡EL DÍA DE TU CUMPLEAÑOS ES TU MUERTE!",
+  "limited": [
+   "LimitedUnique"
+  ],
+  "name": "Cubo de cumpleaños congelado angustioso de la perdición ",
+  "plus_price": null,
+  "price": 100000,
+  "quantity": 851,
+  "resale": 129999,
+  "stock": 0
+ },
  "Asset:136277532933131": {
   "available": false,
   "category": "Back Accessories",
@@ -1027,7 +1042,7 @@
   "plus_price": null,
   "price": 1010101,
   "quantity": 101,
-  "resale": 4999999,
+  "resale": 4800000,
   "stock": 0
  },
  "Asset:75628874435456": {
