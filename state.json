@@ -884,7 +884,7 @@
   "plus_price": null,
   "price": 100000,
   "quantity": 851,
-  "resale": 129999,
+  "resale": 114999,
   "stock": 0
  },
  "Asset:136277532933131": {
@@ -1042,7 +1042,7 @@
   "plus_price": null,
   "price": 1010101,
   "quantity": 101,
-  "resale": 4800000,
+  "resale": 4999999,
   "stock": 0
  },
  "Asset:75628874435456": {
@@ -1239,7 +1239,7 @@
   "plus_price": null,
   "price": 310000,
   "quantity": 310,
-  "resale": 1599000,
+  "resale": 1575000,
   "stock": 0
  },
  "Asset:84933653753631": {
