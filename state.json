@@ -884,7 +884,7 @@
   "plus_price": null,
   "price": 100000,
   "quantity": 851,
-  "resale": 109990,
+  "resale": 99999,
   "stock": 0
  },
  "Asset:136277532933131": {
@@ -1042,7 +1042,7 @@
   "plus_price": null,
   "price": 1010101,
   "quantity": 101,
-  "resale": 4750000,
+  "resale": 4300000,
   "stock": 0
  },
  "Asset:75628874435456": {
@@ -1239,7 +1239,7 @@
   "plus_price": null,
   "price": 310000,
   "quantity": 310,
-  "resale": 1575000,
+  "resale": 1550000,
   "stock": 0
  },
  "Asset:84933653753631": {
@@ -1513,6 +1513,19 @@
   "name": "Casco TTK",
   "plus_price": null,
   "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:97391349903076": {
+  "available": true,
+  "category": "Full Masks",
+  "created": "2026-12-08T18:12:26.137Z",
+  "description": "Conoce a Podori, la mascota oficial de la Policía Nacional de Corea! Llega a la etapa final de \"Escape de delitos cibernéticos\", una campaña de prevención de delitos cibernéticos junto a la Agencia de Policía de la provincia de Gyeonggi Bukbu, para desbloquear este artículo.",
+  "limited": [],
+  "name": "Cabeza de mascota de Podori",
+  "plus_price": null,
+  "price": 0,
   "quantity": 0,
   "resale": null,
   "stock": 0
