@@ -116,6 +116,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:103271384871218": {
+  "available": false,
+  "category": "Back Accessories",
+  "created": "2026-12-09T17:40:07.597Z",
+  "description": "Estas son las herramientas necesarias para construir el futuro. Además, tienen un aspecto muy elegante.",
+  "limited": [],
+  "name": "Paquete de herramientas mejorado",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:104414537631915": {
   "available": true,
   "category": "Lip Makeup",
@@ -229,6 +242,19 @@
   "name": "Cara de nido de abeja",
   "plus_price": null,
   "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:110655049174698": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-12-08T17:41:02.319Z",
+  "description": "Para un casco de seguridad, no hay nada más difícil que esto.",
+  "limited": [],
+  "name": "Casco de seguridad Korbonix Plus",
+  "plus_price": null,
+  "price": 100,
   "quantity": 0,
   "resale": null,
   "stock": 0
