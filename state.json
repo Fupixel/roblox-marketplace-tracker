@@ -38,6 +38,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:102307731420515": {
+  "available": true,
+  "category": "Back Accessories",
+  "created": "2025-09-08T20:04:58.047Z",
+  "description": "Cuando la inspiración golpea, ahora puedes contraatacar.",
+  "limited": [],
+  "name": "Paquete de cepillos de lona amplificada",
+  "plus_price": null,
+  "price": 140,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:102522092102710": {
   "available": true,
   "category": "Face Makeup",
@@ -116,6 +129,21 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:103238843491175": {
+  "available": true,
+  "category": "Head Accessories",
+  "created": "2025-09-08T22:10:21.76Z",
+  "description": "Voltea el tablero, no la tapa.",
+  "limited": [
+   "Limited"
+  ],
+  "name": "Sombrero con Cola",
+  "plus_price": null,
+  "price": 1000,
+  "quantity": 17295,
+  "resale": 1077,
+  "stock": 0
+ },
  "Asset:103271384871218": {
   "available": false,
   "category": "Back Accessories",
@@ -128,6 +156,21 @@
   "quantity": 0,
   "resale": null,
   "stock": 0
+ },
+ "Asset:103851361938518": {
+  "available": true,
+  "category": "Waist Accessories",
+  "created": "2025-06-30T17:58:18.443Z",
+  "description": "¿Qué tipo de flores brotan de un huevo? Eggonias.",
+  "limited": [
+   "Limited"
+  ],
+  "name": "Maceta de Tereggcotta",
+  "plus_price": null,
+  "price": 500,
+  "quantity": 4683,
+  "resale": 559,
+  "stock": 1
  },
  "Asset:104414537631915": {
   "available": true,
@@ -155,6 +198,34 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:106860126788672": {
+  "available": true,
+  "category": "Lip Makeup",
+  "created": "2025-12-13T00:16:33.547Z",
+  "description": "Ojos ahumados oscuros, un labio rojo audaz y un brillo suficiente para atrapar la luz. Para noches que comienzan tarde y nunca terminan.",
+  "limited": [],
+  "name": "Labios de humo y terciopelo",
+  "plus_price": null,
+  "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:107334338147739": {
+  "available": true,
+  "category": "Back Accessories",
+  "created": "2025-10-21T17:59:54.113Z",
+  "description": "Por lo tanto, no envíes a saber por quién suena la campana. Toca por ti.",
+  "limited": [
+   "Limited"
+  ],
+  "name": "El Requiem",
+  "plus_price": null,
+  "price": 400,
+  "quantity": 27110,
+  "resale": 2100,
+  "stock": 0
+ },
  "Asset:107520667004358": {
   "available": true,
   "category": "Background",
@@ -166,6 +237,21 @@
   "price": 200,
   "quantity": 0,
   "resale": null,
+  "stock": 0
+ },
+ "Asset:107587989163065": {
+  "available": true,
+  "category": "Head Accessories",
+  "created": "2025-09-08T22:12:17.833Z",
+  "description": "Tu propio iniciador de fiesta personal.",
+  "limited": [
+   "Limited"
+  ],
+  "name": "Amigo de la Boombox",
+  "plus_price": null,
+  "price": 500,
+  "quantity": 8092,
+  "resale": 363,
   "stock": 0
  },
  "Asset:108094818754289": {
@@ -350,6 +436,21 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:113052554269760": {
+  "available": true,
+  "category": "Head Accessories",
+  "created": "2025-10-21T17:53:06.273Z",
+  "description": "¿Una luz de la antigua mina de Hickory? Imposible. Esa fosa no ha sido trabajada desde la última cueva. Y te alejarás de ella si sabes lo que es bueno para ti. La gente dice que está maldita...",
+  "limited": [
+   "Limited"
+  ],
+  "name": "Linterna del Minero Entombado",
+  "plus_price": null,
+  "price": 1195,
+  "quantity": 7252,
+  "resale": 950,
+  "stock": 0
+ },
  "Asset:113106574457169": {
   "available": false,
   "category": "Back Accessories",
@@ -370,6 +471,34 @@
   "description": "Fuiste a buscar un tesoro y regresaste con él. Ojos incrustados de joyas y un labio azul hielo para cuando lo sutil no esté en el mapa.",
   "limited": [],
   "name": "Pestañas de Crystal Quest",
+  "plus_price": null,
+  "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:113598419875472": {
+  "available": true,
+  "category": "Head Accessories",
+  "created": "2025-10-21T17:55:00.817Z",
+  "description": "Si bien la mayoría de las valquirias se han comprometido con Freya, algunas han cambiado su lealtad al inframundo.",
+  "limited": [
+   "Limited"
+  ],
+  "name": "Valquiria Helsworn",
+  "plus_price": null,
+  "price": 12500,
+  "quantity": 13811,
+  "resale": 19400,
+  "stock": 0
+ },
+ "Asset:115110380254480": {
+  "available": true,
+  "category": "Face Makeup",
+  "created": "2025-12-13T00:11:51.073Z",
+  "description": "Ojos ahumados oscuros, un labio rojo audaz y justo la cantidad suficiente de brillo para captar la luz. Para noches que comienzan tarde y nunca terminan.",
+  "limited": [],
+  "name": "Contorno de humo y terciopelo",
   "plus_price": null,
   "price": 30,
   "quantity": 0,
@@ -463,6 +592,19 @@
   "name": "Aliento de estrellas",
   "plus_price": null,
   "price": 0,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:120397398547192": {
+  "available": true,
+  "category": "Eyebrows",
+  "created": "2025-12-03T21:29:58.47Z",
+  "description": "Ojos ahumados oscuros, un labio rojo audaz y un brillo suficiente para atrapar la luz. Para noches que comienzan tarde y nunca terminan.",
+  "limited": [],
+  "name": "Cejas de humo y terciopelo ",
+  "plus_price": null,
+  "price": 30,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -677,6 +819,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:124390911016506": {
+  "available": true,
+  "category": "Eye Makeup",
+  "created": "2025-12-13T00:07:28.033Z",
+  "description": "Ojos ahumados oscuros, un labio rojo audaz y un brillo suficiente para atrapar la luz. Para noches que comienzan tarde y nunca terminan.",
+  "limited": [],
+  "name": "Ojos de humo y terciopelo",
+  "plus_price": null,
+  "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:124568398692793": {
   "available": false,
   "category": "Head Accessories",
@@ -699,6 +854,19 @@
   "name": "Gorra de Stupa de Arena",
   "plus_price": null,
   "price": 95,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:124907916662625": {
+  "available": true,
+  "category": "Face Makeup",
+  "created": "2025-12-13T00:10:15.77Z",
+  "description": "Estrellas doradas, una luna creciente y un brillo que dice que no perteneces a este planeta.",
+  "limited": [],
+  "name": "Cara Celestial",
+  "plus_price": null,
+  "price": 30,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -729,6 +897,21 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:126892292563296": {
+  "available": true,
+  "category": "Face Accessories",
+  "created": "2025-10-21T17:56:19.29Z",
+  "description": "Me está observando ahora mismo, ¿verdad?",
+  "limited": [
+   "Limited"
+  ],
+  "name": "Bandana de más allá ",
+  "plus_price": null,
+  "price": 700,
+  "quantity": 19981,
+  "resale": 734,
+  "stock": 0
+ },
  "Asset:128028524100629": {
   "available": false,
   "category": "Background",
@@ -738,6 +921,19 @@
   "name": "Gris pizarra",
   "plus_price": null,
   "price": 100,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:128355658815589": {
+  "available": true,
+  "category": "Eye Makeup",
+  "created": "2025-12-13T00:06:50.087Z",
+  "description": "Estrellas doradas, una luna creciente y un brillo que dice que no perteneces a este planeta.",
+  "limited": [],
+  "name": "Ojos Celestiales",
+  "plus_price": null,
+  "price": 30,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -819,6 +1015,19 @@
   "quantity": null,
   "resale": null,
   "stock": null
+ },
+ "Asset:132160833569771": {
+  "available": true,
+  "category": "Back Accessories",
+  "created": "2025-10-27T16:21:52.593Z",
+  "description": "¡Llamando a todas las apotecas y alquimistas! Muestra tu dedicación al arte de hacer pociones con el estante trasero del fabricante de pociones, disponible ahora en el mercado.",
+  "limited": [],
+  "name": "Estante del fabricante de pociones",
+  "plus_price": null,
+  "price": 140,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
  },
  "Asset:132272208178794": {
   "available": true,
@@ -910,7 +1119,7 @@
   "plus_price": null,
   "price": 100000,
   "quantity": 851,
-  "resale": 99999,
+  "resale": 114999,
   "stock": 0
  },
  "Asset:136277532933131": {
@@ -1056,6 +1265,36 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:74029346462094": {
+  "available": true,
+  "category": "Head Accessories",
+  "created": "2025-10-21T17:58:21.427Z",
+  "description": "Solo no preguntes qué le pasó al dueño anterior del sombrero.",
+  "limited": [
+   "Limited"
+  ],
+  "name": "Fedora de Tiempo Espectro",
+  "plus_price": null,
+  "price": 3000,
+  "quantity": 10079,
+  "resale": 1500,
+  "stock": 0
+ },
+ "Asset:74352108338901": {
+  "available": true,
+  "category": "Front Accessories",
+  "created": "2025-06-30T17:53:33.13Z",
+  "description": "Para los que les gustan sus huevos jammy.",
+  "limited": [
+   "Limited"
+  ],
+  "name": "Heggphones de Sparkle Time",
+  "plus_price": null,
+  "price": 5000,
+  "quantity": 2971,
+  "resale": 2380,
+  "stock": 0
+ },
  "Asset:74457178768653": {
   "available": true,
   "category": "Head Accessories",
@@ -1068,7 +1307,7 @@
   "plus_price": null,
   "price": 1010101,
   "quantity": 101,
-  "resale": 4250000,
+  "resale": 4000000,
   "stock": 0
  },
  "Asset:75628874435456": {
@@ -1123,6 +1362,21 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:77596436624061": {
+  "available": true,
+  "category": "Back Accessories",
+  "created": "2025-06-30T17:55:18.417Z",
+  "description": "No olvides tu paraguas (o tal vez tu sartén).",
+  "limited": [
+   "Limited"
+  ],
+  "name": "Tormenta de Eggsteroid",
+  "plus_price": null,
+  "price": 2000,
+  "quantity": 1381,
+  "resale": 3800,
+  "stock": 0
+ },
  "Asset:77679141505947": {
   "available": true,
   "category": "Face Makeup",
@@ -1132,6 +1386,19 @@
   "name": "Blush de Sueño Y2K",
   "plus_price": null,
   "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:78397692868812": {
+  "available": true,
+  "category": "Face Accessories",
+  "created": "2025-05-22T13:35:34.647Z",
+  "description": "Tu frente pero más inteligente.",
+  "limited": [],
+  "name": "Visera de Info-Sombra",
+  "plus_price": null,
+  "price": 95,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -1227,6 +1494,21 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:82601882965079": {
+  "available": true,
+  "category": "Head Accessories",
+  "created": "2025-06-30T17:57:03.88Z",
+  "description": "Son grandes amigos, pero no grandes amiguitos.",
+  "limited": [
+   "Limited"
+  ],
+  "name": "Amigos de Jeggyfish",
+  "plus_price": null,
+  "price": 777,
+  "quantity": 4380,
+  "resale": 600,
+  "stock": 0
+ },
  "Asset:83371670374297": {
   "available": true,
   "category": "Eye Makeup",
@@ -1234,6 +1516,34 @@
   "description": "Atrapado en la telaraña y ni siquiera tratando de escapar. Oscuro, dramático y un poco embrujado.",
   "limited": [],
   "name": "Ojos de humo de telaraña ",
+  "plus_price": null,
+  "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:83492849231658": {
+  "available": true,
+  "category": "Head Accessories",
+  "created": "2025-09-08T22:11:30.763Z",
+  "description": "De acuerdo, este es el último con seguridad...",
+  "limited": [
+   "Limited"
+  ],
+  "name": "Sk14r",
+  "plus_price": null,
+  "price": 200,
+  "quantity": 27288,
+  "resale": 556,
+  "stock": 1
+ },
+ "Asset:83680514027582": {
+  "available": true,
+  "category": "Face Makeup",
+  "created": "2025-12-13T00:10:48.637Z",
+  "description": "Estrellas doradas, una luna creciente y un brillo que dice que no perteneces a este planeta.",
+  "limited": [],
+  "name": "Contorno Celestial",
   "plus_price": null,
   "price": 30,
   "quantity": 0,
@@ -1265,7 +1575,7 @@
   "plus_price": null,
   "price": 310000,
   "quantity": 310,
-  "resale": 1525000,
+  "resale": 1477776,
   "stock": 0
  },
  "Asset:84933653753631": {
@@ -1333,6 +1643,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:87627278462719": {
+  "available": true,
+  "category": "Eyelashes",
+  "created": "2025-12-03T21:37:54.157Z",
+  "description": "Estrellas doradas, una luna creciente y un brillo que dice que no perteneces a este planeta.",
+  "limited": [],
+  "name": "Pestañas Celestiales",
+  "plus_price": null,
+  "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:87755540055336": {
   "available": false,
   "category": "Head Accessories",
@@ -1357,6 +1680,21 @@
   "price": 100,
   "quantity": 0,
   "resale": null,
+  "stock": 0
+ },
+ "Asset:87983592197138": {
+  "available": true,
+  "category": "Head Accessories",
+  "created": "2026-03-16T18:35:25.545Z",
+  "description": "El símbolo de la riqueza absoluta. Solo la élite lleva la corona del dominio Robux. Cada transacción se inclina a tu voluntad.",
+  "limited": [
+   "Limited"
+  ],
+  "name": "Señor de la Buxeración",
+  "plus_price": null,
+  "price": 0,
+  "quantity": 107691,
+  "resale": 4991,
   "stock": 0
  },
  "Asset:89610303708933": {
@@ -1385,6 +1723,32 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:90083765199052": {
+  "available": true,
+  "category": "Waist Accessories",
+  "created": "2025-09-08T20:09:02.857Z",
+  "description": "Conocido por su enorme slob air (y su enorme slobber).",
+  "limited": [],
+  "name": "Acompañante de Ultra-Pup",
+  "plus_price": null,
+  "price": 65,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:90228244352161": {
+  "available": true,
+  "category": "Eyebrows",
+  "created": "2025-12-03T21:32:57.16Z",
+  "description": "Estrellas doradas, una luna creciente y un brillo que dice que no perteneces a este planeta.",
+  "limited": [],
+  "name": "Cejas Celestiales",
+  "plus_price": null,
+  "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:90388630337487": {
   "available": false,
   "category": "Background",
@@ -1407,6 +1771,19 @@
   "name": "Alas de los Premios del Juego",
   "plus_price": null,
   "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:91215258040985": {
+  "available": true,
+  "category": "Lip Makeup",
+  "created": "2025-12-13T00:16:10.297Z",
+  "description": "Estrellas de oro, una luna creciente y un brillo que dice que no perteneces a este planeta.",
+  "limited": [],
+  "name": "Labios Celestiales",
+  "plus_price": null,
+  "price": 30,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -1567,6 +1944,34 @@
   "price": 1,
   "quantity": 0,
   "resale": null,
+  "stock": 0
+ },
+ "Asset:99788116228594": {
+  "available": true,
+  "category": "Eyelashes",
+  "created": "2025-12-03T21:36:13.893Z",
+  "description": "Ojos ahumados oscuros, un labio rojo audaz y justo la cantidad suficiente de brillo para captar la luz. Para noches que comienzan tarde y nunca terminan.",
+  "limited": [],
+  "name": "Pestañas de humo y terciopelo ",
+  "plus_price": null,
+  "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Bundle:3727395": {
+  "available": true,
+  "category": "Shoes",
+  "created": "2025-09-08T22:15:00.057Z",
+  "description": "Son una pieza de skate-ment.",
+  "limited": [
+   "Limited"
+  ],
+  "name": "Patadas de firma",
+  "plus_price": null,
+  "price": 300,
+  "quantity": 7904,
+  "resale": 649,
   "stock": 0
  }
 }
