@@ -103,6 +103,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:103071013278332": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-10-21T21:45:18.172Z",
+  "description": "¿Quién dejó el caldero encendido?",
+  "limited": [],
+  "name": "Sombrero de bruja quemado",
+  "plus_price": null,
+  "price": 500,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:103086793856703": {
   "available": null,
   "category": "Lip Makeup",
@@ -157,6 +170,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:103405042151596": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-10-30T20:12:17.416Z",
+  "description": "Algo muy extraño le ha pasado al traje de pollo.",
+  "limited": [],
+  "name": "Traje espeluznante de Telamon",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:103851361938518": {
   "available": true,
   "category": "Waist Accessories",
@@ -181,6 +207,19 @@
   "name": "Nueve Labios de Nube",
   "plus_price": null,
   "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:106160281973968": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-10-30T20:13:11.027Z",
+  "description": "Inspira terror en tus enemigos y ahorra en las facturas de electricidad.",
+  "limited": [],
+  "name": "Ira de pesadilla",
+  "plus_price": null,
+  "price": 1,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -254,6 +293,19 @@
   "resale": 364,
   "stock": 0
  },
+ "Asset:107946839243820": {
+  "available": false,
+  "category": "Full Masks",
+  "created": "2026-10-22T22:48:16.593Z",
+  "description": "¿Qué significa la W? Probablemente \"¡Vaya, esa calabaza se ve genial!\"",
+  "limited": [],
+  "name": "W siniestro",
+  "plus_price": null,
+  "price": 7000,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:108094818754289": {
   "available": false,
   "category": "Head Accessories",
@@ -263,6 +315,19 @@
   "name": "Enfriador moderno",
   "plus_price": null,
   "price": 100,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:108564394240447": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-10-26T16:12:45.09Z",
+  "description": "El frío cedió, los años volaron, pero algo persistió, ardiendo con fuerza. Sin corazón que latir, sin aliento que robar... solo ojos vacíos que aún te observan.",
+  "limited": [],
+  "name": "La calavera espectral de Nevermoor",
+  "plus_price": null,
+  "price": 1,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -492,6 +557,32 @@
   "resale": 18000,
   "stock": 0
  },
+ "Asset:113655181607111": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-10-21T21:44:14.464Z",
+  "description": "El legendario casco de acero sangriento. Tus enemigos quedarán sin palabras. Los murciélagos se encargarán de las presentaciones.",
+  "limited": [],
+  "name": "Casco de acero sangriento",
+  "plus_price": null,
+  "price": 50000,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:114121747282494": {
+  "available": false,
+  "category": "Back Accessories",
+  "created": "2026-10-28T05:53:15.998Z",
+  "description": "Piénsalo como tu tarjeta de salida de ser destrozado por los monstruos.",
+  "limited": [],
+  "name": "Kit de supervivencia de Ofuda",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:115110380254480": {
   "available": true,
   "category": "Face Makeup",
@@ -592,6 +683,19 @@
   "name": "Aliento de estrellas",
   "plus_price": null,
   "price": 0,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:120386566219436": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-10-21T21:43:05.525Z",
+  "description": "Sus ojos rojos brillantes y su sonrisa loca todavía arden con intensidad.",
+  "limited": [],
+  "name": "El segador de cenizas",
+  "plus_price": null,
+  "price": 2500,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -871,6 +975,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:125326874697920": {
+  "available": false,
+  "category": "Face Accessories",
+  "created": "2026-10-28T05:50:13.463Z",
+  "description": "La recuperación es temporal, pero la lealtad a la marca es para siempre.",
+  "limited": [],
+  "name": "Vendas del Supervisor",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:125810748592920": {
   "available": true,
   "category": "Face Makeup",
@@ -951,6 +1068,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:129429613072719": {
+  "available": false,
+  "category": "Waist Accessories",
+  "created": "2026-10-30T20:13:59.22Z",
+  "description": "Prevenir es mejor que curar.",
+  "limited": [],
+  "name": "Cinturón de supervivencia de sustancias",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:130003039476849": {
   "available": true,
   "category": "Eyebrows",
@@ -960,6 +1090,19 @@
   "name": "Cejas de Sueño Y2K",
   "plus_price": null,
   "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:130096248894073": {
+  "available": false,
+  "category": "Full Masks",
+  "created": "2026-10-26T16:10:01.486Z",
+  "description": "Cada cara está manejando una parte diferente de tu solicitud.",
+  "limited": [],
+  "name": "La increíble cabeza grande liquefaiva",
+  "plus_price": null,
+  "price": 1,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -999,6 +1142,19 @@
   "name": "Cara de humo y terciopelo",
   "plus_price": null,
   "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:131865319250874": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-10-26T16:10:23.604Z",
+  "description": "¡Vaya! Incluso los cuernos del casco tienen cuernos.",
+  "limited": [],
+  "name": "Casco de media luna oscura",
+  "plus_price": null,
+  "price": 1,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -1055,6 +1211,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:132852039649318": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-10-26T16:11:35.123Z",
+  "description": "Para derrotar al imitador, debes imitar al imitador.",
+  "limited": [],
+  "name": "Sudadera de imitación",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:133224540588474": {
   "available": false,
   "category": "Face Accessories",
@@ -1094,6 +1263,45 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:133998533317702": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-10-27T18:37:09.564Z",
+  "description": "¡Abraza el encanto místico del Engkanto con estos cuernos encantadores! Este es un premio otorgado a los creadores por estar entre los 10 mejores participantes en el desafío de terror de la comunidad DevRel filipina.",
+  "limited": [],
+  "name": "Cuernos de Engkanto del desarrollador filipino",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:134381288203296": {
+  "available": false,
+  "category": "Back Accessories",
+  "created": "2026-10-28T05:51:18.432Z",
+  "description": "Ahora has dominado verdaderamente la espada.",
+  "limited": [],
+  "name": "Aura del cuchillo asesino",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:134919221707507": {
+  "available": false,
+  "category": "Back Accessories",
+  "created": "2026-10-30T20:20:29.128Z",
+  "description": "¿Solo soy yo o los ojos te siguen por toda la habitación?",
+  "limited": [],
+  "name": "Mochila de peluche de oso",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:135168169950820": {
   "available": false,
   "category": "Back Accessories",
@@ -1120,6 +1328,19 @@
   "price": 100000,
   "quantity": 851,
   "resale": 110000,
+  "stock": 0
+ },
+ "Asset:135628289488276": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-10-28T05:49:39.485Z",
+  "description": "Por favor, deja de dar caramelos de temporada a los ciervos.",
+  "limited": [],
+  "name": "Cuernos de runa de maíz dulce",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
   "stock": 0
  },
  "Asset:136277532933131": {
@@ -1265,6 +1486,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:72980586076600": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-10-26T16:09:38.38Z",
+  "description": "La corte se quedó en silencio. Su entrada fue impecable. De hecho, era aterradora.",
+  "limited": [],
+  "name": "Velo de la oscuridad",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:74029346462094": {
   "available": true,
   "category": "Head Accessories",
@@ -1307,7 +1541,7 @@
   "plus_price": null,
   "price": 1010101,
   "quantity": 101,
-  "resale": 3900000,
+  "resale": 4500000,
   "stock": 0
  },
  "Asset:75628874435456": {
@@ -1550,6 +1784,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:83998528884147": {
+  "available": false,
+  "category": "Background",
+  "created": "2026-09-21T21:30:21.932Z",
+  "description": "Un fondo rojo coral.",
+  "limited": [],
+  "name": "Rojo coral",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:84231240736608": {
   "available": false,
   "category": "Shoulder Accessories",
@@ -1575,7 +1822,7 @@
   "plus_price": null,
   "price": 310000,
   "quantity": 310,
-  "resale": 1575000,
+  "resale": 1550000,
   "stock": 0
  },
  "Asset:84933653753631": {
@@ -1697,6 +1944,19 @@
   "resale": 4999,
   "stock": 0
  },
+ "Asset:88641938334989": {
+  "available": false,
+  "category": "Full Masks",
+  "created": "2026-10-21T21:43:32.198Z",
+  "description": "¡Una plaga sobre él por un bandido loco!",
+  "limited": [],
+  "name": "Cráneo de acertijos quemado",
+  "plus_price": null,
+  "price": 10000,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:89610303708933": {
   "available": true,
   "category": "Eyelashes",
@@ -1706,6 +1966,19 @@
   "name": "Pestañas del personaje principal",
   "plus_price": null,
   "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:89712034256891": {
+  "available": false,
+  "category": "Shoulder Accessories",
+  "created": "2026-10-28T05:50:44.146Z",
+  "description": "No estoy infectado, solo soy extremadamente culto.",
+  "limited": [],
+  "name": "Invasión de hongos",
+  "plus_price": null,
+  "price": 1,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -1814,6 +2087,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:92891876414290": {
+  "available": false,
+  "category": "Back Accessories",
+  "created": "2026-10-28T05:52:50.937Z",
+  "description": "Solían ser Alas de Jerry, pero de alguna manera también lograron corromperse.",
+  "limited": [],
+  "name": "Alas de Jerry corrupto",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:93251876472765": {
   "available": false,
   "category": "Face Accessories",
@@ -1855,6 +2141,32 @@
   "resale": 100000000,
   "stock": 0
  },
+ "Asset:95065604902848": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-10-28T05:51:52.756Z",
+  "description": "Halloween terminó hace una hora y él todavía está aquí.",
+  "limited": [],
+  "name": "Calabaza podrida",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:95607843117050": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-10-29T18:52:20.442Z",
+  "description": "Las llamas nunca se apagan.",
+  "limited": [],
+  "name": "Cuernos quemados",
+  "plus_price": null,
+  "price": 25000,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:95681420685521": {
   "available": true,
   "category": "Background",
@@ -1864,6 +2176,19 @@
   "name": "Prado de luz de luna ",
   "plus_price": null,
   "price": 200,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:96343474292091": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-10-26T16:12:20.368Z",
+  "description": "El 27 de octubre de 2026 lol",
+  "limited": [],
+  "name": "LOLWEN",
+  "plus_price": null,
+  "price": 1,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -1940,6 +2265,32 @@
   "description": "Una disposición dorada de ladrillos y plumas, aparentemente inafectada por la gravedad.\n\r\nAtrapado por el lanzador de arcos de un creador de estrellas durante la Gran Construcción.",
   "limited": [],
   "name": "Círculo de ladrillos dorados",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:98379903441030": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-10-31T15:57:11.564Z",
+  "description": "Hablé sin boca, guié sin rostro. Cuando llegó el final para ambos, solo yo quedé en su lugar.",
+  "limited": [],
+  "name": "La calavera hueca",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:98616769111427": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-10-28T05:52:26.711Z",
+  "description": "He probado la luna nueva inclinada en el aire\nSobre un grupo de árboles y una granja nebulosa\nComo si probaras una joya en tu cabello",
+  "limited": [],
+  "name": "Casco de la luna menguante",
   "plus_price": null,
   "price": 1,
   "quantity": 0,
