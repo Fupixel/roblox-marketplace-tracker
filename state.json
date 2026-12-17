@@ -661,6 +661,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:117403530415373": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-10-30T17:01:04.91Z",
+  "description": "Ilumina el nuevo año. Obtén este artículo exclusivo por tiempo limitado cuando canjees un código de tarjeta de regalo digital de Robux de Amazon a partir del 4 de enero de 2027 a las 12:00 PM PST. Visita Amazon para obtener más información.",
+  "limited": [],
+  "name": "Diadema de chispas de 2027",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:117962217954484": {
   "available": true,
   "category": "Face Makeup",
@@ -1081,6 +1094,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:129567372929245": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-10-09T18:55:03.085Z",
+  "description": "¡Este año comienza con un inicio brillante! Canjeable mediante código de bonificación incluido en las tarjetas de regalo adquiridas directamente desde www.roblox.com/giftcards.",
+  "limited": [],
+  "name": "Sombrero de fiesta de Año Nuevo 2027",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:130003039476849": {
   "available": true,
   "category": "Eyebrows",
@@ -1246,6 +1272,19 @@
   "name": "Escamas de Sirena",
   "plus_price": null,
   "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:133475251347339": {
+  "available": false,
+  "category": "Back Accessories",
+  "created": "2026-10-30T18:20:21.156Z",
+  "description": "El tiempo realmente pasa rápido, ¿eh? Obtén este artículo exclusivo por tiempo limitado cuando canjees un código de tarjeta de regalo digital de Robux de Amazon a partir del 4 de enero de 2027 a las 12:00 PM PST. Visita Amazon para obtener más información.",
+  "limited": [],
+  "name": "Alas de la hora de medianoche de 2027",
+  "plus_price": null,
+  "price": 1,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -1825,6 +1864,19 @@
   "resale": 1450000,
   "stock": 0
  },
+ "Asset:84631740487411": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-10-09T18:54:08.077Z",
+  "description": "Confía en nosotros, se lo está pasando genial. En serio. Obtén este artículo cuando canjees una tarjeta de regalo de Roblox en minoristas seleccionados en enero de 2027.",
+  "limited": [],
+  "name": "Capybara de fiesta 2027",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:84933653753631": {
   "available": false,
   "category": "Head Accessories",
@@ -2265,6 +2317,19 @@
   "description": "Una disposición dorada de ladrillos y plumas, aparentemente inafectada por la gravedad.\n\r\nAtrapado por el lanzador de arcos de un creador de estrellas durante la Gran Construcción.",
   "limited": [],
   "name": "Círculo de ladrillos dorados",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:98274162219743": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-10-30T19:12:29.525Z",
+  "description": "¡Quedarse despierto hasta la medianoche es ahora un logro oficial! Obtén este artículo exclusivo por tiempo limitado cuando canjees un código de tarjeta de regalo digital de Robux de Amazon a partir del 4 de enero de 2027 a las 12:00 PM PST. Visita Amazon para obtener más información.",
+  "limited": [],
+  "name": "Corona real de Año Nuevo 2027",
   "plus_price": null,
   "price": 1,
   "quantity": 0,
