@@ -1,4 +1,17 @@
 {
+ "Asset:100061531345826": {
+  "available": true,
+  "category": "Back Accessories",
+  "created": "2025-04-08T17:27:00.007Z",
+  "description": "Tu conocimiento de Roblox está contigo dondequiera que vayas con este aura obtenida por completar la experiencia de Orientación de Roblox.",
+  "limited": [],
+  "name": "Aura de Conocimiento de Roblox",
+  "plus_price": null,
+  "price": 0,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:100086926160704": {
   "available": true,
   "category": "Background",
@@ -154,7 +167,7 @@
   "plus_price": null,
   "price": 1000,
   "quantity": 17295,
-  "resale": 1046,
+  "resale": 1047,
   "stock": 0
  },
  "Asset:103271384871218": {
@@ -224,6 +237,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:106228206889859": {
+  "available": true,
+  "category": "Bodysuit",
+  "created": "2025-06-26T15:45:11.063Z",
+  "description": "Un bloque muy amarillo muy oficial",
+  "limited": [],
+  "name": "Bloque amarillo",
+  "plus_price": null,
+  "price": 0,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:106825313795697": {
   "available": false,
   "category": "Face Accessories",
@@ -250,6 +276,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:107016726530712": {
+  "available": true,
+  "category": "Neck Accessories",
+  "created": "2025-06-26T15:46:31.933Z",
+  "description": "Un collar creado por voguebrunette bajo la atenta guía de Reverse_Polarity y Madison_Hatter2",
+  "limited": [],
+  "name": "Collar de corazón de Roblox Learn",
+  "plus_price": null,
+  "price": 0,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:107334338147739": {
   "available": true,
   "category": "Back Accessories",
@@ -262,7 +301,7 @@
   "plus_price": null,
   "price": 400,
   "quantity": 27110,
-  "resale": 1980,
+  "resale": 1998,
   "stock": 0
  },
  "Asset:107520667004358": {
@@ -290,7 +329,7 @@
   "plus_price": null,
   "price": 500,
   "quantity": 8092,
-  "resale": 418,
+  "resale": 427,
   "stock": 0
  },
  "Asset:107946839243820": {
@@ -315,6 +354,19 @@
   "name": "Enfriador moderno",
   "plus_price": null,
   "price": 100,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:108411675144643": {
+  "available": true,
+  "category": "Head Accessories",
+  "created": "2025-04-23T16:40:16.08Z",
+  "description": "Tu propio cañón de bolas de melón.",
+  "limited": [],
+  "name": "Delicioso tazón de sandía",
+  "plus_price": null,
+  "price": 95,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -513,7 +565,7 @@
   "plus_price": null,
   "price": 1195,
   "quantity": 7252,
-  "resale": 999,
+  "resale": 894,
   "stock": 0
  },
  "Asset:113106574457169": {
@@ -554,7 +606,7 @@
   "plus_price": null,
   "price": 12500,
   "quantity": 13811,
-  "resale": 18599,
+  "resale": 18595,
   "stock": 0
  },
  "Asset:113655181607111": {
@@ -605,6 +657,19 @@
   "name": "Ojos de misión de cristal",
   "plus_price": null,
   "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:115223868209681": {
+  "available": true,
+  "category": "Bodysuit",
+  "created": "2025-06-26T15:44:23.58Z",
+  "description": "Un bloque muy oficial muy rojo",
+  "limited": [],
+  "name": "Bloque Rojo",
+  "plus_price": null,
+  "price": 0,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -670,6 +735,19 @@
   "name": "Diadema de chispas de 2027",
   "plus_price": null,
   "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:117627132830661": {
+  "available": true,
+  "category": "Bodysuit",
+  "created": "2025-06-26T15:43:52.073Z",
+  "description": "Un bloque muy oficial muy verde",
+  "limited": [],
+  "name": "Bloque verde",
+  "plus_price": null,
+  "price": 0,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -1039,7 +1117,22 @@
   "plus_price": null,
   "price": 700,
   "quantity": 19981,
-  "resale": 698,
+  "resale": 697,
+  "stock": 0
+ },
+ "Asset:127238392608990": {
+  "available": true,
+  "category": "Back Accessories",
+  "created": "2025-03-07T21:32:17.19Z",
+  "description": "Tecnicamente es una suspensión coloidal semiestable de antimateria de nanoscala difundida a través de un surfactante de energía de punto cero. Pero claro, llámalo goo.",
+  "limited": [
+   "Limited"
+  ],
+  "name": "Derrame de Vacío",
+  "plus_price": null,
+  "price": 1000,
+  "quantity": 6235,
+  "resale": 1233,
   "stock": 0
  },
  "Asset:128028524100629": {
@@ -1341,6 +1434,34 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:134938511887235": {
+  "available": true,
+  "category": "Hair",
+  "created": "2025-03-07T23:47:57.61Z",
+  "description": "Puede parecer un poco absurdo, pero después de 300 episodios apenas te das cuenta.",
+  "limited": [
+   "LimitedUnique"
+  ],
+  "name": "Pelo de Anime",
+  "plus_price": null,
+  "price": 1000,
+  "quantity": 6016,
+  "resale": 1003,
+  "stock": 0
+ },
+ "Asset:135140990251255": {
+  "available": true,
+  "category": "Shirt",
+  "created": "2025-06-26T15:47:51.287Z",
+  "description": "Una camiseta creada por voguebrunette bajo la atenta guía de Reverse_Polarity y Madison_Hatter2\n",
+  "limited": [],
+  "name": "Camiseta con capucha Roblox Learn Jadore",
+  "plus_price": null,
+  "price": 0,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:135168169950820": {
   "available": false,
   "category": "Back Accessories",
@@ -1366,7 +1487,7 @@
   "plus_price": null,
   "price": 100000,
   "quantity": 851,
-  "resale": 103999,
+  "resale": 99999,
   "stock": 0
  },
  "Asset:135628289488276": {
@@ -1512,6 +1633,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:71409823493730": {
+  "available": true,
+  "category": "Back Accessories",
+  "created": "2025-06-26T15:45:35.07Z",
+  "description": "Un bloque muy oficial y plateado\n",
+  "limited": [],
+  "name": "Bloque de Plata",
+  "plus_price": null,
+  "price": 0,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:72066495117016": {
   "available": false,
   "category": "Head Accessories",
@@ -1534,6 +1668,34 @@
   "name": "Velo de la oscuridad",
   "plus_price": null,
   "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:73544396125434": {
+  "available": true,
+  "category": "Back Accessories",
+  "created": "2025-03-07T21:33:05.01Z",
+  "description": "Intenta no golpearlos contra nada. La garantía es MUY limitada.",
+  "limited": [
+   "Limited"
+  ],
+  "name": "Alas de minas antipersonal subespaciales",
+  "plus_price": null,
+  "price": 2000,
+  "quantity": 7066,
+  "resale": 1715,
+  "stock": 0
+ },
+ "Asset:73806172412277": {
+  "available": true,
+  "category": "Head Accessories",
+  "created": "2025-06-26T15:46:08.467Z",
+  "description": "Una corona de flores creada por voguebrunette bajo la atenta guía de Reverse_Polarity y Madison_Hatter2",
+  "limited": [],
+  "name": "Roblox Aprender Plumera Corona",
+  "plus_price": null,
+  "price": 0,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -1635,6 +1797,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:77477751048234": {
+  "available": true,
+  "category": "Back Accessories",
+  "created": "2025-04-04T16:05:38.47Z",
+  "description": "Es testigo de la floración final antes de tu condenación.",
+  "limited": [],
+  "name": "Hoja de esmeralda del bosque rubio",
+  "plus_price": null,
+  "price": 140,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:77596436624061": {
   "available": true,
   "category": "Back Accessories",
@@ -1647,7 +1822,7 @@
   "plus_price": null,
   "price": 2000,
   "quantity": 1381,
-  "resale": 4200,
+  "resale": 4000,
   "stock": 0
  },
  "Asset:77679141505947": {
@@ -1659,6 +1834,19 @@
   "name": "Blush de Sueño Y2K",
   "plus_price": null,
   "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:78037226675842": {
+  "available": true,
+  "category": "Shoulder Accessories",
+  "created": "2025-04-28T18:43:56.303Z",
+  "description": "No DJ. No hay problema.",
+  "limited": [],
+  "name": "Almohadillas de Hombro Explosivas",
+  "plus_price": null,
+  "price": 55,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -1779,7 +1967,7 @@
   "plus_price": null,
   "price": 777,
   "quantity": 4380,
-  "resale": 645,
+  "resale": 630,
   "stock": 0
  },
  "Asset:83371670374297": {
@@ -1795,6 +1983,21 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:83386772340225": {
+  "available": true,
+  "category": "Back Accessories",
+  "created": "2025-03-07T21:33:51.55Z",
+  "description": "Una sustancia extraña e impenetráble cubre el exterior de estas espadas, así que buena suerte si necesitan afilarse.",
+  "limited": [
+   "Limited"
+  ],
+  "name": "Paquete de Espadas de Petrolume",
+  "plus_price": null,
+  "price": 4000,
+  "quantity": 4453,
+  "resale": 1284,
+  "stock": 1
+ },
  "Asset:83492849231658": {
   "available": true,
   "category": "Head Accessories",
@@ -1807,7 +2010,7 @@
   "plus_price": null,
   "price": 200,
   "quantity": 27288,
-  "resale": 570,
+  "resale": 580,
   "stock": 1
  },
  "Asset:83680514027582": {
@@ -1993,7 +2196,7 @@
   "plus_price": null,
   "price": 0,
   "quantity": 107691,
-  "resale": 4860,
+  "resale": 4950,
   "stock": 0
  },
  "Asset:88641938334989": {
@@ -2362,6 +2565,34 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:99390776933762": {
+  "available": true,
+  "category": "Full Masks",
+  "created": "2025-06-26T15:39:40.88Z",
+  "description": "El cerebro más grande para los patos más inteligentes. La variación demasiado grande del pato de aprendizaje de Roblox.",
+  "limited": [],
+  "name": "Roblox Learn Ducky Head",
+  "plus_price": null,
+  "price": 0,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:99742784495587": {
+  "available": true,
+  "category": "Head Accessories",
+  "created": "2025-06-26T22:18:34.33Z",
+  "description": "Algunos dicen que hay una Tortegga aún más grande que nos lleva por todas partes en su espalda del tamaño de un planeta.",
+  "limited": [
+   "Limited"
+  ],
+  "name": "Tortegga",
+  "plus_price": null,
+  "price": 1000,
+  "quantity": 6185,
+  "resale": 719,
+  "stock": 0
+ },
  "Asset:99788116228594": {
   "available": true,
   "category": "Eyelashes",
@@ -2387,7 +2618,7 @@
   "plus_price": null,
   "price": 300,
   "quantity": 7904,
-  "resale": 860,
+  "resale": 870,
   "stock": 0
  }
 }
