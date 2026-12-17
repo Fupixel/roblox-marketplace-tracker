@@ -167,7 +167,7 @@
   "plus_price": null,
   "price": 1000,
   "quantity": 17295,
-  "resale": 1047,
+  "resale": 1048,
   "stock": 0
  },
  "Asset:103271384871218": {
@@ -239,7 +239,7 @@
  },
  "Asset:106228206889859": {
   "available": true,
-  "category": "Bodysuit",
+  "category": "Back Accessories",
   "created": "2025-06-26T15:45:11.063Z",
   "description": "Un bloque muy amarillo muy oficial",
   "limited": [],
@@ -301,7 +301,7 @@
   "plus_price": null,
   "price": 400,
   "quantity": 27110,
-  "resale": 1998,
+  "resale": 1948,
   "stock": 0
  },
  "Asset:107520667004358": {
@@ -565,7 +565,7 @@
   "plus_price": null,
   "price": 1195,
   "quantity": 7252,
-  "resale": 894,
+  "resale": 1000,
   "stock": 0
  },
  "Asset:113106574457169": {
@@ -1117,7 +1117,7 @@
   "plus_price": null,
   "price": 700,
   "quantity": 19981,
-  "resale": 697,
+  "resale": 678,
   "stock": 0
  },
  "Asset:127238392608990": {
@@ -1487,7 +1487,7 @@
   "plus_price": null,
   "price": 100000,
   "quantity": 851,
-  "resale": 99999,
+  "resale": 99500,
   "stock": 0
  },
  "Asset:135628289488276": {
@@ -1637,7 +1637,7 @@
   "available": true,
   "category": "Back Accessories",
   "created": "2025-06-26T15:45:35.07Z",
-  "description": "Un bloque muy oficial y plateado\n",
+  "description": "Un bloque muy oficial y plateado",
   "limited": [],
   "name": "Bloque de Plata",
   "plus_price": null,
@@ -1684,7 +1684,7 @@
   "plus_price": null,
   "price": 2000,
   "quantity": 7066,
-  "resale": 1715,
+  "resale": 1699,
   "stock": 0
  },
  "Asset:73806172412277": {
@@ -1712,7 +1712,7 @@
   "plus_price": null,
   "price": 3000,
   "quantity": 10079,
-  "resale": 1488,
+  "resale": 1499,
   "stock": 0
  },
  "Asset:74352108338901": {
@@ -1822,7 +1822,7 @@
   "plus_price": null,
   "price": 2000,
   "quantity": 1381,
-  "resale": 4000,
+  "resale": 3850,
   "stock": 0
  },
  "Asset:77679141505947": {
@@ -2010,7 +2010,7 @@
   "plus_price": null,
   "price": 200,
   "quantity": 27288,
-  "resale": 580,
+  "resale": 599,
   "stock": 1
  },
  "Asset:83680514027582": {
@@ -2618,7 +2618,7 @@
   "plus_price": null,
   "price": 300,
   "quantity": 7904,
-  "resale": 870,
+  "resale": 869,
   "stock": 0
  }
 }
