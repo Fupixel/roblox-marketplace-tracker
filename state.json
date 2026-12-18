@@ -25,6 +25,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:100348378781711": {
+  "available": null,
+  "category": "Head Accessories",
+  "created": "2026-11-10T00:56:29.563Z",
+  "description": "Chef Octo - Sombrero",
+  "limited": [],
+  "name": "Sombrero del chef de los octópodos Tako-Kun",
+  "plus_price": null,
+  "price": null,
+  "quantity": null,
+  "resale": null,
+  "stock": null
+ },
  "Asset:100685597163519": {
   "available": true,
   "category": "Background",
@@ -63,6 +76,19 @@
   "quantity": 0,
   "resale": null,
   "stock": 0
+ },
+ "Asset:102422389532475": {
+  "available": null,
+  "category": "Pants",
+  "created": "2026-11-10T00:56:30.354Z",
+  "description": "Chef Octo - Pantalones",
+  "limited": [],
+  "name": "Octo Chef Tako-Kun - Pantalones",
+  "plus_price": null,
+  "price": null,
+  "quantity": null,
+  "resale": null,
+  "stock": null
  },
  "Asset:102522092102710": {
   "available": true,
@@ -224,6 +250,32 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:105640031178066": {
+  "available": false,
+  "category": "Full Masks",
+  "created": "2026-12-17T16:21:10.527Z",
+  "description": "Un regalo de Fútbol Ilegal. Recoge esta recompensa durante la Explosión de Regalos 2026.",
+  "limited": [],
+  "name": "Cabeza de fútbol",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:105855098758584": {
+  "available": false,
+  "category": "Full Masks",
+  "created": "2026-12-17T16:40:42.769Z",
+  "description": "Un regalo de Tap Simulator REBORN. Recoge esta recompensa durante Giftsplosion 2026.",
+  "limited": [],
+  "name": "Huevo de mascota básico",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:106160281973968": {
   "available": false,
   "category": "Head Accessories",
@@ -358,6 +410,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:108346252185969": {
+  "available": false,
+  "category": "Face Accessories",
+  "created": "2026-12-18T17:50:54.825Z",
+  "description": "Se otorga a aquellos que asistieron a la fiesta de visualización de la final de la competición de la montaña de la perdición en el bloque.",
+  "limited": [],
+  "name": "Gafas de día de juego",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:108411675144643": {
   "available": true,
   "category": "Head Accessories",
@@ -423,6 +488,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:109869847795812": {
+  "available": false,
+  "category": "Back Accessories",
+  "created": "2026-12-17T16:23:21.39Z",
+  "description": "Un regalo de Asesinos contra Policías. Recoge esta recompensa durante la Explosión de Regalos 2026.",
+  "limited": [],
+  "name": "Espada de reno",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:110155886484686": {
   "available": null,
   "category": "Face Makeup",
@@ -458,6 +536,19 @@
   "name": "Casco de seguridad Korbonix Plus",
   "plus_price": null,
   "price": 100,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:110868486546753": {
+  "available": false,
+  "category": "Shoulder Accessories",
+  "created": "2026-12-17T16:14:26.115Z",
+  "description": "Un regalo de Adventure Time RPG. Recoge esta recompensa durante Giftsplosion 2026.",
+  "limited": [],
+  "name": "Amigo de hombro de BMO",
+  "plus_price": null,
+  "price": 1,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -752,6 +843,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:117929476189630": {
+  "available": null,
+  "category": "Back Accessories",
+  "created": "2026-11-10T00:56:27.974Z",
+  "description": "Chef Octo - Regreso",
+  "limited": [],
+  "name": "Octo Chef Tako-Kun - Regreso",
+  "plus_price": null,
+  "price": null,
+  "quantity": null,
+  "resale": null,
+  "stock": null
+ },
  "Asset:117962217954484": {
   "available": true,
   "category": "Face Makeup",
@@ -761,6 +865,19 @@
   "name": "Destellos de Nueve Nubes",
   "plus_price": null,
   "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:118737719379221": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-12-17T16:25:20.338Z",
+  "description": "Un regalo de Pet Store Tycoon. Recoge esta recompensa durante Giftsplosion 2026.",
+  "limited": [],
+  "name": "Cachorro de reno somnoliento",
+  "plus_price": null,
+  "price": 1,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -813,6 +930,19 @@
   "name": "Cielos de prismas ",
   "plus_price": null,
   "price": 0,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:121353929981918": {
+  "available": false,
+  "category": "Back Accessories",
+  "created": "2026-12-17T16:16:44.511Z",
+  "description": "Un regalo de Bubble Gum Simulator INFINITY. Recoge esta recompensa durante Giftsplosion 2026.",
+  "limited": [],
+  "name": "Mochila de máquina de chicles",
+  "plus_price": null,
+  "price": 1,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -1001,6 +1131,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:123747153721738": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-12-17T16:33:16.521Z",
+  "description": "Un regalo de Steal a Brainrot. Recoge esta recompensa durante la Explosión de Regalos 2026.",
+  "limited": [],
+  "name": "Enfermedad cerebral navideña",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:124295307948260": {
   "available": false,
   "category": "Head Accessories",
@@ -1092,6 +1235,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:125857095004729": {
+  "available": false,
+  "category": "Shoulder Accessories",
+  "created": "2026-12-17T16:24:10.537Z",
+  "description": "Un regalo de NBA Champions Basketball. Recoge esta recompensa durante Giftsplosion 2026.",
+  "limited": [],
+  "name": "Cinturón de campeones de la NBA",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:125858056594681": {
   "available": false,
   "category": "Face Accessories",
@@ -1104,6 +1260,32 @@
   "quantity": 0,
   "resale": null,
   "stock": 0
+ },
+ "Asset:126627137027412": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-12-17T15:53:07.759Z",
+  "description": "Celebra el final del año con un desarrollador en Giftsplosion 2026.",
+  "limited": [],
+  "name": "Lámpara de constelación de medianoche",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:126684731894063": {
+  "available": null,
+  "category": "Hair",
+  "created": "2026-11-10T00:56:42.743Z",
+  "description": "Cocinero Octo - Cabello",
+  "limited": [],
+  "name": "Octo Chef Tako-Kun - Cabello",
+  "plus_price": null,
+  "price": null,
+  "quantity": null,
+  "resale": null,
+  "stock": null
  },
  "Asset:126892292563296": {
   "available": true,
@@ -1133,6 +1315,19 @@
   "price": 1000,
   "quantity": 6235,
   "resale": 1250,
+  "stock": 0
+ },
+ "Asset:127899922250798": {
+  "available": false,
+  "category": "Shoulder Accessories",
+  "created": "2026-12-17T16:17:20.468Z",
+  "description": "Un regalo de Build a Bakery. Recoge esta recompensa durante Giftsplosion 2026.",
+  "limited": [],
+  "name": "Delicias horneadas",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
   "stock": 0
  },
  "Asset:128028524100629": {
@@ -1174,6 +1369,32 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:128404642888331": {
+  "available": null,
+  "category": "Shirt",
+  "created": "2026-11-10T00:56:28.133Z",
+  "description": "Chef Octo - Camisa",
+  "limited": [],
+  "name": "Camisa de Octo Chef Tako-Kun",
+  "plus_price": null,
+  "price": null,
+  "quantity": null,
+  "resale": null,
+  "stock": null
+ },
+ "Asset:128863369643349": {
+  "available": false,
+  "category": "Face Accessories",
+  "created": "2026-12-17T16:26:37.529Z",
+  "description": "Un regalo de +1 Escape de Teclado de Velocidad. Recoge esta recompensa durante la Explosión de Regalos 2026.",
+  "limited": [],
+  "name": "Además de 1 gafas de teclado",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:129429613072719": {
   "available": false,
   "category": "Waist Accessories",
@@ -1191,7 +1412,7 @@
   "available": false,
   "category": "Head Accessories",
   "created": "2026-10-09T18:55:03.085Z",
-  "description": "¡Este año comienza con un inicio brillante! Canjeable mediante código de bonificación incluido en las tarjetas de regalo adquiridas directamente desde www.roblox.com/giftcards.",
+  "description": "¡Este año comienza de manera brillante! Se puede canjear mediante un código de bonificación incluido en las tarjetas de regalo adquiridas directamente desde www.roblox.com/giftcards a partir del 1 de enero de 2027 a las 12:00 AM PST.",
   "limited": [],
   "name": "Sombrero de fiesta de Año Nuevo 2027",
   "plus_price": null,
@@ -1209,6 +1430,19 @@
   "name": "Cejas de Sueño Y2K",
   "plus_price": null,
   "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:130051706194853": {
+  "available": false,
+  "category": "Back Accessories",
+  "created": "2026-12-17T16:25:53.216Z",
+  "description": "Un regalo de Pixel Blade. Recoge esta recompensa durante Giftsplosion 2026.",
+  "limited": [],
+  "name": "Hoja de píxeles de caña de azúcar",
+  "plus_price": null,
+  "price": 1,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -1248,6 +1482,19 @@
   "name": "Labios de Sueño Y2K",
   "plus_price": null,
   "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:131328947472671": {
+  "available": false,
+  "category": "Shoulder Accessories",
+  "created": "2026-12-17T16:24:50.191Z",
+  "description": "¡Un regalo de Pet Simulator 99! Recoge esta recompensa durante Giftsplosion 2026.",
+  "limited": [],
+  "name": "Amigo de hombro de gato con regalo gigante",
+  "plus_price": null,
+  "price": 1,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -1330,6 +1577,32 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:132452647357526": {
+  "available": false,
+  "category": "Full Masks",
+  "created": "2026-12-17T16:28:12.192Z",
+  "description": "Un regalo de Sail Me. Recoge esta recompensa durante la Explosión de Regalos 2026.",
+  "limited": [],
+  "name": "Máscara de Skelly",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:132638380733240": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-12-17T15:53:36.182Z",
+  "description": "Celebra el final del año con un administrador en Giftsplosion 2026.",
+  "limited": [],
+  "name": "Pantalla de lámpara azul ondulada",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:132852039649318": {
   "available": false,
   "category": "Head Accessories",
@@ -1373,7 +1646,7 @@
   "available": false,
   "category": "Back Accessories",
   "created": "2026-10-30T18:20:21.156Z",
-  "description": "El tiempo realmente pasa rápido, ¿eh? Obtén este artículo exclusivo por tiempo limitado cuando canjees un código de tarjeta de regalo digital de Robux de Amazon a partir del 4 de enero de 2027 a las 12:00 PM PST. Visita Amazon para obtener más información.",
+  "description": "El tiempo realmente pasa rápido, ¿eh? Obtén este artículo exclusivo por tiempo limitado cuando canjees un código de tarjeta de regalo digital de Robux de Amazon a partir del 4 de enero de 2027 a las 12:00 p.m. PST. Visita Amazon para obtener más información.",
   "limited": [],
   "name": "Alas de la hora de medianoche de 2027",
   "plus_price": null,
@@ -1402,6 +1675,19 @@
   "description": "¡Abraza el encanto místico del Engkanto con estos cuernos encantadores! Este es un premio otorgado a los creadores por estar entre los 10 mejores participantes en el desafío de terror de la comunidad DevRel filipina.",
   "limited": [],
   "name": "Cuernos de Engkanto del desarrollador filipino",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:134263351829568": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-12-17T15:52:39.335Z",
+  "description": "Celebra el final del año con un influencer en Giftsplosion 2026.",
+  "limited": [],
+  "name": "Pantalla de lámpara de estrellas a cuadros",
   "plus_price": null,
   "price": 1,
   "quantity": 0,
@@ -1503,6 +1789,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:135990904306634": {
+  "available": false,
+  "category": "Shoulder Accessories",
+  "created": "2026-12-17T16:34:38.767Z",
+  "description": "Un regalo de Robar un huevo. Recoge esta recompensa durante la Explosión de Regalos 2026.",
+  "limited": [],
+  "name": "Hombro de T-Rex",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:136277532933131": {
   "available": false,
   "category": "Back Accessories",
@@ -1510,6 +1809,45 @@
   "description": "La mochila oficial de la competencia de creadores.",
   "limited": [],
   "name": "Equipo de enfrentamiento de creadores amarillo - Mochila",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:136501864003852": {
+  "available": false,
+  "category": "Shoulder Accessories",
+  "created": "2026-12-17T16:27:42.125Z",
+  "description": "Un regalo de RUNAWAYS. Recoge esta recompensa durante la Explosión de Regalos 2026.",
+  "limited": [],
+  "name": "Bolsa de dinero para huir",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:136656188170890": {
+  "available": false,
+  "category": "Waist Accessories",
+  "created": "2026-12-17T16:20:24.607Z",
+  "description": "Un regalo del valle de Huss. Recoge esta recompensa durante la explosión de regalos de 2026.",
+  "limited": [],
+  "name": "Daga festiva de Huss",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:136671770502284": {
+  "available": false,
+  "category": "Shoulder Accessories",
+  "created": "2026-12-17T16:19:10.11Z",
+  "description": "Un regalo de Dress to Impress. Recoge esta recompensa durante la Explosión de Regalos 2026.",
+  "limited": [],
+  "name": "Muñeca de hombro de Lana",
   "plus_price": null,
   "price": 1,
   "quantity": 0,
@@ -1581,6 +1919,32 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:140309553488774": {
+  "available": false,
+  "category": "Back Accessories",
+  "created": "2026-12-17T16:28:48.663Z",
+  "description": "Un regalo de SNIPER DUELS. Recoge esta recompensa durante la Explosión de Regalos 2026.",
+  "limited": [],
+  "name": "Francotirador envuelto festivamente",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:70378761995757": {
+  "available": false,
+  "category": "Back Accessories",
+  "created": "2026-12-17T16:21:47.528Z",
+  "description": "Un regalo de Ink Game. Recoge esta recompensa durante Giftsplosion 2026.",
+  "limited": [],
+  "name": "Bandera de la Nación de la Tinta",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:70778543512143": {
   "available": false,
   "category": "Background",
@@ -1646,6 +2010,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:71462068788895": {
+  "available": false,
+  "category": "Back Accessories",
+  "created": "2026-12-17T16:27:10.32Z",
+  "description": "Un regalo de RIVALS. Recoge esta recompensa durante la Explosión de Regalos 2026.",
+  "limited": [],
+  "name": "Pistola de galletas trasera",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:72066495117016": {
   "available": false,
   "category": "Head Accessories",
@@ -1653,6 +2030,19 @@
   "description": "Un recuerdo de un momento fugaz sobre las nubes.",
   "limited": [],
   "name": "Cuernos rompedores de nubes",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:72918824418063": {
+  "available": false,
+  "category": "Back Accessories",
+  "created": "2026-12-17T16:22:46.899Z",
+  "description": "Un regalo de los cazadores de demonios de K-Pop. Recoge esta recompensa durante la explosión de regalos de 2026.",
+  "limited": [],
+  "name": "Backbling de vinilo platino de KPop",
   "plus_price": null,
   "price": 1,
   "quantity": 0,
@@ -1696,6 +2086,19 @@
   "name": "Roblox Aprender Plumera Corona",
   "plus_price": null,
   "price": 0,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:73933706902381": {
+  "available": false,
+  "category": "Front Accessories",
+  "created": "2026-12-17T16:41:14.242Z",
+  "description": "Un regalo del juego de boxeo sin título. Recoge esta recompensa durante Giftsplosion 2026.",
+  "limited": [],
+  "name": "Guantes de boxeo sin título",
+  "plus_price": null,
+  "price": 1,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -1890,6 +2293,32 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:80274166748142": {
+  "available": false,
+  "category": "Shoulder Accessories",
+  "created": "2026-12-17T16:15:36.258Z",
+  "description": "Un regalo de Ball VS Ball. Recoge esta recompensa durante la Explosión de Regalos 2026.",
+  "limited": [],
+  "name": "Noqueo enmarcado",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:80500359685524": {
+  "available": false,
+  "category": "Back Accessories",
+  "created": "2026-12-17T16:19:43.629Z",
+  "description": "Un regalo de Grow a Garden. Recoge esta recompensa durante la Explosión de Regalos 2026.",
+  "limited": [],
+  "name": "Zanahoria de jardín gigante",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:80522783665504": {
   "available": false,
   "category": "Background",
@@ -1899,6 +2328,19 @@
   "name": "Azul brillante",
   "plus_price": null,
   "price": 100,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:81295120336280": {
+  "available": false,
+  "category": "Shoulder Accessories",
+  "created": "2026-12-17T16:18:33.518Z",
+  "description": "Un regalo de Dragon Adventures. Recoge esta recompensa durante Giftsplosion 2026.",
+  "limited": [],
+  "name": "Peluche de hombro de Mereen",
+  "plus_price": null,
+  "price": 1,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -1968,6 +2410,19 @@
   "price": 777,
   "quantity": 4380,
   "resale": 687,
+  "stock": 0
+ },
+ "Asset:82807982009448": {
+  "available": false,
+  "category": "Shoulder Accessories",
+  "created": "2026-12-17T16:15:01.879Z",
+  "description": "Un regalo del hospital veterinario. Recoge esta recompensa durante la Explosión de Regalos 2026.",
+  "limited": [],
+  "name": "Amigo de peluche de Ratthew",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
   "stock": 0
  },
  "Asset:83371670374297": {
@@ -2071,7 +2526,7 @@
   "available": false,
   "category": "Head Accessories",
   "created": "2026-10-09T18:54:08.077Z",
-  "description": "Confía en nosotros, se lo está pasando genial. En serio. Obtén este artículo cuando canjees una tarjeta de regalo de Roblox en minoristas seleccionados en enero de 2027.",
+  "description": "Confía en nosotros, se lo está pasando genial. En serio. Consigue este artículo cuando canjees una tarjeta de regalo de Roblox en minoristas seleccionados a partir del 1 de enero de 2027 a las 12:00 CST.",
   "limited": [],
   "name": "Capybara de fiesta 2027",
   "plus_price": null,
@@ -2221,6 +2676,19 @@
   "name": "Pestañas del personaje principal",
   "plus_price": null,
   "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:89613218931719": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-12-17T15:55:36.116Z",
+  "description": "Celebra el final del año con los miembros de Plus en Giftsplosion 2026.",
+  "limited": [],
+  "name": "Pantalla de lámpara de lunares rojos",
+  "plus_price": null,
+  "price": 1,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -2381,6 +2849,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:93753324497057": {
+  "available": false,
+  "category": "Back Accessories",
+  "created": "2026-12-18T17:55:57.325Z",
+  "description": "Un agradecimiento especial a nuestras estrellas de video de los Premios del Juego.",
+  "limited": [],
+  "name": "Paquete de espadas de los premios del juego",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:93762663362787": {
   "available": true,
   "category": "Full Masks",
@@ -2403,6 +2884,19 @@
   "description": "Halloween terminó hace una hora y él todavía está aquí.",
   "limited": [],
   "name": "Calabaza podrida",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:95193681846480": {
+  "available": false,
+  "category": "Shoulder Accessories",
+  "created": "2026-12-17T16:13:33.644Z",
+  "description": "¡Un regalo de Adopt Me! Recoge esta recompensa durante la Explosión de Regalos 2026.",
+  "limited": [],
+  "name": "Amigo de hombro de perro de nieve",
   "plus_price": null,
   "price": 1,
   "quantity": 0,
@@ -2526,11 +3020,24 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:98129756580181": {
+  "available": false,
+  "category": "Back Accessories",
+  "created": "2026-12-17T16:17:55.483Z",
+  "description": "Un regalo de Caramel. Recoge esta recompensa durante la Explosión de Regalos 2026.",
+  "limited": [],
+  "name": "Caramelo de caramelo de 8 bits",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:98274162219743": {
   "available": false,
   "category": "Head Accessories",
   "created": "2026-10-30T19:12:29.525Z",
-  "description": "¡Quedarse despierto hasta la medianoche es ahora un logro oficial! Obtén este artículo exclusivo por tiempo limitado cuando canjees un código de tarjeta de regalo digital de Robux de Amazon a partir del 4 de enero de 2027 a las 12:00 PM PST. Visita Amazon para obtener más información.",
+  "description": "¡Quedarse despierto hasta la medianoche es ahora un logro de coronación oficial! Obtén este artículo exclusivo por tiempo limitado cuando canjees un código de tarjeta de regalo digital de Robux de Amazon a partir del 4 de enero de 2027 a las 12:00 p.m. PST. Visita Amazon para obtener más información.",
   "limited": [],
   "name": "Corona real de Año Nuevo 2027",
   "plus_price": null,
@@ -2620,5 +3127,18 @@
   "quantity": 7904,
   "resale": 3989,
   "stock": 0
+ },
+ "Bundle:38672067127003": {
+  "available": null,
+  "category": "Characters",
+  "created": "2026-11-10T00:56:53.018Z",
+  "description": "Una leyenda culinaria que siempre se destaca por encima del resto.",
+  "limited": [],
+  "name": "Chef de octópodos Tako-Kun",
+  "plus_price": null,
+  "price": null,
+  "quantity": null,
+  "resale": null,
+  "stock": null
  }
 }
