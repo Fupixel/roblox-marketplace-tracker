@@ -208,7 +208,7 @@
   "plus_price": null,
   "price": 500,
   "quantity": 4683,
-  "resale": 587,
+  "resale": 500,
   "stock": 1
  },
  "Asset:104414537631915": {
@@ -301,7 +301,7 @@
   "plus_price": null,
   "price": 400,
   "quantity": 27110,
-  "resale": 1948,
+  "resale": 1949,
   "stock": 0
  },
  "Asset:107520667004358": {
@@ -606,7 +606,7 @@
   "plus_price": null,
   "price": 12500,
   "quantity": 13811,
-  "resale": 18595,
+  "resale": 18585,
   "stock": 0
  },
  "Asset:113655181607111": {
@@ -663,7 +663,7 @@
  },
  "Asset:115223868209681": {
   "available": true,
-  "category": "Bodysuit",
+  "category": "Back Accessories",
   "created": "2025-06-26T15:44:23.58Z",
   "description": "Un bloque muy oficial muy rojo",
   "limited": [],
@@ -741,7 +741,7 @@
  },
  "Asset:117627132830661": {
   "available": true,
-  "category": "Bodysuit",
+  "category": "Back Accessories",
   "created": "2025-06-26T15:43:52.073Z",
   "description": "Un bloque muy oficial muy verde",
   "limited": [],
@@ -1117,7 +1117,7 @@
   "plus_price": null,
   "price": 700,
   "quantity": 19981,
-  "resale": 678,
+  "resale": 610,
   "stock": 0
  },
  "Asset:127238392608990": {
@@ -1132,7 +1132,7 @@
   "plus_price": null,
   "price": 1000,
   "quantity": 6235,
-  "resale": 1233,
+  "resale": 1234,
   "stock": 0
  },
  "Asset:128028524100629": {
@@ -1487,7 +1487,7 @@
   "plus_price": null,
   "price": 100000,
   "quantity": 851,
-  "resale": 99500,
+  "resale": 99999,
   "stock": 0
  },
  "Asset:135628289488276": {
@@ -1712,7 +1712,7 @@
   "plus_price": null,
   "price": 3000,
   "quantity": 10079,
-  "resale": 1499,
+  "resale": 1599,
   "stock": 0
  },
  "Asset:74352108338901": {
@@ -2010,7 +2010,7 @@
   "plus_price": null,
   "price": 200,
   "quantity": 27288,
-  "resale": 599,
+  "resale": 600,
   "stock": 1
  },
  "Asset:83680514027582": {
@@ -2064,7 +2064,7 @@
   "plus_price": null,
   "price": 310000,
   "quantity": 310,
-  "resale": 1450000,
+  "resale": 1435000,
   "stock": 0
  },
  "Asset:84631740487411": {
@@ -2196,7 +2196,7 @@
   "plus_price": null,
   "price": 0,
   "quantity": 107691,
-  "resale": 4950,
+  "resale": 4800,
   "stock": 0
  },
  "Asset:88641938334989": {
