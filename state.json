@@ -167,7 +167,7 @@
   "plus_price": null,
   "price": 1000,
   "quantity": 17295,
-  "resale": 1048,
+  "resale": 1049,
   "stock": 0
  },
  "Asset:103271384871218": {
@@ -301,7 +301,7 @@
   "plus_price": null,
   "price": 400,
   "quantity": 27110,
-  "resale": 1949,
+  "resale": 1997,
   "stock": 0
  },
  "Asset:107520667004358": {
@@ -329,7 +329,7 @@
   "plus_price": null,
   "price": 500,
   "quantity": 8092,
-  "resale": 440,
+  "resale": 482,
   "stock": 0
  },
  "Asset:107946839243820": {
@@ -606,7 +606,7 @@
   "plus_price": null,
   "price": 12500,
   "quantity": 13811,
-  "resale": 18500,
+  "resale": 18700,
   "stock": 0
  },
  "Asset:113655181607111": {
@@ -1117,7 +1117,7 @@
   "plus_price": null,
   "price": 700,
   "quantity": 19981,
-  "resale": 673,
+  "resale": 672,
   "stock": 0
  },
  "Asset:127238392608990": {
@@ -1487,7 +1487,7 @@
   "plus_price": null,
   "price": 100000,
   "quantity": 851,
-  "resale": 99999,
+  "resale": 99998,
   "stock": 0
  },
  "Asset:135628289488276": {
@@ -1637,7 +1637,7 @@
   "available": true,
   "category": "Back Accessories",
   "created": "2025-06-26T15:45:35.07Z",
-  "description": "Un bloque muy oficial y plateado",
+  "description": "Un bloque muy oficial y plateado\n",
   "limited": [],
   "name": "Bloque de Plata",
   "plus_price": null,
@@ -1712,7 +1712,7 @@
   "plus_price": null,
   "price": 3000,
   "quantity": 10079,
-  "resale": 1599,
+  "resale": 1666,
   "stock": 0
  },
  "Asset:74352108338901": {
@@ -1822,7 +1822,7 @@
   "plus_price": null,
   "price": 2000,
   "quantity": 1381,
-  "resale": 3500,
+  "resale": 3300,
   "stock": 0
  },
  "Asset:77679141505947": {
@@ -2010,7 +2010,7 @@
   "plus_price": null,
   "price": 200,
   "quantity": 27288,
-  "resale": 540,
+  "resale": 590,
   "stock": 1
  },
  "Asset:83680514027582": {
@@ -2618,7 +2618,7 @@
   "plus_price": null,
   "price": 300,
   "quantity": 7904,
-  "resale": 3990,
+  "resale": 3989,
   "stock": 0
  }
 }
