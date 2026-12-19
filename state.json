@@ -353,7 +353,7 @@
   "plus_price": null,
   "price": 400,
   "quantity": 27110,
-  "resale": 1900,
+  "resale": 1899,
   "stock": 0
  },
  "Asset:107520667004358": {
@@ -697,7 +697,7 @@
   "plus_price": null,
   "price": 12500,
   "quantity": 13811,
-  "resale": 18690,
+  "resale": 17500,
   "stock": 0
  },
  "Asset:113655181607111": {
@@ -1732,7 +1732,7 @@
   "plus_price": null,
   "price": 1000,
   "quantity": 6016,
-  "resale": 1126,
+  "resale": 1127,
   "stock": 0
  },
  "Asset:135140990251255": {
@@ -2001,7 +2001,7 @@
   "available": true,
   "category": "Back Accessories",
   "created": "2025-06-26T15:45:35.07Z",
-  "description": "Un bloque muy oficial y plateado\n",
+  "description": "Un bloque muy oficial y plateado",
   "limited": [],
   "name": "Bloque de Plata",
   "plus_price": null,
@@ -2074,7 +2074,7 @@
   "plus_price": null,
   "price": 2000,
   "quantity": 7066,
-  "resale": 1650,
+  "resale": 1550,
   "stock": 0
  },
  "Asset:73806172412277": {
@@ -2115,7 +2115,7 @@
   "plus_price": null,
   "price": 3000,
   "quantity": 10079,
-  "resale": 1665,
+  "resale": 1500,
   "stock": 0
  },
  "Asset:74352108338901": {
@@ -2409,7 +2409,7 @@
   "plus_price": null,
   "price": 777,
   "quantity": 4380,
-  "resale": 686,
+  "resale": 650,
   "stock": 0
  },
  "Asset:82807982009448": {
@@ -2465,7 +2465,7 @@
   "plus_price": null,
   "price": 200,
   "quantity": 27288,
-  "resale": 555,
+  "resale": 529,
   "stock": 1
  },
  "Asset:83680514027582": {
@@ -2651,7 +2651,7 @@
   "plus_price": null,
   "price": 0,
   "quantity": 107691,
-  "resale": 4550,
+  "resale": 4949,
   "stock": 0
  },
  "Asset:88641938334989": {
@@ -3076,7 +3076,7 @@
   "available": true,
   "category": "Full Masks",
   "created": "2025-06-26T15:39:40.88Z",
-  "description": "El cerebro más grande para los patos más inteligentes. La variación demasiado grande del pato de aprendizaje de Roblox.",
+  "description": "El cerebro más grande para el pato más inteligente. La variación demasiado grande del pato de aprendizaje de Roblox.",
   "limited": [],
   "name": "Roblox Learn Ducky Head",
   "plus_price": null,
@@ -3125,7 +3125,7 @@
   "plus_price": null,
   "price": 300,
   "quantity": 7904,
-  "resale": 3948,
+  "resale": 3947,
   "stock": 0
  },
  "Bundle:38672067127003": {
