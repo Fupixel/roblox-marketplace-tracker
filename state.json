@@ -193,7 +193,7 @@
   "plus_price": null,
   "price": 1000,
   "quantity": 17295,
-  "resale": 1001,
+  "resale": 1097,
   "stock": 0
  },
  "Asset:103271384871218": {
@@ -353,7 +353,7 @@
   "plus_price": null,
   "price": 400,
   "quantity": 27110,
-  "resale": 1850,
+  "resale": 1896,
   "stock": 0
  },
  "Asset:107520667004358": {
@@ -381,7 +381,7 @@
   "plus_price": null,
   "price": 500,
   "quantity": 8092,
-  "resale": 550,
+  "resale": 490,
   "stock": 0
  },
  "Asset:107946839243820": {
@@ -697,7 +697,7 @@
   "plus_price": null,
   "price": 12500,
   "quantity": 13811,
-  "resale": 18400,
+  "resale": 18499,
   "stock": 0
  },
  "Asset:113655181607111": {
@@ -1299,7 +1299,7 @@
   "plus_price": null,
   "price": 700,
   "quantity": 19981,
-  "resale": 649,
+  "resale": 648,
   "stock": 0
  },
  "Asset:127238392608990": {
@@ -2115,7 +2115,7 @@
   "plus_price": null,
   "price": 3000,
   "quantity": 10079,
-  "resale": 1450,
+  "resale": 1600,
   "stock": 0
  },
  "Asset:74352108338901": {
@@ -2465,7 +2465,7 @@
   "plus_price": null,
   "price": 200,
   "quantity": 27288,
-  "resale": 530,
+  "resale": 555,
   "stock": 1
  },
  "Asset:83680514027582": {
@@ -2651,7 +2651,7 @@
   "plus_price": null,
   "price": 0,
   "quantity": 107691,
-  "resale": 4750,
+  "resale": 4939,
   "stock": 0
  },
  "Asset:88641938334989": {
@@ -3076,7 +3076,7 @@
   "available": true,
   "category": "Full Masks",
   "created": "2025-06-26T15:39:40.88Z",
-  "description": "El cerebro más grande para el pato más inteligente. La variación demasiado grande del pato de aprendizaje de Roblox.",
+  "description": "El cerebro más grande para los patos más inteligentes. La variación demasiado grande del pato de aprendizaje de Roblox.",
   "limited": [],
   "name": "Roblox Learn Ducky Head",
   "plus_price": null,
@@ -3097,7 +3097,7 @@
   "plus_price": null,
   "price": 1000,
   "quantity": 6185,
-  "resale": 709,
+  "resale": 707,
   "stock": 0
  },
  "Asset:99788116228594": {
@@ -3125,7 +3125,7 @@
   "plus_price": null,
   "price": 300,
   "quantity": 7904,
-  "resale": 3800,
+  "resale": 1200,
   "stock": 0
  },
  "Bundle:38672067127003": {
