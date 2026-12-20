@@ -193,7 +193,7 @@
   "plus_price": null,
   "price": 1000,
   "quantity": 17295,
-  "resale": 1097,
+  "resale": 1000,
   "stock": 0
  },
  "Asset:103271384871218": {
@@ -234,7 +234,7 @@
   "plus_price": null,
   "price": 500,
   "quantity": 4683,
-  "resale": 490,
+  "resale": 500,
   "stock": 1
  },
  "Asset:104414537631915": {
@@ -353,7 +353,7 @@
   "plus_price": null,
   "price": 400,
   "quantity": 27110,
-  "resale": 1896,
+  "resale": 1897,
   "stock": 0
  },
  "Asset:107520667004358": {
@@ -381,7 +381,7 @@
   "plus_price": null,
   "price": 500,
   "quantity": 8092,
-  "resale": 490,
+  "resale": 400,
   "stock": 0
  },
  "Asset:107946839243820": {
@@ -475,6 +475,21 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:109192260865551": {
+  "available": true,
+  "category": "Sweater",
+  "created": "2024-09-09T20:15:17.037Z",
+  "description": "Fuzzy fleece and wooly warmth. This item was available when you redeemed a Roblox Gift Card from 7Eleven in Thailand, Singapore, or Malaysia in December 2024. This item went limited November 23rd 2026. ",
+  "limited": [
+   "LimitedUnique"
+  ],
+  "name": "Suéter de Alpaca de Vacaciones",
+  "plus_price": null,
+  "price": 0,
+  "quantity": 38852,
+  "resale": 999,
+  "stock": 0
+ },
  "Asset:109199573202904": {
   "available": false,
   "category": "Neck Accessories",
@@ -540,6 +555,21 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:110673146052704": {
+  "available": true,
+  "category": "Face Accessories",
+  "created": "2024-10-30T15:51:44.403Z",
+  "description": "Con un toque del estilo único de Clockwork, estos tonos dorados aportan un brillo sutil que añade un toque clásico a cualquier look. Para aquellos que aprecian un toque de lujo y un guiño a la historia de Roblox, este es el accesorio perfecto.",
+  "limited": [
+   "LimitedUnique"
+  ],
+  "name": "Tonos Dorados de Clockwork",
+  "plus_price": null,
+  "price": 0,
+  "quantity": 73124,
+  "resale": 11399,
+  "stock": 0
+ },
  "Asset:110868486546753": {
   "available": false,
   "category": "Shoulder Accessories",
@@ -579,6 +609,21 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:111971346951906": {
+  "available": true,
+  "category": "Head Accessories",
+  "created": "2024-12-16T23:09:45.797Z",
+  "description": "Después de un largo día de snowboard, ¿qué podría ser mejor que volver adentro para un tazón de sopa caliente con tus amigos?",
+  "limited": [
+   "Limited"
+  ],
+  "name": "Globo de nieve de Winter Lodge",
+  "plus_price": null,
+  "price": 300,
+  "quantity": 4059,
+  "resale": 1399,
+  "stock": 0
+ },
  "Asset:111989013363143": {
   "available": false,
   "category": "Front Accessories",
@@ -604,6 +649,21 @@
   "quantity": 0,
   "resale": null,
   "stock": 0
+ },
+ "Asset:112278583934553": {
+  "available": true,
+  "category": "Shoulder Accessories",
+  "created": "2025-03-07T21:31:23.533Z",
+  "description": "El consejo de dirección está aquí, y tienen algunas notas.",
+  "limited": [
+   "LimitedUnique"
+  ],
+  "name": "Vestigios de Holo",
+  "plus_price": null,
+  "price": 1500,
+  "quantity": 4882,
+  "resale": 1099,
+  "stock": 1
  },
  "Asset:112356793831288": {
   "available": false,
@@ -656,7 +716,7 @@
   "plus_price": null,
   "price": 1195,
   "quantity": 7252,
-  "resale": 1000,
+  "resale": 1097,
   "stock": 0
  },
  "Asset:113106574457169": {
@@ -697,7 +757,7 @@
   "plus_price": null,
   "price": 12500,
   "quantity": 13811,
-  "resale": 18499,
+  "resale": 18999,
   "stock": 0
  },
  "Asset:113655181607111": {
@@ -724,6 +784,34 @@
   "price": 1,
   "quantity": 0,
   "resale": null,
+  "stock": 0
+ },
+ "Asset:114702108643191": {
+  "available": true,
+  "category": "Head Accessories",
+  "created": "2024-12-18T00:00:31.317Z",
+  "description": "¡Un sombrero de Hello Kitty súper lindo, perfecto para cualquier ocasión!",
+  "limited": [],
+  "name": "Sombrero alto de Hello Kitty",
+  "plus_price": null,
+  "price": 0,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:114706745345742": {
+  "available": true,
+  "category": "Head Accessories",
+  "created": "2024-12-16T23:02:55.403Z",
+  "description": "Ya sea que desee verse lujoso, festivo o...fantástico, esto lo tiene cubierto.",
+  "limited": [
+   "Limited"
+  ],
+  "name": "Fedora Helada",
+  "plus_price": null,
+  "price": 2500,
+  "quantity": 12298,
+  "resale": 6000,
   "stock": 0
  },
  "Asset:115110380254480": {
@@ -882,6 +970,21 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:119040562647325": {
+  "available": true,
+  "category": "Head Accessories",
+  "created": "2024-12-16T23:05:56.803Z",
+  "description": "Liberados de las dificultades que solían caracterizarlos, el resplandor cálido del mañana aún arde con fuerza dentro de ellos. ¡Que encuentren consuelo y prosperidad en esta nueva era!",
+  "limited": [
+   "Limited"
+  ],
+  "name": "Guardia de Ember",
+  "plus_price": null,
+  "price": 500,
+  "quantity": 23799,
+  "resale": 700,
+  "stock": 0
+ },
  "Asset:119934643965525": {
   "available": true,
   "category": "Shoulder Accessories",
@@ -959,6 +1062,19 @@
   "quantity": null,
   "resale": null,
   "stock": null
+ },
+ "Asset:121676351718885": {
+  "available": true,
+  "category": "Head Accessories",
+  "created": "2025-02-21T18:13:22.38Z",
+  "description": "Deja que los colores hablen más fuerte que las palabras.",
+  "limited": [],
+  "name": "Holi Noob colorido",
+  "plus_price": null,
+  "price": 95,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
  },
  "Asset:121987723312005": {
   "available": true,
@@ -1299,7 +1415,7 @@
   "plus_price": null,
   "price": 700,
   "quantity": 19981,
-  "resale": 648,
+  "resale": 649,
   "stock": 0
  },
  "Asset:127238392608990": {
@@ -1681,6 +1797,21 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:134210943426188": {
+  "available": true,
+  "category": "Neck Accessories",
+  "created": "2024-12-16T23:01:26.92Z",
+  "description": "Solo el mejor atuendo formal para los amigos enemigos más formidables.",
+  "limited": [
+   "Limited"
+  ],
+  "name": "Pajarita de copo de nieve",
+  "plus_price": null,
+  "price": 1000,
+  "quantity": 5084,
+  "resale": 1575,
+  "stock": 0
+ },
  "Asset:134263351829568": {
   "available": false,
   "category": "Head Accessories",
@@ -1732,7 +1863,7 @@
   "plus_price": null,
   "price": 1000,
   "quantity": 6016,
-  "resale": 1125,
+  "resale": 1033,
   "stock": 0
  },
  "Asset:135140990251255": {
@@ -1773,7 +1904,7 @@
   "plus_price": null,
   "price": 100000,
   "quantity": 851,
-  "resale": 89999,
+  "resale": 80000,
   "stock": 0
  },
  "Asset:135628289488276": {
@@ -2115,7 +2246,7 @@
   "plus_price": null,
   "price": 3000,
   "quantity": 10079,
-  "resale": 1600,
+  "resale": 1665,
   "stock": 0
  },
  "Asset:74352108338901": {
@@ -2146,6 +2277,21 @@
   "price": 1010101,
   "quantity": 101,
   "resale": 4000000,
+  "stock": 0
+ },
+ "Asset:75323696152166": {
+  "available": true,
+  "category": "Face Accessories",
+  "created": "2025-03-07T23:47:03.803Z",
+  "description": "Con un gran poder viene una visión periférica limitada.",
+  "limited": [
+   "Limited"
+  ],
+  "name": "Máscara de poder cristalizado",
+  "plus_price": null,
+  "price": 750,
+  "quantity": 10726,
+  "resale": 500,
   "stock": 0
  },
  "Asset:75628874435456": {
@@ -2465,7 +2611,7 @@
   "plus_price": null,
   "price": 200,
   "quantity": 27288,
-  "resale": 555,
+  "resale": 540,
   "stock": 1
  },
  "Asset:83680514027582": {
@@ -2548,6 +2694,21 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:85157065680913": {
+  "available": true,
+  "category": "Head Accessories",
+  "created": "2024-12-16T23:04:04.507Z",
+  "description": "Combina bien con cualquier bastón, pero nada es mejor que un bastón de caramelo.",
+  "limited": [
+   "Limited"
+  ],
+  "name": "Sombrero de Invierno",
+  "plus_price": null,
+  "price": 5000,
+  "quantity": 4079,
+  "resale": 3990,
+  "stock": 0
+ },
  "Asset:85215003263337": {
   "available": false,
   "category": "Neck Accessories",
@@ -2613,6 +2774,21 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:87714679176829": {
+  "available": true,
+  "category": "Head Accessories",
+  "created": "2024-10-15T23:49:13.603Z",
+  "description": "Cuarta regla del conjurador: Nunca convocar al Hombre Calabaza.",
+  "limited": [
+   "Limited"
+  ],
+  "name": "Una Presencia Más Oscura",
+  "plus_price": null,
+  "price": 4999,
+  "quantity": 5356,
+  "resale": 3899,
+  "stock": 0
+ },
  "Asset:87755540055336": {
   "available": false,
   "category": "Head Accessories",
@@ -2639,6 +2815,21 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:87967152274203": {
+  "available": true,
+  "category": "Face Accessories",
+  "created": "2024-12-16T23:05:13.06Z",
+  "description": "Tengo mucho calor... Pero lo mantendré fresco aquí.",
+  "limited": [
+   "Limited"
+  ],
+  "name": "Aturdimientos Helados Ardientes Reales",
+  "plus_price": null,
+  "price": 5000,
+  "quantity": 1899,
+  "resale": 4467,
+  "stock": 0
+ },
  "Asset:87983592197138": {
   "available": true,
   "category": "Head Accessories",
@@ -2651,7 +2842,7 @@
   "plus_price": null,
   "price": 0,
   "quantity": 107691,
-  "resale": 4939,
+  "resale": 4887,
   "stock": 0
  },
  "Asset:88641938334989": {
@@ -2795,6 +2986,21 @@
   "price": 30000,
   "quantity": 0,
   "resale": null,
+  "stock": 0
+ },
+ "Asset:92800147120500": {
+  "available": true,
+  "category": "Head Accessories",
+  "created": "2024-10-15T23:52:12.91Z",
+  "description": "Casco de Destroyer of Worlds - Edición de Halloween",
+  "limited": [
+   "Limited"
+  ],
+  "name": "Caballero de Halloween",
+  "plus_price": null,
+  "price": 9999,
+  "quantity": 1749,
+  "resale": 3700,
   "stock": 0
  },
  "Asset:92849137408622": {
@@ -3072,11 +3278,24 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:98752422639730": {
+  "available": true,
+  "category": "Back Accessories",
+  "created": "2024-12-18T00:01:30.59Z",
+  "description": "¡Un amigo leal para un fan leal de Adopt Me!",
+  "limited": [],
+  "name": "Mochila de perro",
+  "plus_price": null,
+  "price": 0,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:99390776933762": {
   "available": true,
   "category": "Full Masks",
   "created": "2025-06-26T15:39:40.88Z",
-  "description": "El cerebro más grande para los patos más inteligentes. La variación demasiado grande del pato de aprendizaje de Roblox.",
+  "description": "El cerebro más grande para el pato más inteligente. La variación demasiado grande del pato de aprendizaje de Roblox.",
   "limited": [],
   "name": "Roblox Learn Ducky Head",
   "plus_price": null,
@@ -3113,6 +3332,21 @@
   "resale": null,
   "stock": 0
  },
+ "Bundle:259144677693420": {
+  "available": true,
+  "category": "Heads",
+  "created": "2026-01-17T09:20:40.325Z",
+  "description": "Una mirada tan fría como el hielo.",
+  "limited": [
+   "Limited"
+  ],
+  "name": "Ojos de copo de nieve",
+  "plus_price": null,
+  "price": 12500,
+  "quantity": 10626,
+  "resale": 8200,
+  "stock": 0
+ },
  "Bundle:3727395": {
   "available": true,
   "category": "Shoes",
@@ -3125,7 +3359,7 @@
   "plus_price": null,
   "price": 300,
   "quantity": 7904,
-  "resale": 1200,
+  "resale": 999,
   "stock": 0
  },
  "Bundle:38672067127003": {
@@ -3140,5 +3374,20 @@
   "quantity": null,
   "resale": null,
   "stock": null
+ },
+ "Bundle:939596": {
+  "available": true,
+  "category": "Heads",
+  "created": "2024-10-15T23:53:17.745Z",
+  "description": "Se dice que con el tiempo, el ojo creció, el color cambió, y los cazadores en el bosque profundo afirman haberlo visto parpadear en la oscuridad...",
+  "limited": [
+   "LimitedUnique"
+  ],
+  "name": "El ojo de gato de jade",
+  "plus_price": null,
+  "price": 14999,
+  "quantity": 999,
+  "resale": 20000,
+  "stock": 0
  }
 }
