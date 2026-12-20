@@ -234,7 +234,7 @@
   "plus_price": null,
   "price": 500,
   "quantity": 4683,
-  "resale": 586,
+  "resale": 587,
   "stock": 1
  },
  "Asset:104414537631915": {
@@ -353,7 +353,7 @@
   "plus_price": null,
   "price": 400,
   "quantity": 27110,
-  "resale": 1994,
+  "resale": 1750,
   "stock": 0
  },
  "Asset:107520667004358": {
@@ -567,7 +567,7 @@
   "plus_price": null,
   "price": 0,
   "quantity": 73124,
-  "resale": 11995,
+  "resale": 11994,
   "stock": 0
  },
  "Asset:110868486546753": {
@@ -621,7 +621,7 @@
   "plus_price": null,
   "price": 300,
   "quantity": 4059,
-  "resale": 1399,
+  "resale": 1398,
   "stock": 0
  },
  "Asset:111989013363143": {
@@ -757,7 +757,7 @@
   "plus_price": null,
   "price": 12500,
   "quantity": 13811,
-  "resale": 19000,
+  "resale": 18998,
   "stock": 0
  },
  "Asset:113655181607111": {
@@ -982,7 +982,7 @@
   "plus_price": null,
   "price": 500,
   "quantity": 23799,
-  "resale": 899,
+  "resale": 850,
   "stock": 0
  },
  "Asset:119934643965525": {
@@ -1415,7 +1415,7 @@
   "plus_price": null,
   "price": 700,
   "quantity": 19981,
-  "resale": 625,
+  "resale": 649,
   "stock": 0
  },
  "Asset:127238392608990": {
@@ -1430,7 +1430,7 @@
   "plus_price": null,
   "price": 1000,
   "quantity": 6235,
-  "resale": 1230,
+  "resale": 1247,
   "stock": 0
  },
  "Asset:127899922250798": {
@@ -1809,7 +1809,7 @@
   "plus_price": null,
   "price": 1000,
   "quantity": 5084,
-  "resale": 1500,
+  "resale": 1575,
   "stock": 0
  },
  "Asset:134263351829568": {
@@ -2205,7 +2205,7 @@
   "plus_price": null,
   "price": 2000,
   "quantity": 7066,
-  "resale": 1797,
+  "resale": 1790,
   "stock": 0
  },
  "Asset:73806172412277": {
@@ -2371,7 +2371,7 @@
   "plus_price": null,
   "price": 2000,
   "quantity": 1381,
-  "resale": 3100,
+  "resale": 6499,
   "stock": 0
  },
  "Asset:77679141505947": {
@@ -2596,7 +2596,7 @@
   "plus_price": null,
   "price": 4000,
   "quantity": 4453,
-  "resale": 1283,
+  "resale": 1284,
   "stock": 1
  },
  "Asset:83492849231658": {
@@ -2611,7 +2611,7 @@
   "plus_price": null,
   "price": 200,
   "quantity": 27288,
-  "resale": 560,
+  "resale": 549,
   "stock": 1
  },
  "Asset:83680514027582": {
@@ -2827,7 +2827,7 @@
   "plus_price": null,
   "price": 5000,
   "quantity": 1899,
-  "resale": 4465,
+  "resale": 4299,
   "stock": 0
  },
  "Asset:87983592197138": {
@@ -2842,7 +2842,7 @@
   "plus_price": null,
   "price": 0,
   "quantity": 107691,
-  "resale": 4400,
+  "resale": 4300,
   "stock": 0
  },
  "Asset:88641938334989": {
@@ -3295,7 +3295,7 @@
   "available": true,
   "category": "Full Masks",
   "created": "2025-06-26T15:39:40.88Z",
-  "description": "El cerebro más grande para los patos más inteligentes. La variación demasiado grande del pato de aprendizaje de Roblox.",
+  "description": "El cerebro más grande para el pato más inteligente. La variación demasiado grande del pato de aprendizaje de Roblox.",
   "limited": [],
   "name": "Roblox Learn Ducky Head",
   "plus_price": null,
@@ -3344,7 +3344,7 @@
   "plus_price": null,
   "price": 12500,
   "quantity": 10626,
-  "resale": 7850,
+  "resale": 7800,
   "stock": 0
  },
  "Bundle:3727395": {
