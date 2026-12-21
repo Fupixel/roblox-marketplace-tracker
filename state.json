@@ -392,7 +392,7 @@
   "plus_price": null,
   "price": 400,
   "quantity": 27110,
-  "resale": 1750,
+  "resale": 1998,
   "stock": 0
  },
  "Asset:107520667004358": {
@@ -420,7 +420,7 @@
   "plus_price": null,
   "price": 500,
   "quantity": 8092,
-  "resale": 599,
+  "resale": 598,
   "stock": 0
  },
  "Asset:107598632831989": {
@@ -539,7 +539,7 @@
   "plus_price": null,
   "price": 0,
   "quantity": 38852,
-  "resale": 990,
+  "resale": 1000,
   "stock": 0
  },
  "Asset:109199573202904": {
@@ -619,7 +619,7 @@
   "plus_price": null,
   "price": 0,
   "quantity": 73124,
-  "resale": 11994,
+  "resale": 12497,
   "stock": 0
  },
  "Asset:110868486546753": {
@@ -673,7 +673,7 @@
   "plus_price": null,
   "price": 300,
   "quantity": 4059,
-  "resale": 1398,
+  "resale": 1397,
   "stock": 0
  },
  "Asset:111989013363143": {
@@ -714,7 +714,7 @@
   "plus_price": null,
   "price": 1500,
   "quantity": 4882,
-  "resale": 1098,
+  "resale": 1100,
   "stock": 1
  },
  "Asset:112356793831288": {
@@ -768,7 +768,7 @@
   "plus_price": null,
   "price": 1195,
   "quantity": 7252,
-  "resale": 1099,
+  "resale": 900,
   "stock": 0
  },
  "Asset:113106574457169": {
@@ -809,7 +809,7 @@
   "plus_price": null,
   "price": 12500,
   "quantity": 13811,
-  "resale": 18998,
+  "resale": 18000,
   "stock": 0
  },
  "Asset:113655181607111": {
@@ -876,7 +876,7 @@
   "plus_price": null,
   "price": 2500,
   "quantity": 12298,
-  "resale": 6000,
+  "resale": 6143,
   "stock": 0
  },
  "Asset:115110380254480": {
@@ -1532,7 +1532,7 @@
   "plus_price": null,
   "price": 700,
   "quantity": 19981,
-  "resale": 649,
+  "resale": 674,
   "stock": 0
  },
  "Asset:127238392608990": {
@@ -1547,7 +1547,7 @@
   "plus_price": null,
   "price": 1000,
   "quantity": 6235,
-  "resale": 1247,
+  "resale": 1246,
   "stock": 0
  },
  "Asset:127899922250798": {
@@ -1939,7 +1939,7 @@
   "plus_price": null,
   "price": 1000,
   "quantity": 5084,
-  "resale": 1575,
+  "resale": 1699,
   "stock": 0
  },
  "Asset:134263351829568": {
@@ -2034,7 +2034,7 @@
   "plus_price": null,
   "price": 100000,
   "quantity": 851,
-  "resale": 89998,
+  "resale": 89999,
   "stock": 0
  },
  "Asset:135628289488276": {
@@ -2389,7 +2389,7 @@
   "plus_price": null,
   "price": 3000,
   "quantity": 10079,
-  "resale": 1660,
+  "resale": 1200,
   "stock": 0
  },
  "Asset:74352108338901": {
@@ -2527,7 +2527,7 @@
   "plus_price": null,
   "price": 2000,
   "quantity": 1381,
-  "resale": 6499,
+  "resale": 6000,
   "stock": 0
  },
  "Asset:77679141505947": {
@@ -2767,7 +2767,7 @@
   "plus_price": null,
   "price": 200,
   "quantity": 27288,
-  "resale": 549,
+  "resale": 548,
   "stock": 1
  },
  "Asset:83680514027582": {
@@ -2862,7 +2862,7 @@
   "plus_price": null,
   "price": 5000,
   "quantity": 4079,
-  "resale": 3900,
+  "resale": 3875,
   "stock": 0
  },
  "Asset:85215003263337": {
@@ -2942,7 +2942,7 @@
   "plus_price": null,
   "price": 4999,
   "quantity": 5356,
-  "resale": 3995,
+  "resale": 3997,
   "stock": 0
  },
  "Asset:87755540055336": {
@@ -3539,7 +3539,7 @@
   "plus_price": null,
   "price": 12500,
   "quantity": 10626,
-  "resale": 7800,
+  "resale": 8000,
   "stock": 0
  },
  "Bundle:3727395": {
@@ -3554,7 +3554,7 @@
   "plus_price": null,
   "price": 300,
   "quantity": 7904,
-  "resale": 999,
+  "resale": 900,
   "stock": 0
  },
  "Bundle:38672067127003": {
@@ -3582,7 +3582,7 @@
   "plus_price": null,
   "price": 14999,
   "quantity": 999,
-  "resale": 20000,
+  "resale": 20993,
   "stock": 0
  }
 }
