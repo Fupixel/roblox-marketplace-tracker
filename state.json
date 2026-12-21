@@ -392,7 +392,7 @@
   "plus_price": null,
   "price": 400,
   "quantity": 27110,
-  "resale": 1998,
+  "resale": 1799,
   "stock": 0
  },
  "Asset:107520667004358": {
@@ -420,7 +420,7 @@
   "plus_price": null,
   "price": 500,
   "quantity": 8092,
-  "resale": 598,
+  "resale": 595,
   "stock": 0
  },
  "Asset:107598632831989": {
@@ -539,7 +539,7 @@
   "plus_price": null,
   "price": 0,
   "quantity": 38852,
-  "resale": 1000,
+  "resale": 999,
   "stock": 0
  },
  "Asset:109199573202904": {
@@ -619,7 +619,7 @@
   "plus_price": null,
   "price": 0,
   "quantity": 73124,
-  "resale": 12497,
+  "resale": 12498,
   "stock": 0
  },
  "Asset:110868486546753": {
@@ -768,7 +768,7 @@
   "plus_price": null,
   "price": 1195,
   "quantity": 7252,
-  "resale": 900,
+  "resale": 1000,
   "stock": 0
  },
  "Asset:113106574457169": {
@@ -809,7 +809,7 @@
   "plus_price": null,
   "price": 12500,
   "quantity": 13811,
-  "resale": 18000,
+  "resale": 18999,
   "stock": 0
  },
  "Asset:113655181607111": {
@@ -876,7 +876,7 @@
   "plus_price": null,
   "price": 2500,
   "quantity": 12298,
-  "resale": 6143,
+  "resale": 6200,
   "stock": 0
  },
  "Asset:115110380254480": {
@@ -1065,7 +1065,7 @@
   "available": true,
   "category": "Head Accessories",
   "created": "2024-12-16T23:05:56.803Z",
-  "description": "Liberados de las dificultades que solían caracterizarlos, el resplandor cálido del mañana aún arde con fuerza dentro de ellos. ¡Que encuentren consuelo y prosperidad en esta nueva era!",
+  "description": "Liberados de las dificultades que una vez los caracterizaron, el resplandor cálido del mañana aún arde dentro de ellos. ¡Que encuentren consuelo y prosperidad en la nueva era!",
   "limited": [
    "Limited"
   ],
@@ -1073,7 +1073,7 @@
   "plus_price": null,
   "price": 500,
   "quantity": 23799,
-  "resale": 850,
+  "resale": 650,
   "stock": 0
  },
  "Asset:119709866900947": {
@@ -1532,7 +1532,7 @@
   "plus_price": null,
   "price": 700,
   "quantity": 19981,
-  "resale": 674,
+  "resale": 696,
   "stock": 0
  },
  "Asset:127238392608990": {
@@ -1939,7 +1939,7 @@
   "plus_price": null,
   "price": 1000,
   "quantity": 5084,
-  "resale": 1699,
+  "resale": 1700,
   "stock": 0
  },
  "Asset:134263351829568": {
@@ -2275,7 +2275,7 @@
   "available": true,
   "category": "Back Accessories",
   "created": "2025-06-26T15:45:35.07Z",
-  "description": "Un bloque muy oficial y plateado\n",
+  "description": "Un bloque muy oficial y plateado",
   "limited": [],
   "name": "Bloque de Plata",
   "plus_price": null,
@@ -2348,7 +2348,7 @@
   "plus_price": null,
   "price": 2000,
   "quantity": 7066,
-  "resale": 1790,
+  "resale": 1500,
   "stock": 0
  },
  "Asset:73806172412277": {
@@ -2389,7 +2389,7 @@
   "plus_price": null,
   "price": 3000,
   "quantity": 10079,
-  "resale": 1200,
+  "resale": 1661,
   "stock": 0
  },
  "Asset:74352108338901": {
@@ -2752,7 +2752,7 @@
   "plus_price": null,
   "price": 4000,
   "quantity": 4453,
-  "resale": 1284,
+  "resale": 1285,
   "stock": 1
  },
  "Asset:83492849231658": {
@@ -2767,7 +2767,7 @@
   "plus_price": null,
   "price": 200,
   "quantity": 27288,
-  "resale": 548,
+  "resale": 535,
   "stock": 1
  },
  "Asset:83680514027582": {
@@ -2998,7 +2998,7 @@
   "plus_price": null,
   "price": 0,
   "quantity": 107691,
-  "resale": 4300,
+  "resale": 4800,
   "stock": 0
  },
  "Asset:88641938334989": {
@@ -3539,7 +3539,7 @@
   "plus_price": null,
   "price": 12500,
   "quantity": 10626,
-  "resale": 8000,
+  "resale": 7999,
   "stock": 0
  },
  "Bundle:3727395": {
