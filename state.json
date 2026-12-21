@@ -38,6 +38,19 @@
   "resale": null,
   "stock": null
  },
+ "Asset:100623010218013": {
+  "available": false,
+  "category": "Shoulder Accessories",
+  "created": "2026-10-24T04:14:45.806Z",
+  "description": "La buena noticia: tienes dos asesores. La mala noticia: son estos dos.",
+  "limited": [],
+  "name": "Boo y Bub",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:100685597163519": {
   "available": true,
   "category": "Background",
@@ -60,6 +73,32 @@
   "name": "Calabaza eterna",
   "plus_price": null,
   "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:100981569823443": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-10-24T04:11:23.879Z",
+  "description": "El primo de Oscar tampoco se encuentra muy bien.",
+  "limited": [],
+  "name": "Félix infectado",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:101791718004898": {
+  "available": false,
+  "category": "Background",
+  "created": "2026-10-23T18:54:36.357Z",
+  "description": "Las calabazas de The Hollow no se tallaron solas. Exclusivo para los miembros de Roblox Plus.",
+  "limited": [],
+  "name": "Cosecha hueca",
+  "plus_price": null,
+  "price": 100,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -382,6 +421,19 @@
   "price": 500,
   "quantity": 8092,
   "resale": 599,
+  "stock": 0
+ },
+ "Asset:107598632831989": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-10-26T16:02:45.397Z",
+  "description": "Tengo un pico, pero no lloro; una corona, pero no reclamo un trono. Observo el lugar donde los nombres se pierden y protejo lo que el tiempo deja atrás.",
+  "limited": [],
+  "name": "Casco del Osuario",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
   "stock": 0
  },
  "Asset:107946839243820": {
@@ -786,6 +838,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:114317856409616": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-10-26T16:02:20.56Z",
+  "description": "Precaución: El equipo de seguridad ahora requiere equipo de seguridad.",
+  "limited": [],
+  "name": "Cono de tráfico cubierto de esporas",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:114702108643191": {
   "available": true,
   "category": "Head Accessories",
@@ -905,6 +970,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:117367851700030": {
+  "available": false,
+  "category": "Full Masks",
+  "created": "2026-10-21T21:42:41.727Z",
+  "description": "Algo así como el Señor del Vacío, excepto que el vacío está en llamas.",
+  "limited": [],
+  "name": "Emberwrath, Señor del Vacío Ardiente",
+  "plus_price": null,
+  "price": 50000,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:117403530415373": {
   "available": false,
   "category": "Head Accessories",
@@ -957,6 +1035,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:118189638405576": {
+  "available": false,
+  "category": "Front Accessories",
+  "created": "2026-10-24T16:55:44.111Z",
+  "description": "Preparado para cualquier cosa que pueda aparecer en la puerta.",
+  "limited": [],
+  "name": "Equipo de detección de anomalías",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:118737719379221": {
   "available": false,
   "category": "Head Accessories",
@@ -983,6 +1074,19 @@
   "price": 500,
   "quantity": 23799,
   "resale": 850,
+  "stock": 0
+ },
+ "Asset:119709866900947": {
+  "available": false,
+  "category": "Back Accessories",
+  "created": "2026-10-24T04:12:07.735Z",
+  "description": "Quemaron el libro para romper el hechizo, y observaron cómo sus páginas se curvaban. Pero las palabras una vez susurradas en las llamas aún deambulan por el mundo.",
+  "limited": [],
+  "name": "Necrobloxicon quemado",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
   "stock": 0
  },
  "Asset:119934643965525": {
@@ -1044,6 +1148,19 @@
   "description": "Un regalo de Bubble Gum Simulator INFINITY. Recoge esta recompensa durante Giftsplosion 2026.",
   "limited": [],
   "name": "Mochila de máquina de chicles",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:121533704735789": {
+  "available": false,
+  "category": "Neck Accessories",
+  "created": "2026-10-24T04:15:43.498Z",
+  "description": "Durante noventa y nueve largas noches huiste, mientras las ramas se agitaban sobre tu cabeza. Ahora la plata contiene sus gritos retorcidos, pero aún sientes los ojos que te observan.",
+  "limited": [],
+  "name": "Cadena de cráneo de ciervo cromado",
   "plus_price": null,
   "price": 1,
   "quantity": 0,
@@ -1693,6 +1810,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:132414668663552": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-10-24T04:14:10.675Z",
+  "description": "Próxima parada: en cualquier lugar excepto aquí.",
+  "limited": [],
+  "name": "Sombrero de vaquero de los muertos",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:132452647357526": {
   "available": false,
   "category": "Full Masks",
@@ -1979,6 +2109,19 @@
   "description": "Un regalo de Dress to Impress. Recoge esta recompensa durante la Explosión de Regalos 2026.",
   "limited": [],
   "name": "Muñeca de hombro de Lana",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:137671129382768": {
+  "available": false,
+  "category": "Full Masks",
+  "created": "2026-10-24T04:15:13.245Z",
+  "description": "Nadie sabe quién lo plantó. Nadie quiere recogerlo tampoco.",
+  "limited": [],
+  "name": "La gran calabaza blanca",
   "plus_price": null,
   "price": 1,
   "quantity": 0,
@@ -2346,6 +2489,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:77347006937541": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-10-24T04:13:39.782Z",
+  "description": "Leyó \"tomar uno\" y contó sus brazos.",
+  "limited": [],
+  "name": "Sr. Truco o Trato",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:77477751048234": {
   "available": true,
   "category": "Back Accessories",
@@ -2665,7 +2821,7 @@
   "plus_price": null,
   "price": 310000,
   "quantity": 310,
-  "resale": 1435000,
+  "resale": 1399999,
   "stock": 0
  },
  "Asset:84631740487411": {
@@ -2858,6 +3014,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:89541920843310": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-10-26T16:07:08.162Z",
+  "description": "No hay nada detrás de esos ojos, pero sí demasiado detrás de la sonrisa.",
+  "limited": [],
+  "name": "Máscara de sonrisa de Hiachi",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:89610303708933": {
   "available": true,
   "category": "Eyelashes",
@@ -2945,6 +3114,19 @@
   "name": "Azul océano",
   "plus_price": null,
   "price": 100,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:90592189825048": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-10-24T04:12:43.283Z",
+  "description": "Un gesto con el sombrero y un destello de dientes.",
+  "limited": [],
+  "name": "Fedora mordedora",
+  "plus_price": null,
+  "price": 1,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -3144,6 +3326,19 @@
   "name": "LOLWEN",
   "plus_price": null,
   "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:96386868741075": {
+  "available": false,
+  "category": "Full Masks",
+  "created": "2026-10-21T21:41:24.493Z",
+  "description": "El hechicero desapareció, pero su ojo todavía arde.",
+  "limited": [],
+  "name": "Ojo de rubí con sangre",
+  "plus_price": null,
+  "price": 5000,
   "quantity": 0,
   "resale": null,
   "stock": 0
