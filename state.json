@@ -702,6 +702,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:112175126127861": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-12-22T04:45:25.053Z",
+  "description": "Ese día desempaquetamos innumerables regalos. Pero este no.",
+  "limited": [],
+  "name": "Regalo de Nooby de la noche estrellada",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:112278583934553": {
   "available": true,
   "category": "Shoulder Accessories",
@@ -877,6 +890,19 @@
   "price": 2500,
   "quantity": 12298,
   "resale": 6497,
+  "stock": 0
+ },
+ "Asset:114959728007974": {
+  "available": false,
+  "category": "Back Accessories",
+  "created": "2026-12-22T04:42:33.357Z",
+  "description": "Un dragón nacido entre las flores, que lleva un poco de su jardín a dondequiera que vaya.",
+  "limited": [],
+  "name": "Cola de dragón de pétalos",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
   "stock": 0
  },
  "Asset:115110380254480": {
@@ -1628,6 +1654,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:129320787082542": {
+  "available": false,
+  "category": "Back Accessories",
+  "created": "2026-12-22T04:43:31.362Z",
+  "description": "La buena música tiene la capacidad de unir mundos. Mantén la melodía contigo a donde vayas.",
+  "limited": [],
+  "name": "Teclado de fiesta de bloques",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:129429613072719": {
   "available": false,
   "category": "Waist Accessories",
@@ -2063,6 +2102,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:136127030151292": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-12-22T04:42:02.933Z",
+  "description": "Una colección de recuerdos preservados en cristal. El tiempo solo ha hecho que sus colores sean más brillantes.",
+  "limited": [],
+  "name": "Sombrero de collage de vidrio teñido",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:136277532933131": {
   "available": false,
   "category": "Back Accessories",
@@ -2371,6 +2423,19 @@
   "description": "Un regalo del juego de boxeo sin título. Recoge esta recompensa durante Giftsplosion 2026.",
   "limited": [],
   "name": "Guantes de boxeo sin título",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:73991533677144": {
+  "available": false,
+  "category": "Neck Accessories",
+  "created": "2026-12-22T04:41:01.288Z",
+  "description": "Cosido a mano, por varias personas diferentes.",
+  "limited": [],
+  "name": "Bufanda de intercambio de cuerpos",
   "plus_price": null,
   "price": 1,
   "quantity": 0,
@@ -3205,6 +3270,19 @@
   "description": "Solían ser Alas de Jerry, pero de alguna manera también lograron corromperse.",
   "limited": [],
   "name": "Alas de Jerry corrupto",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:93065803041187": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-12-22T04:41:33.569Z",
+  "description": "Tejido con amor y adornado con una cinta. Su entusiasmo por las fiestas es inmedible, a pesar de sus apariencias.",
+  "limited": [],
+  "name": "Capucha de capybara tejida",
   "plus_price": null,
   "price": 1,
   "quantity": 0,
