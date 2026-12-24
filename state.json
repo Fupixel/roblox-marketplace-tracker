@@ -392,7 +392,7 @@
   "plus_price": null,
   "price": 400,
   "quantity": 27110,
-  "resale": 1898,
+  "resale": 1800,
   "stock": 0
  },
  "Asset:107520667004358": {
@@ -420,7 +420,7 @@
   "plus_price": null,
   "price": 500,
   "quantity": 8092,
-  "resale": 419,
+  "resale": 421,
   "stock": 0
  },
  "Asset:107598632831989": {
@@ -619,7 +619,7 @@
   "plus_price": null,
   "price": 0,
   "quantity": 73124,
-  "resale": 11849,
+  "resale": 13000,
   "stock": 0
  },
  "Asset:110868486546753": {
@@ -822,7 +822,7 @@
   "plus_price": null,
   "price": 12500,
   "quantity": 13811,
-  "resale": 19000,
+  "resale": 19467,
   "stock": 0
  },
  "Asset:113655181607111": {
@@ -889,7 +889,7 @@
   "plus_price": null,
   "price": 2500,
   "quantity": 12298,
-  "resale": 5999,
+  "resale": 6099,
   "stock": 0
  },
  "Asset:114959728007974": {
@@ -1091,7 +1091,7 @@
   "available": true,
   "category": "Head Accessories",
   "created": "2024-12-16T23:05:56.803Z",
-  "description": "Liberados de las dificultades por las que eran conocidos, el resplandor cálido del mañana aún arde dentro de ellos. ¡Que encuentren consuelo y prosperidad en la nueva era!",
+  "description": "Liberados de las dificultades que una vez los caracterizaron, el resplandor cálido del mañana aún arde dentro de ellos. ¡Que encuentren consuelo y prosperidad en la nueva era!",
   "limited": [
    "Limited"
   ],
@@ -1099,7 +1099,7 @@
   "plus_price": null,
   "price": 500,
   "quantity": 23799,
-  "resale": 774,
+  "resale": 775,
   "stock": 0
  },
  "Asset:119709866900947": {
@@ -1558,7 +1558,7 @@
   "plus_price": null,
   "price": 700,
   "quantity": 19981,
-  "resale": 715,
+  "resale": 716,
   "stock": 0
  },
  "Asset:127238392608990": {
@@ -1978,7 +1978,7 @@
   "plus_price": null,
   "price": 1000,
   "quantity": 5084,
-  "resale": 1799,
+  "resale": 1750,
   "stock": 0
  },
  "Asset:134263351829568": {
@@ -2073,7 +2073,7 @@
   "plus_price": null,
   "price": 100000,
   "quantity": 851,
-  "resale": 94999,
+  "resale": 100000,
   "stock": 0
  },
  "Asset:135628289488276": {
@@ -2400,7 +2400,7 @@
   "plus_price": null,
   "price": 2000,
   "quantity": 7066,
-  "resale": 1788,
+  "resale": 1790,
   "stock": 0
  },
  "Asset:73806172412277": {
@@ -2469,7 +2469,7 @@
   "plus_price": null,
   "price": 5000,
   "quantity": 2971,
-  "resale": 2300,
+  "resale": 2398,
   "stock": 0
  },
  "Asset:74457178768653": {
@@ -2817,7 +2817,7 @@
   "plus_price": null,
   "price": 4000,
   "quantity": 4453,
-  "resale": 1399,
+  "resale": 1350,
   "stock": 1
  },
  "Asset:83492849231658": {
@@ -2832,7 +2832,7 @@
   "plus_price": null,
   "price": 200,
   "quantity": 27288,
-  "resale": 585,
+  "resale": 590,
   "stock": 1
  },
  "Asset:83680514027582": {
@@ -2886,7 +2886,7 @@
   "plus_price": null,
   "price": 310000,
   "quantity": 310,
-  "resale": 1590000,
+  "resale": 1550000,
   "stock": 0
  },
  "Asset:84631740487411": {
@@ -2927,7 +2927,7 @@
   "plus_price": null,
   "price": 5000,
   "quantity": 4079,
-  "resale": 3500,
+  "resale": 3499,
   "stock": 0
  },
  "Asset:85215003263337": {
@@ -3007,7 +3007,7 @@
   "plus_price": null,
   "price": 4999,
   "quantity": 5356,
-  "resale": 3300,
+  "resale": 3800,
   "stock": 0
  },
  "Asset:87755540055336": {
@@ -3048,7 +3048,7 @@
   "plus_price": null,
   "price": 5000,
   "quantity": 1899,
-  "resale": 4200,
+  "resale": 4199,
   "stock": 0
  },
  "Asset:87983592197138": {
@@ -3063,7 +3063,7 @@
   "plus_price": null,
   "price": 0,
   "quantity": 107691,
-  "resale": 4999,
+  "resale": 4699,
   "stock": 0
  },
  "Asset:88641938334989": {
@@ -3568,7 +3568,7 @@
   "available": true,
   "category": "Full Masks",
   "created": "2025-06-26T15:39:40.88Z",
-  "description": "El cerebro más grande para los patos más inteligentes. La variación demasiado grande del pato de aprendizaje de Roblox.",
+  "description": "El cerebro más grande para el pato más inteligente. La variación demasiado grande del pato de aprendizaje de Roblox.",
   "limited": [],
   "name": "Roblox Learn Ducky Head",
   "plus_price": null,
@@ -3617,7 +3617,7 @@
   "plus_price": null,
   "price": 12500,
   "quantity": 10626,
-  "resale": 8870,
+  "resale": 8869,
   "stock": 0
  },
  "Bundle:3727395": {
@@ -3632,7 +3632,7 @@
   "plus_price": null,
   "price": 300,
   "quantity": 7904,
-  "resale": 1699,
+  "resale": 1698,
   "stock": 0
  },
  "Bundle:38672067127003": {
