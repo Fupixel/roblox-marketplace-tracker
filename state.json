@@ -232,7 +232,7 @@
   "plus_price": null,
   "price": 1000,
   "quantity": 17295,
-  "resale": 1280,
+  "resale": 1222,
   "stock": 0
  },
  "Asset:103271384871218": {
@@ -273,7 +273,7 @@
   "plus_price": null,
   "price": 500,
   "quantity": 4683,
-  "resale": 550,
+  "resale": 600,
   "stock": 1
  },
  "Asset:104414537631915": {
@@ -392,7 +392,7 @@
   "plus_price": null,
   "price": 400,
   "quantity": 27110,
-  "resale": 1600,
+  "resale": 1810,
   "stock": 0
  },
  "Asset:107520667004358": {
@@ -420,7 +420,7 @@
   "plus_price": null,
   "price": 500,
   "quantity": 8092,
-  "resale": 419,
+  "resale": 410,
   "stock": 0
  },
  "Asset:107598632831989": {
@@ -539,7 +539,7 @@
   "plus_price": null,
   "price": 0,
   "quantity": 38852,
-  "resale": 900,
+  "resale": 800,
   "stock": 0
  },
  "Asset:109199573202904": {
@@ -619,7 +619,7 @@
   "plus_price": null,
   "price": 0,
   "quantity": 73124,
-  "resale": 12393,
+  "resale": 12000,
   "stock": 0
  },
  "Asset:110868486546753": {
@@ -673,7 +673,7 @@
   "plus_price": null,
   "price": 300,
   "quantity": 4059,
-  "resale": 1313,
+  "resale": 1320,
   "stock": 0
  },
  "Asset:111989013363143": {
@@ -727,7 +727,7 @@
   "plus_price": null,
   "price": 1500,
   "quantity": 4882,
-  "resale": 1000,
+  "resale": 950,
   "stock": 1
  },
  "Asset:112356793831288": {
@@ -781,7 +781,7 @@
   "plus_price": null,
   "price": 1195,
   "quantity": 7252,
-  "resale": 900,
+  "resale": 1000,
   "stock": 0
  },
  "Asset:113106574457169": {
@@ -822,7 +822,7 @@
   "plus_price": null,
   "price": 12500,
   "quantity": 13811,
-  "resale": 19998,
+  "resale": 19500,
   "stock": 0
  },
  "Asset:113655181607111": {
@@ -889,7 +889,7 @@
   "plus_price": null,
   "price": 2500,
   "quantity": 12298,
-  "resale": 6000,
+  "resale": 6100,
   "stock": 0
  },
  "Asset:114959728007974": {
@@ -1091,7 +1091,7 @@
   "available": true,
   "category": "Head Accessories",
   "created": "2024-12-16T23:05:56.803Z",
-  "description": "Liberados de las dificultades por las que eran conocidos, el resplandor cálido del mañana aún arde dentro de ellos. ¡Que encuentren consuelo y prosperidad en la nueva era!",
+  "description": "Liberados de las dificultades que una vez los caracterizaron, el resplandor cálido del mañana aún arde dentro de ellos. ¡Que encuentren consuelo y prosperidad en la nueva era!",
   "limited": [
    "Limited"
   ],
@@ -1099,7 +1099,7 @@
   "plus_price": null,
   "price": 500,
   "quantity": 23799,
-  "resale": 860,
+  "resale": 774,
   "stock": 0
  },
  "Asset:119709866900947": {
@@ -1558,7 +1558,7 @@
   "plus_price": null,
   "price": 700,
   "quantity": 19981,
-  "resale": 730,
+  "resale": 739,
   "stock": 0
  },
  "Asset:127238392608990": {
@@ -1573,7 +1573,7 @@
   "plus_price": null,
   "price": 1000,
   "quantity": 6235,
-  "resale": 1180,
+  "resale": 1198,
   "stock": 0
  },
  "Asset:127899922250798": {
@@ -2032,7 +2032,7 @@
   "plus_price": null,
   "price": 1000,
   "quantity": 6016,
-  "resale": 1132,
+  "resale": 1143,
   "stock": 0
  },
  "Asset:135140990251255": {
@@ -2400,7 +2400,7 @@
   "plus_price": null,
   "price": 2000,
   "quantity": 7066,
-  "resale": 1666,
+  "resale": 1787,
   "stock": 0
  },
  "Asset:73806172412277": {
@@ -2454,7 +2454,7 @@
   "plus_price": null,
   "price": 3000,
   "quantity": 10079,
-  "resale": 1400,
+  "resale": 1485,
   "stock": 0
  },
  "Asset:74352108338901": {
@@ -2469,7 +2469,7 @@
   "plus_price": null,
   "price": 5000,
   "quantity": 2971,
-  "resale": 2199,
+  "resale": 2398,
   "stock": 0
  },
  "Asset:74457178768653": {
@@ -2499,7 +2499,7 @@
   "plus_price": null,
   "price": 750,
   "quantity": 10726,
-  "resale": 499,
+  "resale": 490,
   "stock": 0
  },
  "Asset:75628874435456": {
@@ -2776,7 +2776,7 @@
   "plus_price": null,
   "price": 777,
   "quantity": 4380,
-  "resale": 677,
+  "resale": 572,
   "stock": 0
  },
  "Asset:82807982009448": {
@@ -2817,7 +2817,7 @@
   "plus_price": null,
   "price": 4000,
   "quantity": 4453,
-  "resale": 1328,
+  "resale": 1398,
   "stock": 1
  },
  "Asset:83492849231658": {
@@ -2832,7 +2832,7 @@
   "plus_price": null,
   "price": 200,
   "quantity": 27288,
-  "resale": 595,
+  "resale": 580,
   "stock": 1
  },
  "Asset:83680514027582": {
@@ -2927,7 +2927,7 @@
   "plus_price": null,
   "price": 5000,
   "quantity": 4079,
-  "resale": 3550,
+  "resale": 3800,
   "stock": 0
  },
  "Asset:85215003263337": {
@@ -3007,7 +3007,7 @@
   "plus_price": null,
   "price": 4999,
   "quantity": 5356,
-  "resale": 3500,
+  "resale": 3700,
   "stock": 0
  },
  "Asset:87755540055336": {
@@ -3048,7 +3048,7 @@
   "plus_price": null,
   "price": 5000,
   "quantity": 1899,
-  "resale": 4100,
+  "resale": 4200,
   "stock": 0
  },
  "Asset:87983592197138": {
@@ -3063,7 +3063,7 @@
   "plus_price": null,
   "price": 0,
   "quantity": 107691,
-  "resale": 4900,
+  "resale": 5000,
   "stock": 0
  },
  "Asset:88641938334989": {
@@ -3568,7 +3568,7 @@
   "available": true,
   "category": "Full Masks",
   "created": "2025-06-26T15:39:40.88Z",
-  "description": "El cerebro más grande para el pato más inteligente. La variación demasiado grande del pato de aprendizaje de Roblox.",
+  "description": "El cerebro más grande para los patos más inteligentes. La variación demasiado grande del pato de aprendizaje de Roblox.",
   "limited": [],
   "name": "Roblox Learn Ducky Head",
   "plus_price": null,
@@ -3589,7 +3589,7 @@
   "plus_price": null,
   "price": 1000,
   "quantity": 6185,
-  "resale": 675,
+  "resale": 674,
   "stock": 0
  },
  "Asset:99788116228594": {
@@ -3617,7 +3617,7 @@
   "plus_price": null,
   "price": 12500,
   "quantity": 10626,
-  "resale": 8999,
+  "resale": 8575,
   "stock": 0
  },
  "Bundle:3727395": {
@@ -3632,7 +3632,7 @@
   "plus_price": null,
   "price": 300,
   "quantity": 7904,
-  "resale": 1900,
+  "resale": 1699,
   "stock": 0
  },
  "Bundle:38672067127003": {
@@ -3660,7 +3660,7 @@
   "plus_price": null,
   "price": 14999,
   "quantity": 999,
-  "resale": 20993,
+  "resale": 21000,
   "stock": 0
  }
 }
