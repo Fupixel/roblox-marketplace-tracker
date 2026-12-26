@@ -232,7 +232,7 @@
   "plus_price": null,
   "price": 1000,
   "quantity": 17295,
-  "resale": 900,
+  "resale": 999,
   "stock": 0
  },
  "Asset:103271384871218": {
@@ -273,7 +273,7 @@
   "plus_price": null,
   "price": 500,
   "quantity": 4683,
-  "resale": 598,
+  "resale": 597,
   "stock": 1
  },
  "Asset:104414537631915": {
@@ -420,7 +420,7 @@
   "plus_price": null,
   "price": 500,
   "quantity": 8092,
-  "resale": 429,
+  "resale": 526,
   "stock": 0
  },
  "Asset:107598632831989": {
@@ -539,7 +539,7 @@
   "plus_price": null,
   "price": 0,
   "quantity": 38852,
-  "resale": 999,
+  "resale": 998,
   "stock": 0
  },
  "Asset:109199573202904": {
@@ -619,7 +619,7 @@
   "plus_price": null,
   "price": 0,
   "quantity": 73124,
-  "resale": 13300,
+  "resale": 11900,
   "stock": 0
  },
  "Asset:110868486546753": {
@@ -673,7 +673,7 @@
   "plus_price": null,
   "price": 300,
   "quantity": 4059,
-  "resale": 1250,
+  "resale": 1200,
   "stock": 0
  },
  "Asset:111989013363143": {
@@ -727,7 +727,7 @@
   "plus_price": null,
   "price": 1500,
   "quantity": 4882,
-  "resale": 1390,
+  "resale": 1338,
   "stock": 1
  },
  "Asset:112356793831288": {
@@ -822,7 +822,7 @@
   "plus_price": null,
   "price": 12500,
   "quantity": 13811,
-  "resale": 21000,
+  "resale": 20999,
   "stock": 0
  },
  "Asset:113655181607111": {
@@ -902,7 +902,7 @@
   "plus_price": null,
   "price": 2500,
   "quantity": 12298,
-  "resale": 6999,
+  "resale": 6900,
   "stock": 0
  },
  "Asset:114959728007974": {
@@ -1104,7 +1104,7 @@
   "available": true,
   "category": "Head Accessories",
   "created": "2024-12-16T23:05:56.803Z",
-  "description": "Liberados de las dificultades que una vez los caracterizaron, el resplandor cálido del mañana aún arde dentro de ellos. ¡Que encuentren consuelo y prosperidad en la nueva era!",
+  "description": "Liberados de las dificultades que solían caracterizarlos, el resplandor cálido del mañana aún arde dentro de ellos. ¡Que encuentren consuelo y prosperidad en la nueva era!",
   "limited": [
    "Limited"
   ],
@@ -1112,7 +1112,7 @@
   "plus_price": null,
   "price": 500,
   "quantity": 23799,
-  "resale": 840,
+  "resale": 860,
   "stock": 0
  },
  "Asset:119709866900947": {
@@ -1571,7 +1571,7 @@
   "plus_price": null,
   "price": 700,
   "quantity": 19981,
-  "resale": 886,
+  "resale": 835,
   "stock": 0
  },
  "Asset:127238392608990": {
@@ -1991,7 +1991,7 @@
   "plus_price": null,
   "price": 1000,
   "quantity": 5084,
-  "resale": 1650,
+  "resale": 1598,
   "stock": 0
  },
  "Asset:134263351829568": {
@@ -2340,7 +2340,7 @@
   "available": true,
   "category": "Back Accessories",
   "created": "2025-06-26T15:45:35.07Z",
-  "description": "Un bloque muy oficial y plateado\n",
+  "description": "Un bloque muy oficial y plateado",
   "limited": [],
   "name": "Bloque de Plata",
   "plus_price": null,
@@ -2467,7 +2467,7 @@
   "plus_price": null,
   "price": 3000,
   "quantity": 10079,
-  "resale": 1500,
+  "resale": 1600,
   "stock": 0
  },
  "Asset:74352108338901": {
@@ -2789,7 +2789,7 @@
   "plus_price": null,
   "price": 777,
   "quantity": 4380,
-  "resale": 800,
+  "resale": 790,
   "stock": 0
  },
  "Asset:82807982009448": {
@@ -2830,7 +2830,7 @@
   "plus_price": null,
   "price": 4000,
   "quantity": 4453,
-  "resale": 1429,
+  "resale": 1428,
   "stock": 1
  },
  "Asset:83492849231658": {
@@ -2940,7 +2940,7 @@
   "plus_price": null,
   "price": 5000,
   "quantity": 4079,
-  "resale": 4749,
+  "resale": 4700,
   "stock": 0
  },
  "Asset:85215003263337": {
@@ -3076,7 +3076,7 @@
   "plus_price": null,
   "price": 0,
   "quantity": 107691,
-  "resale": 5499,
+  "resale": 5487,
   "stock": 0
  },
  "Asset:88641938334989": {
@@ -3581,7 +3581,7 @@
   "available": true,
   "category": "Full Masks",
   "created": "2025-06-26T15:39:40.88Z",
-  "description": "El cerebro más grande para el pato más inteligente. La variación demasiado grande del pato de aprendizaje de Roblox.",
+  "description": "El cerebro más grande para los patos más inteligentes. La variación demasiado grande del pato de aprendizaje de Roblox.",
   "limited": [],
   "name": "Roblox Learn Ducky Head",
   "plus_price": null,
@@ -3630,7 +3630,7 @@
   "plus_price": null,
   "price": 12500,
   "quantity": 10626,
-  "resale": 9700,
+  "resale": 8500,
   "stock": 0
  },
  "Bundle:3727395": {
@@ -3645,7 +3645,7 @@
   "plus_price": null,
   "price": 300,
   "quantity": 7904,
-  "resale": 1428,
+  "resale": 1400,
   "stock": 0
  },
  "Bundle:38672067127003": {
