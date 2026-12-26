@@ -232,7 +232,7 @@
   "plus_price": null,
   "price": 1000,
   "quantity": 17295,
-  "resale": 1000,
+  "resale": 900,
   "stock": 0
  },
  "Asset:103271384871218": {
@@ -273,7 +273,7 @@
   "plus_price": null,
   "price": 500,
   "quantity": 4683,
-  "resale": 597,
+  "resale": 598,
   "stock": 1
  },
  "Asset:104414537631915": {
@@ -619,7 +619,7 @@
   "plus_price": null,
   "price": 0,
   "quantity": 73124,
-  "resale": 13000,
+  "resale": 13300,
   "stock": 0
  },
  "Asset:110868486546753": {
@@ -673,7 +673,7 @@
   "plus_price": null,
   "price": 300,
   "quantity": 4059,
-  "resale": 1300,
+  "resale": 1250,
   "stock": 0
  },
  "Asset:111989013363143": {
@@ -727,7 +727,7 @@
   "plus_price": null,
   "price": 1500,
   "quantity": 4882,
-  "resale": 1100,
+  "resale": 1390,
   "stock": 1
  },
  "Asset:112356793831288": {
@@ -781,7 +781,7 @@
   "plus_price": null,
   "price": 1195,
   "quantity": 7252,
-  "resale": 1050,
+  "resale": 950,
   "stock": 0
  },
  "Asset:113106574457169": {
@@ -822,7 +822,7 @@
   "plus_price": null,
   "price": 12500,
   "quantity": 13811,
-  "resale": 19999,
+  "resale": 21000,
   "stock": 0
  },
  "Asset:113655181607111": {
@@ -902,7 +902,7 @@
   "plus_price": null,
   "price": 2500,
   "quantity": 12298,
-  "resale": 6998,
+  "resale": 6999,
   "stock": 0
  },
  "Asset:114959728007974": {
@@ -1112,7 +1112,7 @@
   "plus_price": null,
   "price": 500,
   "quantity": 23799,
-  "resale": 845,
+  "resale": 840,
   "stock": 0
  },
  "Asset:119709866900947": {
@@ -1571,7 +1571,7 @@
   "plus_price": null,
   "price": 700,
   "quantity": 19981,
-  "resale": 885,
+  "resale": 886,
   "stock": 0
  },
  "Asset:127238392608990": {
@@ -1586,7 +1586,7 @@
   "plus_price": null,
   "price": 1000,
   "quantity": 6235,
-  "resale": 1195,
+  "resale": 1196,
   "stock": 0
  },
  "Asset:127899922250798": {
@@ -1991,7 +1991,7 @@
   "plus_price": null,
   "price": 1000,
   "quantity": 5084,
-  "resale": 1649,
+  "resale": 1650,
   "stock": 0
  },
  "Asset:134263351829568": {
@@ -2086,7 +2086,7 @@
   "plus_price": null,
   "price": 100000,
   "quantity": 851,
-  "resale": 84999,
+  "resale": 80000,
   "stock": 0
  },
  "Asset:135628289488276": {
@@ -2340,7 +2340,7 @@
   "available": true,
   "category": "Back Accessories",
   "created": "2025-06-26T15:45:35.07Z",
-  "description": "Un bloque muy oficial y plateado",
+  "description": "Un bloque muy oficial y plateado\n",
   "limited": [],
   "name": "Bloque de Plata",
   "plus_price": null,
@@ -2413,7 +2413,7 @@
   "plus_price": null,
   "price": 2000,
   "quantity": 7066,
-  "resale": 1773,
+  "resale": 1729,
   "stock": 0
  },
  "Asset:73806172412277": {
@@ -2467,7 +2467,7 @@
   "plus_price": null,
   "price": 3000,
   "quantity": 10079,
-  "resale": 1499,
+  "resale": 1500,
   "stock": 0
  },
  "Asset:74352108338901": {
@@ -2497,7 +2497,7 @@
   "plus_price": null,
   "price": 1010101,
   "quantity": 101,
-  "resale": 4000000,
+  "resale": 3900000,
   "stock": 0
  },
  "Asset:75323696152166": {
@@ -2605,7 +2605,7 @@
   "plus_price": null,
   "price": 2000,
   "quantity": 1381,
-  "resale": 5200,
+  "resale": 5000,
   "stock": 0
  },
  "Asset:77679141505947": {
@@ -2789,7 +2789,7 @@
   "plus_price": null,
   "price": 777,
   "quantity": 4380,
-  "resale": 682,
+  "resale": 800,
   "stock": 0
  },
  "Asset:82807982009448": {
@@ -2845,7 +2845,7 @@
   "plus_price": null,
   "price": 200,
   "quantity": 27288,
-  "resale": 495,
+  "resale": 499,
   "stock": 1
  },
  "Asset:83680514027582": {
@@ -2940,7 +2940,7 @@
   "plus_price": null,
   "price": 5000,
   "quantity": 4079,
-  "resale": 3999,
+  "resale": 4749,
   "stock": 0
  },
  "Asset:85215003263337": {
@@ -3061,7 +3061,7 @@
   "plus_price": null,
   "price": 5000,
   "quantity": 1899,
-  "resale": 4099,
+  "resale": 4100,
   "stock": 0
  },
  "Asset:87983592197138": {
@@ -3076,7 +3076,7 @@
   "plus_price": null,
   "price": 0,
   "quantity": 107691,
-  "resale": 5498,
+  "resale": 5499,
   "stock": 0
  },
  "Asset:88641938334989": {
@@ -3630,7 +3630,7 @@
   "plus_price": null,
   "price": 12500,
   "quantity": 10626,
-  "resale": 9997,
+  "resale": 9700,
   "stock": 0
  },
  "Bundle:3727395": {
@@ -3645,7 +3645,7 @@
   "plus_price": null,
   "price": 300,
   "quantity": 7904,
-  "resale": 1550,
+  "resale": 1428,
   "stock": 0
  },
  "Bundle:38672067127003": {
