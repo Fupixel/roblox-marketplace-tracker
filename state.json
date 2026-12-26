@@ -232,7 +232,7 @@
   "plus_price": null,
   "price": 1000,
   "quantity": 17295,
-  "resale": 1100,
+  "resale": 1000,
   "stock": 0
  },
  "Asset:103271384871218": {
@@ -273,7 +273,7 @@
   "plus_price": null,
   "price": 500,
   "quantity": 4683,
-  "resale": 550,
+  "resale": 597,
   "stock": 1
  },
  "Asset:104414537631915": {
@@ -392,7 +392,7 @@
   "plus_price": null,
   "price": 400,
   "quantity": 27110,
-  "resale": 1899,
+  "resale": 1999,
   "stock": 0
  },
  "Asset:107520667004358": {
@@ -420,7 +420,7 @@
   "plus_price": null,
   "price": 500,
   "quantity": 8092,
-  "resale": 421,
+  "resale": 429,
   "stock": 0
  },
  "Asset:107598632831989": {
@@ -539,7 +539,7 @@
   "plus_price": null,
   "price": 0,
   "quantity": 38852,
-  "resale": 950,
+  "resale": 999,
   "stock": 0
  },
  "Asset:109199573202904": {
@@ -673,7 +673,7 @@
   "plus_price": null,
   "price": 300,
   "quantity": 4059,
-  "resale": 1200,
+  "resale": 1300,
   "stock": 0
  },
  "Asset:111989013363143": {
@@ -727,7 +727,7 @@
   "plus_price": null,
   "price": 1500,
   "quantity": 4882,
-  "resale": 1098,
+  "resale": 1100,
   "stock": 1
  },
  "Asset:112356793831288": {
@@ -781,7 +781,7 @@
   "plus_price": null,
   "price": 1195,
   "quantity": 7252,
-  "resale": 1000,
+  "resale": 1050,
   "stock": 0
  },
  "Asset:113106574457169": {
@@ -822,7 +822,7 @@
   "plus_price": null,
   "price": 12500,
   "quantity": 13811,
-  "resale": 19000,
+  "resale": 19999,
   "stock": 0
  },
  "Asset:113655181607111": {
@@ -832,6 +832,19 @@
   "description": "El legendario casco de acero sangriento. Tus enemigos quedarán sin palabras. Los murciélagos se encargarán de las presentaciones.",
   "limited": [],
   "name": "Casco de acero sangriento",
+  "plus_price": null,
+  "price": 50000,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:113717396025516": {
+  "available": true,
+  "category": "Head Accessories",
+  "created": "2026-12-16T18:24:38.79Z",
+  "description": "Sus alas fueron talladas desde la primera helada del invierno.",
+  "limited": [],
+  "name": "Valquiria de la caída de hielo",
   "plus_price": null,
   "price": 50000,
   "quantity": 0,
@@ -889,7 +902,7 @@
   "plus_price": null,
   "price": 2500,
   "quantity": 12298,
-  "resale": 6767,
+  "resale": 6998,
   "stock": 0
  },
  "Asset:114959728007974": {
@@ -1099,7 +1112,7 @@
   "plus_price": null,
   "price": 500,
   "quantity": 23799,
-  "resale": 897,
+  "resale": 845,
   "stock": 0
  },
  "Asset:119709866900947": {
@@ -1558,7 +1571,7 @@
   "plus_price": null,
   "price": 700,
   "quantity": 19981,
-  "resale": 789,
+  "resale": 885,
   "stock": 0
  },
  "Asset:127238392608990": {
@@ -1573,7 +1586,7 @@
   "plus_price": null,
   "price": 1000,
   "quantity": 6235,
-  "resale": 1194,
+  "resale": 1195,
   "stock": 0
  },
  "Asset:127899922250798": {
@@ -1978,7 +1991,7 @@
   "plus_price": null,
   "price": 1000,
   "quantity": 5084,
-  "resale": 1799,
+  "resale": 1649,
   "stock": 0
  },
  "Asset:134263351829568": {
@@ -2032,7 +2045,7 @@
   "plus_price": null,
   "price": 1000,
   "quantity": 6016,
-  "resale": 1143,
+  "resale": 1099,
   "stock": 0
  },
  "Asset:135140990251255": {
@@ -2073,7 +2086,7 @@
   "plus_price": null,
   "price": 100000,
   "quantity": 851,
-  "resale": 98000,
+  "resale": 84999,
   "stock": 0
  },
  "Asset:135628289488276": {
@@ -2400,7 +2413,7 @@
   "plus_price": null,
   "price": 2000,
   "quantity": 7066,
-  "resale": 1799,
+  "resale": 1773,
   "stock": 0
  },
  "Asset:73806172412277": {
@@ -2454,7 +2467,7 @@
   "plus_price": null,
   "price": 3000,
   "quantity": 10079,
-  "resale": 1482,
+  "resale": 1499,
   "stock": 0
  },
  "Asset:74352108338901": {
@@ -2469,7 +2482,7 @@
   "plus_price": null,
   "price": 5000,
   "quantity": 2971,
-  "resale": 2300,
+  "resale": 2400,
   "stock": 0
  },
  "Asset:74457178768653": {
@@ -2499,7 +2512,7 @@
   "plus_price": null,
   "price": 750,
   "quantity": 10726,
-  "resale": 639,
+  "resale": 619,
   "stock": 0
  },
  "Asset:75628874435456": {
@@ -2592,7 +2605,7 @@
   "plus_price": null,
   "price": 2000,
   "quantity": 1381,
-  "resale": 5300,
+  "resale": 5200,
   "stock": 0
  },
  "Asset:77679141505947": {
@@ -2817,7 +2830,7 @@
   "plus_price": null,
   "price": 4000,
   "quantity": 4453,
-  "resale": 1400,
+  "resale": 1429,
   "stock": 1
  },
  "Asset:83492849231658": {
@@ -2832,7 +2845,7 @@
   "plus_price": null,
   "price": 200,
   "quantity": 27288,
-  "resale": 611,
+  "resale": 495,
   "stock": 1
  },
  "Asset:83680514027582": {
@@ -2886,7 +2899,7 @@
   "plus_price": null,
   "price": 310000,
   "quantity": 310,
-  "resale": 1550000,
+  "resale": 1490000,
   "stock": 0
  },
  "Asset:84631740487411": {
@@ -2927,7 +2940,7 @@
   "plus_price": null,
   "price": 5000,
   "quantity": 4079,
-  "resale": 3300,
+  "resale": 3999,
   "stock": 0
  },
  "Asset:85215003263337": {
@@ -3048,7 +3061,7 @@
   "plus_price": null,
   "price": 5000,
   "quantity": 1899,
-  "resale": 4197,
+  "resale": 4099,
   "stock": 0
  },
  "Asset:87983592197138": {
@@ -3063,7 +3076,7 @@
   "plus_price": null,
   "price": 0,
   "quantity": 107691,
-  "resale": 5000,
+  "resale": 5498,
   "stock": 0
  },
  "Asset:88641938334989": {
@@ -3247,7 +3260,7 @@
   "plus_price": null,
   "price": 9999,
   "quantity": 1749,
-  "resale": 3700,
+  "resale": 3500,
   "stock": 0
  },
  "Asset:92849137408622": {
@@ -3568,7 +3581,7 @@
   "available": true,
   "category": "Full Masks",
   "created": "2025-06-26T15:39:40.88Z",
-  "description": "El cerebro más grande para los patos más inteligentes. La variación demasiado grande del pato de aprendizaje de Roblox.",
+  "description": "El cerebro más grande para el pato más inteligente. La variación demasiado grande del pato de aprendizaje de Roblox.",
   "limited": [],
   "name": "Roblox Learn Ducky Head",
   "plus_price": null,
@@ -3589,7 +3602,7 @@
   "plus_price": null,
   "price": 1000,
   "quantity": 6185,
-  "resale": 705,
+  "resale": 703,
   "stock": 0
  },
  "Asset:99788116228594": {
@@ -3617,7 +3630,7 @@
   "plus_price": null,
   "price": 12500,
   "quantity": 10626,
-  "resale": 8869,
+  "resale": 9997,
   "stock": 0
  },
  "Bundle:3727395": {
@@ -3632,7 +3645,7 @@
   "plus_price": null,
   "price": 300,
   "quantity": 7904,
-  "resale": 1698,
+  "resale": 1550,
   "stock": 0
  },
  "Bundle:38672067127003": {
