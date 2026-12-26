@@ -273,7 +273,7 @@
   "plus_price": null,
   "price": 500,
   "quantity": 4683,
-  "resale": 597,
+  "resale": 595,
   "stock": 1
  },
  "Asset:104414537631915": {
@@ -392,7 +392,7 @@
   "plus_price": null,
   "price": 400,
   "quantity": 27110,
-  "resale": 1999,
+  "resale": 2000,
   "stock": 0
  },
  "Asset:107520667004358": {
@@ -420,7 +420,7 @@
   "plus_price": null,
   "price": 500,
   "quantity": 8092,
-  "resale": 526,
+  "resale": 478,
   "stock": 0
  },
  "Asset:107598632831989": {
@@ -619,7 +619,7 @@
   "plus_price": null,
   "price": 0,
   "quantity": 73124,
-  "resale": 11900,
+  "resale": 12999,
   "stock": 0
  },
  "Asset:110868486546753": {
@@ -673,7 +673,7 @@
   "plus_price": null,
   "price": 300,
   "quantity": 4059,
-  "resale": 1200,
+  "resale": 1249,
   "stock": 0
  },
  "Asset:111989013363143": {
@@ -727,7 +727,7 @@
   "plus_price": null,
   "price": 1500,
   "quantity": 4882,
-  "resale": 1338,
+  "resale": 1261,
   "stock": 1
  },
  "Asset:112356793831288": {
@@ -781,7 +781,7 @@
   "plus_price": null,
   "price": 1195,
   "quantity": 7252,
-  "resale": 950,
+  "resale": 1049,
   "stock": 0
  },
  "Asset:113106574457169": {
@@ -822,7 +822,7 @@
   "plus_price": null,
   "price": 12500,
   "quantity": 13811,
-  "resale": 20999,
+  "resale": 21000,
   "stock": 0
  },
  "Asset:113655181607111": {
@@ -902,7 +902,7 @@
   "plus_price": null,
   "price": 2500,
   "quantity": 12298,
-  "resale": 6900,
+  "resale": 6800,
   "stock": 0
  },
  "Asset:114959728007974": {
@@ -1104,7 +1104,7 @@
   "available": true,
   "category": "Head Accessories",
   "created": "2024-12-16T23:05:56.803Z",
-  "description": "Liberados de las dificultades que solían caracterizarlos, el resplandor cálido del mañana aún arde dentro de ellos. ¡Que encuentren consuelo y prosperidad en la nueva era!",
+  "description": "Liberados de las dificultades que una vez los caracterizaron, el resplandor cálido del mañana aún arde dentro de ellos. ¡Que encuentren consuelo y prosperidad en la nueva era!",
   "limited": [
    "Limited"
   ],
@@ -1112,7 +1112,7 @@
   "plus_price": null,
   "price": 500,
   "quantity": 23799,
-  "resale": 860,
+  "resale": 850,
   "stock": 0
  },
  "Asset:119709866900947": {
@@ -1571,7 +1571,7 @@
   "plus_price": null,
   "price": 700,
   "quantity": 19981,
-  "resale": 835,
+  "resale": 830,
   "stock": 0
  },
  "Asset:127238392608990": {
@@ -1991,7 +1991,7 @@
   "plus_price": null,
   "price": 1000,
   "quantity": 5084,
-  "resale": 1598,
+  "resale": 1599,
   "stock": 0
  },
  "Asset:134263351829568": {
@@ -2086,7 +2086,7 @@
   "plus_price": null,
   "price": 100000,
   "quantity": 851,
-  "resale": 80000,
+  "resale": 84999,
   "stock": 0
  },
  "Asset:135628289488276": {
@@ -2413,7 +2413,7 @@
   "plus_price": null,
   "price": 2000,
   "quantity": 7066,
-  "resale": 1729,
+  "resale": 1700,
   "stock": 0
  },
  "Asset:73806172412277": {
@@ -2482,7 +2482,7 @@
   "plus_price": null,
   "price": 5000,
   "quantity": 2971,
-  "resale": 2400,
+  "resale": 2500,
   "stock": 0
  },
  "Asset:74457178768653": {
@@ -2605,7 +2605,7 @@
   "plus_price": null,
   "price": 2000,
   "quantity": 1381,
-  "resale": 5000,
+  "resale": 3200,
   "stock": 0
  },
  "Asset:77679141505947": {
@@ -2830,7 +2830,7 @@
   "plus_price": null,
   "price": 4000,
   "quantity": 4453,
-  "resale": 1428,
+  "resale": 1429,
   "stock": 1
  },
  "Asset:83492849231658": {
@@ -2899,7 +2899,7 @@
   "plus_price": null,
   "price": 310000,
   "quantity": 310,
-  "resale": 1490000,
+  "resale": 1450000,
   "stock": 0
  },
  "Asset:84631740487411": {
@@ -2940,7 +2940,7 @@
   "plus_price": null,
   "price": 5000,
   "quantity": 4079,
-  "resale": 4700,
+  "resale": 4750,
   "stock": 0
  },
  "Asset:85215003263337": {
@@ -3076,7 +3076,7 @@
   "plus_price": null,
   "price": 0,
   "quantity": 107691,
-  "resale": 5487,
+  "resale": 5200,
   "stock": 0
  },
  "Asset:88641938334989": {
@@ -3233,6 +3233,21 @@
   "price": 30,
   "quantity": 0,
   "resale": null,
+  "stock": 0
+ },
+ "Asset:91354912525428": {
+  "available": true,
+  "category": "Back Accessories",
+  "created": "2024-09-09T20:19:38.727Z",
+  "description": "Nunca lo sabrás a menos que lo intentes. Este artículo estuvo disponible cuando canjeaste una tarjeta de regalo de Roblox en Best Buy en diciembre de 2024. Este artículo se limitó el 26 de diciembre de 2026.",
+  "limited": [
+   "LimitedUnique"
+  ],
+  "name": "Lanza de Fragmento Ártico",
+  "plus_price": null,
+  "price": 0,
+  "quantity": 111379,
+  "resale": 7777,
   "stock": 0
  },
  "Asset:92362988495368": {
@@ -3602,7 +3617,7 @@
   "plus_price": null,
   "price": 1000,
   "quantity": 6185,
-  "resale": 703,
+  "resale": 650,
   "stock": 0
  },
  "Asset:99788116228594": {
@@ -3630,7 +3645,7 @@
   "plus_price": null,
   "price": 12500,
   "quantity": 10626,
-  "resale": 8500,
+  "resale": 9994,
   "stock": 0
  },
  "Bundle:3727395": {
@@ -3645,7 +3660,7 @@
   "plus_price": null,
   "price": 300,
   "quantity": 7904,
-  "resale": 1400,
+  "resale": 1350,
   "stock": 0
  },
  "Bundle:38672067127003": {
