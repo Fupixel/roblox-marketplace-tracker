@@ -232,7 +232,7 @@
   "plus_price": null,
   "price": 1000,
   "quantity": 17295,
-  "resale": 1098,
+  "resale": 1050,
   "stock": 0
  },
  "Asset:103271384871218": {
@@ -273,7 +273,7 @@
   "plus_price": null,
   "price": 500,
   "quantity": 4683,
-  "resale": 595,
+  "resale": 593,
   "stock": 1
  },
  "Asset:104414537631915": {
@@ -539,7 +539,7 @@
   "plus_price": null,
   "price": 0,
   "quantity": 38852,
-  "resale": 857,
+  "resale": 998,
   "stock": 0
  },
  "Asset:109199573202904": {
@@ -619,7 +619,7 @@
   "plus_price": null,
   "price": 0,
   "quantity": 73124,
-  "resale": 13699,
+  "resale": 13700,
   "stock": 0
  },
  "Asset:110868486546753": {
@@ -727,7 +727,7 @@
   "plus_price": null,
   "price": 1500,
   "quantity": 4882,
-  "resale": 1384,
+  "resale": 1350,
   "stock": 1
  },
  "Asset:112356793831288": {
@@ -781,7 +781,7 @@
   "plus_price": null,
   "price": 1195,
   "quantity": 7252,
-  "resale": 1050,
+  "resale": 999,
   "stock": 0
  },
  "Asset:113106574457169": {
@@ -822,7 +822,7 @@
   "plus_price": null,
   "price": 12500,
   "quantity": 13811,
-  "resale": 19998,
+  "resale": 19500,
   "stock": 0
  },
  "Asset:113655181607111": {
@@ -902,7 +902,7 @@
   "plus_price": null,
   "price": 2500,
   "quantity": 12298,
-  "resale": 6999,
+  "resale": 7000,
   "stock": 0
  },
  "Asset:114959728007974": {
@@ -1112,7 +1112,7 @@
   "plus_price": null,
   "price": 500,
   "quantity": 23799,
-  "resale": 896,
+  "resale": 899,
   "stock": 0
  },
  "Asset:119709866900947": {
@@ -1599,7 +1599,7 @@
   "plus_price": null,
   "price": 1000,
   "quantity": 6235,
-  "resale": 1194,
+  "resale": 1100,
   "stock": 0
  },
  "Asset:127899922250798": {
@@ -2004,7 +2004,7 @@
   "plus_price": null,
   "price": 1000,
   "quantity": 5084,
-  "resale": 1599,
+  "resale": 1699,
   "stock": 0
  },
  "Asset:134263351829568": {
@@ -2379,7 +2379,7 @@
   "available": true,
   "category": "Back Accessories",
   "created": "2025-06-26T15:45:35.07Z",
-  "description": "Un bloque muy oficial y plateado\n",
+  "description": "Un bloque muy oficial y plateado",
   "limited": [],
   "name": "Bloque de Plata",
   "plus_price": null,
@@ -2452,7 +2452,7 @@
   "plus_price": null,
   "price": 2000,
   "quantity": 7066,
-  "resale": 1774,
+  "resale": 1799,
   "stock": 0
  },
  "Asset:73806172412277": {
@@ -2506,7 +2506,7 @@
   "plus_price": null,
   "price": 3000,
   "quantity": 10079,
-  "resale": 1599,
+  "resale": 1600,
   "stock": 0
  },
  "Asset:74352108338901": {
@@ -2521,7 +2521,7 @@
   "plus_price": null,
   "price": 5000,
   "quantity": 2971,
-  "resale": 2306,
+  "resale": 2794,
   "stock": 0
  },
  "Asset:74455060959186": {
@@ -2564,7 +2564,7 @@
   "plus_price": null,
   "price": 750,
   "quantity": 10726,
-  "resale": 619,
+  "resale": 617,
   "stock": 0
  },
  "Asset:75628874435456": {
@@ -2841,7 +2841,7 @@
   "plus_price": null,
   "price": 777,
   "quantity": 4380,
-  "resale": 790,
+  "resale": 789,
   "stock": 0
  },
  "Asset:82807982009448": {
@@ -2951,7 +2951,7 @@
   "plus_price": null,
   "price": 310000,
   "quantity": 310,
-  "resale": 1450000,
+  "resale": 1444444,
   "stock": 0
  },
  "Asset:84631740487411": {
@@ -3141,7 +3141,7 @@
   "plus_price": null,
   "price": 0,
   "quantity": 107691,
-  "resale": 5498,
+  "resale": 4800,
   "stock": 0
  },
  "Asset:88641938334989": {
@@ -3674,7 +3674,7 @@
   "available": true,
   "category": "Full Masks",
   "created": "2025-06-26T15:39:40.88Z",
-  "description": "El cerebro más grande para el pato más inteligente. La variación demasiado grande del pato de aprendizaje de Roblox.",
+  "description": "El cerebro más grande para los patos más inteligentes. La variación demasiado grande del pato de aprendizaje de Roblox.",
   "limited": [],
   "name": "Roblox Learn Ducky Head",
   "plus_price": null,
@@ -3723,7 +3723,7 @@
   "plus_price": null,
   "price": 12500,
   "quantity": 10626,
-  "resale": 9999,
+  "resale": 9500,
   "stock": 0
  },
  "Bundle:3727395": {
@@ -3738,7 +3738,7 @@
   "plus_price": null,
   "price": 300,
   "quantity": 7904,
-  "resale": 1000,
+  "resale": 1250,
   "stock": 0
  },
  "Bundle:38672067127003": {
