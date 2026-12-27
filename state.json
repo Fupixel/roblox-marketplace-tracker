@@ -1377,6 +1377,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:123353721949056": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-12-27T00:32:43.802Z",
+  "description": "Incluso las noches más frías se sienten un poco más cálidas bajo una manta de estrellas.",
+  "limited": [],
+  "name": "Capucha tejida con estrellas",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:123695361944268": {
   "available": false,
   "category": "Background",
@@ -2102,6 +2115,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:135693755107603": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-12-27T00:33:15.525Z",
+  "description": "En algún lugar más allá de las montañas cubiertas de nieve, el invierno nunca termina.",
+  "limited": [],
+  "name": "Gorra de aviador ártico",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:135990904306634": {
   "available": false,
   "category": "Shoulder Accessories",
@@ -2187,6 +2213,19 @@
   "description": "Nadie sabe quién lo plantó. Nadie quiere recogerlo tampoco.",
   "limited": [],
   "name": "La gran calabaza blanca",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:137721858837310": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-12-27T00:34:16.623Z",
+  "description": "Un poco de extravagancia para la temporada de dar regalos.",
+  "limited": [],
+  "name": "Lazo de regalo de destellos",
   "plus_price": null,
   "price": 1,
   "quantity": 0,
@@ -2483,6 +2522,19 @@
   "price": 5000,
   "quantity": 2971,
   "resale": 2499,
+  "stock": 0
+ },
+ "Asset:74455060959186": {
+  "available": false,
+  "category": "Back Accessories",
+  "created": "2026-12-27T00:33:46.105Z",
+  "description": "Recortado en carmesí y adornado con esmeraldas, este manto lleva el esplendor de una tradición festiva.",
+  "limited": [],
+  "name": "Capa de la valquiria festiva",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
   "stock": 0
  },
  "Asset:74457178768653": {
@@ -2956,6 +3008,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:86721055951668": {
+  "available": false,
+  "category": "Full Masks",
+  "created": "2026-12-27T00:48:13.87Z",
+  "description": "Después de veinte años de avances tecnológicos, finalmente descubrimos cómo darle una bufanda a un robot.",
+  "limited": [],
+  "name": "Valkbot V.R20",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:86732360563445": {
   "available": false,
   "category": "Background",
@@ -3088,6 +3153,19 @@
   "name": "Cráneo de acertijos quemado",
   "plus_price": null,
   "price": 10000,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:89426866262390": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-12-27T00:47:35.473Z",
+  "description": "¿Qué hay en la caja? Es un secreto.",
+  "limited": [],
+  "name": "Regalo del constructor de memes clásicos",
+  "plus_price": null,
+  "price": 1,
   "quantity": 0,
   "resale": null,
   "stock": 0
