@@ -839,7 +839,7 @@
   "stock": 0
  },
  "Asset:113717396025516": {
-  "available": true,
+  "available": false,
   "category": "Head Accessories",
   "created": "2026-12-16T18:24:38.79Z",
   "description": "Sus alas fueron talladas desde la primera helada del invierno.",
@@ -2549,7 +2549,7 @@
   "plus_price": null,
   "price": 1010101,
   "quantity": 101,
-  "resale": 4200000,
+  "resale": 4750000,
   "stock": 0
  },
  "Asset:75323696152166": {
