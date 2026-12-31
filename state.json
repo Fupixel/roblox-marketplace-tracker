@@ -392,7 +392,7 @@
   "plus_price": null,
   "price": 400,
   "quantity": 27110,
-  "resale": 1699,
+  "resale": 1771,
   "stock": 0
  },
  "Asset:107520667004358": {
@@ -619,7 +619,7 @@
   "plus_price": null,
   "price": 0,
   "quantity": 73124,
-  "resale": 12857,
+  "resale": 13000,
   "stock": 0
  },
  "Asset:110868486546753": {
@@ -673,7 +673,7 @@
   "plus_price": null,
   "price": 300,
   "quantity": 4059,
-  "resale": 1213,
+  "resale": 1214,
   "stock": 0
  },
  "Asset:111989013363143": {
@@ -822,7 +822,7 @@
   "plus_price": null,
   "price": 12500,
   "quantity": 13811,
-  "resale": 20000,
+  "resale": 20998,
   "stock": 0
  },
  "Asset:113655181607111": {
@@ -902,7 +902,7 @@
   "plus_price": null,
   "price": 2500,
   "quantity": 12298,
-  "resale": 6850,
+  "resale": 7000,
   "stock": 0
  },
  "Asset:114959728007974": {
@@ -1104,7 +1104,7 @@
   "available": true,
   "category": "Head Accessories",
   "created": "2024-12-16T23:05:56.803Z",
-  "description": "Liberados de las dificultades que una vez los caracterizaron, el resplandor cálido del mañana aún arde dentro de ellos. ¡Que encuentren consuelo y prosperidad en la nueva era!",
+  "description": "Liberados de las dificultades que solían caracterizarlos, el resplandor cálido del mañana aún arde dentro de ellos. ¡Que encuentren consuelo y prosperidad en la nueva era!",
   "limited": [
    "Limited"
   ],
@@ -1112,7 +1112,7 @@
   "plus_price": null,
   "price": 500,
   "quantity": 23799,
-  "resale": 998,
+  "resale": 1000,
   "stock": 0
  },
  "Asset:119709866900947": {
@@ -1584,7 +1584,7 @@
   "plus_price": null,
   "price": 700,
   "quantity": 19981,
-  "resale": 880,
+  "resale": 819,
   "stock": 0
  },
  "Asset:127238392608990": {
@@ -2004,7 +2004,7 @@
   "plus_price": null,
   "price": 1000,
   "quantity": 5084,
-  "resale": 1740,
+  "resale": 1735,
   "stock": 0
  },
  "Asset:134263351829568": {
@@ -2099,7 +2099,7 @@
   "plus_price": null,
   "price": 100000,
   "quantity": 851,
-  "resale": 74449,
+  "resale": 81217,
   "stock": 0
  },
  "Asset:135628289488276": {
@@ -2841,7 +2841,7 @@
   "plus_price": null,
   "price": 777,
   "quantity": 4380,
-  "resale": 747,
+  "resale": 745,
   "stock": 0
  },
  "Asset:82807982009448": {
@@ -2897,7 +2897,7 @@
   "plus_price": null,
   "price": 200,
   "quantity": 27288,
-  "resale": 489,
+  "resale": 470,
   "stock": 1
  },
  "Asset:83680514027582": {
@@ -2951,7 +2951,7 @@
   "plus_price": null,
   "price": 310000,
   "quantity": 310,
-  "resale": 1489997,
+  "resale": 1444443,
   "stock": 0
  },
  "Asset:84631740487411": {
@@ -3126,7 +3126,7 @@
   "plus_price": null,
   "price": 5000,
   "quantity": 1899,
-  "resale": 4097,
+  "resale": 3999,
   "stock": 0
  },
  "Asset:87983592197138": {
@@ -3141,7 +3141,7 @@
   "plus_price": null,
   "price": 0,
   "quantity": 107691,
-  "resale": 5250,
+  "resale": 4999,
   "stock": 0
  },
  "Asset:88641938334989": {
@@ -3325,7 +3325,7 @@
   "plus_price": null,
   "price": 0,
   "quantity": 111379,
-  "resale": 4650,
+  "resale": 4450,
   "stock": 0
  },
  "Asset:92362988495368": {
@@ -3695,7 +3695,7 @@
   "plus_price": null,
   "price": 1000,
   "quantity": 6185,
-  "resale": 590,
+  "resale": 620,
   "stock": 0
  },
  "Asset:99788116228594": {
@@ -3723,7 +3723,7 @@
   "plus_price": null,
   "price": 12500,
   "quantity": 10626,
-  "resale": 9450,
+  "resale": 9998,
   "stock": 0
  },
  "Bundle:3727395": {
@@ -3738,7 +3738,7 @@
   "plus_price": null,
   "price": 300,
   "quantity": 7904,
-  "resale": 1204,
+  "resale": 1205,
   "stock": 0
  },
  "Bundle:38672067127003": {
