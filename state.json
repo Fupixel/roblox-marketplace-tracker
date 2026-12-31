@@ -90,6 +90,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:101250842864169": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-12-31T16:54:39.327Z",
+  "description": "¿Mantener tu cabeza caliente... o fría?",
+  "limited": [],
+  "name": "Cobertura de malvavisco",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:101791718004898": {
   "available": false,
   "category": "Background",
@@ -430,6 +443,19 @@
   "description": "Tengo un pico, pero no lloro; una corona, pero no reclamo un trono. Observo el lugar donde los nombres se pierden y protejo lo que el tiempo deja atrás.",
   "limited": [],
   "name": "Casco del Osuario",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:107621948636976": {
+  "available": false,
+  "category": "Back Accessories",
+  "created": "2026-12-31T16:49:05.644Z",
+  "description": "Vamos a darlo todo este Año Nuevo. El presupuesto aeroespacial tuvo que ir a algún lado. Este artículo salió del Regalo del Constructor de Memes Clásicos el 31 de diciembre de 2026.",
+  "limited": [],
+  "name": "Jetpack experimental listo para la fiesta",
   "plus_price": null,
   "price": 1,
   "quantity": 0,
@@ -877,6 +903,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:114519172682230": {
+  "available": false,
+  "category": "Back Accessories",
+  "created": "2026-12-31T16:54:15.81Z",
+  "description": "Una aplicación curiosa de la tecnología del subespacio. Las flechas son tan inestables como cabría esperar.",
+  "limited": [],
+  "name": "Arco de grieta subespacial",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:114702108643191": {
   "available": true,
   "category": "Head Accessories",
@@ -1193,6 +1232,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:121375775513947": {
+  "available": false,
+  "category": "Face Accessories",
+  "created": "2026-12-31T16:53:07.086Z",
+  "description": "Recién salido del horno y ya haciendo amigos.",
+  "limited": [],
+  "name": "Novato recién horneado",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:121533704735789": {
   "available": false,
   "category": "Neck Accessories",
@@ -1304,6 +1356,19 @@
   "description": "Un logro impresionante en sombreros.",
   "limited": [],
   "name": "Torre de la cima de las nubes",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:122651220130335": {
+  "available": false,
+  "category": "Shoulder Accessories",
+  "created": "2026-12-31T16:53:31.949Z",
+  "description": "Envuelto en el resplandor dorado de una constelación distante. Una prenda preciada entre los viajeros celestiales.",
+  "limited": [],
+  "name": "Manto de Estrella del Norte",
   "plus_price": null,
   "price": 1,
   "quantity": 0,
@@ -1490,6 +1555,19 @@
   "name": "Cara Celestial",
   "plus_price": null,
   "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:125113804057649": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-12-31T16:49:45.996Z",
+  "description": "Una interpretación ingeniosa de un clásico codiciado. Este artículo salió del regalo de Sparkletime de clásicos limitados el 31 de diciembre de 2026.",
+  "limited": [],
+  "name": "Papervalk violeta artesanal",
+  "plus_price": null,
+  "price": 1,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -2552,6 +2630,19 @@
   "resale": 4750000,
   "stock": 0
  },
+ "Asset:74540449724935": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-12-31T16:50:44.44Z",
+  "description": "Alguien dedicó un poco más de tiempo a doblar más que solo el papel de embalaje.",
+  "limited": [],
+  "name": "Regalo de Sparkletime de ediciones limitadas clásicas",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:75323696152166": {
   "available": true,
   "category": "Face Accessories",
@@ -2699,6 +2790,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:79257510878586": {
+  "available": false,
+  "category": "Face Accessories",
+  "created": "2026-12-31T16:48:39.069Z",
+  "description": "Para los aspirantes a astrónomos con presupuesto limitado. Este artículo salió del regalo de Nooby de la noche estrellada el 31 de diciembre de 2026.",
+  "limited": [],
+  "name": "Gafas de buscador de estrellas de cartón",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:79286156054996": {
   "available": false,
   "category": "Background",
@@ -2810,6 +2914,19 @@
   "description": "La mochila oficial de la competencia de creadores.",
   "limited": [],
   "name": "Equipo Rojo de Enfrentamiento de Creadores - Mochila",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:82140277970417": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-12-31T16:56:39.727Z",
+  "description": "Los Gubbies han reclamado esta bebida como suya. Buena suerte para probarla. Este artículo salió del regalo de Gubby de Giftmaxxing el 31 de diciembre de 2026.",
+  "limited": [],
+  "name": "Sombrero de refresco de Gubby Gulp",
   "plus_price": null,
   "price": 1,
   "quantity": 0,
@@ -3313,6 +3430,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:91272983924741": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-12-31T16:55:59.774Z",
+  "description": "La extracción fue exitosa. Hemos alcanzado la máxima masa de Gubby. El corte puede esperar.",
+  "limited": [],
+  "name": "Regalo de Gubby de Giftmaxxing",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:91354912525428": {
   "available": true,
   "category": "Back Accessories",
@@ -3497,6 +3627,19 @@
   "name": "Prado de luz de luna ",
   "plus_price": null,
   "price": 200,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:96066596249164": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-12-31T16:53:53.628Z",
+  "description": "El guardián de los regalos te agradece por tu generosidad.",
+  "limited": [],
+  "name": "Cuernos espirales del adorno",
+  "plus_price": null,
+  "price": 1,
   "quantity": 0,
   "resale": null,
   "stock": 0
