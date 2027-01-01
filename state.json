@@ -245,7 +245,7 @@
   "plus_price": null,
   "price": 1000,
   "quantity": 17295,
-  "resale": 1100,
+  "resale": 1190,
   "stock": 0
  },
  "Asset:103271384871218": {
@@ -405,7 +405,7 @@
   "plus_price": null,
   "price": 400,
   "quantity": 27110,
-  "resale": 1900,
+  "resale": 1946,
   "stock": 0
  },
  "Asset:107520667004358": {
@@ -433,7 +433,7 @@
   "plus_price": null,
   "price": 500,
   "quantity": 8092,
-  "resale": 501,
+  "resale": 470,
   "stock": 0
  },
  "Asset:107598632831989": {
@@ -565,7 +565,7 @@
   "plus_price": null,
   "price": 0,
   "quantity": 38852,
-  "resale": 799,
+  "resale": 800,
   "stock": 0
  },
  "Asset:109199573202904": {
@@ -645,7 +645,7 @@
   "plus_price": null,
   "price": 0,
   "quantity": 73124,
-  "resale": 13500,
+  "resale": 13400,
   "stock": 0
  },
  "Asset:110868486546753": {
@@ -699,7 +699,7 @@
   "plus_price": null,
   "price": 300,
   "quantity": 4059,
-  "resale": 1245,
+  "resale": 1150,
   "stock": 0
  },
  "Asset:111989013363143": {
@@ -807,7 +807,7 @@
   "plus_price": null,
   "price": 1195,
   "quantity": 7252,
-  "resale": 1047,
+  "resale": 999,
   "stock": 0
  },
  "Asset:113106574457169": {
@@ -848,7 +848,7 @@
   "plus_price": null,
   "price": 12500,
   "quantity": 13811,
-  "resale": 22000,
+  "resale": 20000,
   "stock": 0
  },
  "Asset:113655181607111": {
@@ -941,7 +941,7 @@
   "plus_price": null,
   "price": 2500,
   "quantity": 12298,
-  "resale": 7498,
+  "resale": 7299,
   "stock": 0
  },
  "Asset:114959728007974": {
@@ -1151,7 +1151,7 @@
   "plus_price": null,
   "price": 500,
   "quantity": 23799,
-  "resale": 999,
+  "resale": 950,
   "stock": 0
  },
  "Asset:119709866900947": {
@@ -1677,7 +1677,7 @@
   "plus_price": null,
   "price": 1000,
   "quantity": 6235,
-  "resale": 1196,
+  "resale": 1195,
   "stock": 0
  },
  "Asset:127899922250798": {
@@ -2177,7 +2177,7 @@
   "plus_price": null,
   "price": 100000,
   "quantity": 851,
-  "resale": 90000,
+  "resale": 99998,
   "stock": 0
  },
  "Asset:135628289488276": {
@@ -2457,7 +2457,7 @@
   "available": true,
   "category": "Back Accessories",
   "created": "2025-06-26T15:45:35.07Z",
-  "description": "Un bloque muy oficial y plateado",
+  "description": "Un bloque muy oficial y plateado\n",
   "limited": [],
   "name": "Bloque de Plata",
   "plus_price": null,
@@ -2584,7 +2584,7 @@
   "plus_price": null,
   "price": 3000,
   "quantity": 10079,
-  "resale": 1699,
+  "resale": 1650,
   "stock": 0
  },
  "Asset:74352108338901": {
@@ -2599,7 +2599,7 @@
   "plus_price": null,
   "price": 5000,
   "quantity": 2971,
-  "resale": 2888,
+  "resale": 2870,
   "stock": 0
  },
  "Asset:74455060959186": {
@@ -2655,7 +2655,7 @@
   "plus_price": null,
   "price": 750,
   "quantity": 10726,
-  "resale": 549,
+  "resale": 550,
   "stock": 0
  },
  "Asset:75628874435456": {
@@ -2748,7 +2748,7 @@
   "plus_price": null,
   "price": 2000,
   "quantity": 1381,
-  "resale": 4300,
+  "resale": 3899,
   "stock": 0
  },
  "Asset:77679141505947": {
@@ -2958,7 +2958,7 @@
   "plus_price": null,
   "price": 777,
   "quantity": 4380,
-  "resale": 746,
+  "resale": 739,
   "stock": 0
  },
  "Asset:82807982009448": {
@@ -3014,7 +3014,7 @@
   "plus_price": null,
   "price": 200,
   "quantity": 27288,
-  "resale": 596,
+  "resale": 550,
   "stock": 1
  },
  "Asset:83680514027582": {
@@ -3109,7 +3109,7 @@
   "plus_price": null,
   "price": 5000,
   "quantity": 4079,
-  "resale": 4400,
+  "resale": 4447,
   "stock": 0
  },
  "Asset:85215003263337": {
@@ -3258,7 +3258,7 @@
   "plus_price": null,
   "price": 0,
   "quantity": 107691,
-  "resale": 4949,
+  "resale": 4799,
   "stock": 0
  },
  "Asset:88641938334989": {
@@ -3455,7 +3455,7 @@
   "plus_price": null,
   "price": 0,
   "quantity": 111379,
-  "resale": 4400,
+  "resale": 4488,
   "stock": 0
  },
  "Asset:92362988495368": {
@@ -3817,7 +3817,7 @@
   "available": true,
   "category": "Full Masks",
   "created": "2025-06-26T15:39:40.88Z",
-  "description": "El cerebro más grande para el pato más inteligente. La variación demasiado grande del pato de aprendizaje de Roblox.",
+  "description": "El cerebro más grande para los patos más inteligentes. La variación demasiado grande del pato de aprendizaje de Roblox.",
   "limited": [],
   "name": "Roblox Learn Ducky Head",
   "plus_price": null,
@@ -3838,7 +3838,7 @@
   "plus_price": null,
   "price": 1000,
   "quantity": 6185,
-  "resale": 639,
+  "resale": 640,
   "stock": 0
  },
  "Asset:99788116228594": {
@@ -3850,6 +3850,19 @@
   "name": "Pestañas de humo y terciopelo ",
   "plus_price": null,
   "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Bundle:1387096": {
+  "available": true,
+  "category": "Characters",
+  "created": "2024-12-04T17:19:06.494Z",
+  "description": "Él no solo camina sobre la nieve, él ES la nieve.",
+  "limited": [],
+  "name": "Hombre de Nieve I.C.",
+  "plus_price": null,
+  "price": 19000,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -3866,7 +3879,7 @@
   "plus_price": null,
   "price": 12500,
   "quantity": 10626,
-  "resale": 9400,
+  "resale": 8899,
   "stock": 0
  },
  "Bundle:3727395": {
