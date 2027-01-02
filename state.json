@@ -289,6 +289,19 @@
   "resale": 505,
   "stock": 1
  },
+ "Asset:104246216569297": {
+  "available": false,
+  "category": "Shoulder Accessories",
+  "created": "2026-09-18T23:01:12.555Z",
+  "description": "¡Coloca un pequeño Armorsaur en tu hombro! Ten cuidado con Ajax. Incluso en tamaño reducido, este T. Rex blindado tiene una mordida lo suficientemente fuerte como para cortar acero.",
+  "limited": [],
+  "name": "Ajax de hombro de armadura de dinosaurio",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:104414537631915": {
   "available": true,
   "category": "Lip Makeup",
@@ -350,6 +363,19 @@
   "name": "Bloque amarillo",
   "plus_price": null,
   "price": 0,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:106458387156849": {
+  "available": false,
+  "category": "Shoulder Accessories",
+  "created": "2026-09-18T23:01:55.468Z",
+  "description": "¡Coloca un pequeño Armorsaur en tu hombro! Paloma siempre está buscando nuevas formas de mejorar el aspecto de su compañero raptor Blaze.. A pesar de su vínculo, Blaze sigue luciendo el mismo estilo día tras día.",
+  "limited": [],
+  "name": "Armorsaurio con asiento de hombro en llamas",
+  "plus_price": null,
+  "price": 1,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -1048,6 +1074,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:117082959032105": {
+  "available": false,
+  "category": "Shoulder Accessories",
+  "created": "2026-09-18T23:01:35.138Z",
+  "description": "¡Coloca un pequeño Armorsaur en tu hombro! Dato curioso: A Cobalt, el Triceratops, le encanta ver baloncesto con su compañero TJ. Ella todavía está tratando de descubrir cuál es su equipo favorito.",
+  "limited": [],
+  "name": "Armorsaurio con soporte de hombro de cobalto",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:117367851700030": {
   "available": false,
   "category": "Full Masks",
@@ -1336,6 +1375,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:122357963073036": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-09-18T22:58:29.736Z",
+  "description": "Prepárate para batallas volcánicas con una armadura especializada de MAGMATECH! El casco de Prisca mejora la visibilidad en cualquier entorno, permitiéndole controlar eficazmente a su raptor Pulse para cortar y destruir a los cromodrones enemigos.",
+  "limited": [],
+  "name": "Casco de Prisca de Armorsaur Magmatech",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:122560696705970": {
   "available": true,
   "category": "Eye Makeup",
@@ -1501,6 +1553,19 @@
   "description": "Ellos construyeron las paredes. Ellos dibujaron las puertas. Nadie les dijo qué estaba esperando al otro lado.",
   "limited": [],
   "name": "Calabaza de obsidiana de la perdición",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:124373839820932": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-09-18T22:58:08.296Z",
+  "description": "Asume el rol del jefe del tirano intergaláctico, comandante de los cromodrones y archienemigo de los Armorsauros-Karter Klay.",
+  "limited": [],
+  "name": "Casco de Karter Klay de Armorsaur",
   "plus_price": null,
   "price": 1,
   "quantity": 0,
@@ -1680,6 +1745,19 @@
   "resale": 1199,
   "stock": 0
  },
+ "Asset:127566143785697": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-09-18T22:59:03.837Z",
+  "description": "¡Prepárate para batallas volcánicas con una armadura especializada de MAGMATECH! El casco de Liam filtra el humo y el polvo dañinos, manteniendo su mente clara y calculadora mientras cabalga junto a su compañero T.. Rex Ajax entra en batalla.",
+  "limited": [],
+  "name": "Casco de Magmatech de Armorsaurus Liam",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:127899922250798": {
   "available": false,
   "category": "Shoulder Accessories",
@@ -1845,6 +1923,19 @@
   "name": "Y2K Ojos de Sueño",
   "plus_price": null,
   "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:130495712707343": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-09-18T22:59:24.819Z",
+  "description": "¡Prepárate para batallas volcánicas con una armadura especializada de MAGMATECH! El casco de TJ utiliza tecnología originalmente desarrollada para cascos de fútbol. Mantiene su cabeza a salvo del impacto incluso cuando su compañero Triceratops Cobalt aplasta a los cromodrones gigantes en el suelo.",
+  "limited": [],
+  "name": "Casco de Magmatech TJ de Armosaur",
+  "plus_price": null,
+  "price": 1,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -2961,6 +3052,19 @@
   "resale": 670,
   "stock": 0
  },
+ "Asset:82762559997341": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-09-18T23:00:32.887Z",
+  "description": "Lucha bajo el mando del tirano espacial malvado Karter Klay mientras te equipas con el casco de su fuerza de soldados de élite, los Klaybots, para frustrar los planes de los Armorsauros.",
+  "limited": [],
+  "name": "Casco de Klaybot de Armorsaur",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:82807982009448": {
   "available": false,
   "category": "Shoulder Accessories",
@@ -3173,6 +3277,19 @@
   "name": "Labios del personaje principal",
   "plus_price": null,
   "price": 30,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:87498082844620": {
+  "available": false,
+  "category": "Shoulder Accessories",
+  "created": "2026-09-18T23:02:15.91Z",
+  "description": "¡Coloca un pequeño Chromedrone cromado en tu hombro! Los crueles Chromedrones de colmillos ponen a los Armorsauros en una situación difícil. Afortunadamente, su inteligencia no se corresponde con sus garras, dientes y colas afiladas.",
+  "limited": [],
+  "name": "Asistente de hombro de sabertocejo cromado de ARMORSAURS",
+  "plus_price": null,
+  "price": 1,
   "quantity": 0,
   "resale": null,
   "stock": 0
@@ -3391,6 +3508,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:90404668218405": {
+  "available": false,
+  "category": "Shoulder Accessories",
+  "created": "2026-09-18T23:02:50.725Z",
+  "description": "¡Coloca un pequeño dron cromado en tu hombro! Los raptores cromados sirven como vanguardia de las fuerzas de Karter Klay.. Debido a su tamaño reducido, también pueden ser utilizados para infiltración y espionaje; algo que el gigante Rey Chrome no puede manejar.",
+  "limited": [],
+  "name": "Raptor de hombro cromado de ARMORSAURS",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:90592189825048": {
   "available": false,
   "category": "Head Accessories",
@@ -3398,6 +3528,19 @@
   "description": "Un gesto con el sombrero y un destello de dientes.",
   "limited": [],
   "name": "Fedora mordedora",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:90639631151786": {
+  "available": false,
+  "category": "Back Accessories",
+  "created": "2026-09-22T16:50:50.262Z",
+  "description": "¡Alas con las alas de Pteranodon blindadas de Velox! Joon y Velox pueden alcanzar velocidades supersónicas mientras atacan a los Chromedrones en picada.",
+  "limited": [],
+  "name": "Alas de ARMORSAURS Velox",
   "plus_price": null,
   "price": 1,
   "quantity": 0,
@@ -3657,6 +3800,19 @@
   "resale": null,
   "stock": 0
  },
+ "Asset:96353533282470": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-09-18T23:00:11.212Z",
+  "description": "¡Prepárate para batallas volcánicas con una armadura especializada de MAGMATECH! El casco de Paloma no es solo una declaración de moda. Sus cuernos afilados y ventilaciones disipan el calor rápidamente, lo que le permite mantener la cabeza fría mientras comanda a su raptor Blaze.",
+  "limited": [],
+  "name": "Casco de Magmatech de Armorsaurus Paloma",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
  "Asset:96386868741075": {
   "available": false,
   "category": "Full Masks",
@@ -3781,6 +3937,19 @@
   "description": "Hablé sin boca, guié sin rostro. Cuando llegó el final para ambos, solo yo quedé en su lugar.",
   "limited": [],
   "name": "La calavera hueca",
+  "plus_price": null,
+  "price": 1,
+  "quantity": 0,
+  "resale": null,
+  "stock": 0
+ },
+ "Asset:98581360335581": {
+  "available": false,
+  "category": "Head Accessories",
+  "created": "2026-09-18T22:59:48.007Z",
+  "description": "Prepárate para batallas volcánicas con una armadura especializada de MAGMATECH! El casco de Joon le permite leer y sentir las corrientes de aire mientras viaja con su compañero pteranodón Velox por encima del combate a través de corrientes ascendentes y descendentes impredecibles.",
+  "limited": [],
+  "name": "Casco de Magmatech de Armorsaurus Joon",
   "plus_price": null,
   "price": 1,
   "quantity": 0,
